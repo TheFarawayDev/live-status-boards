@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T20:42:45.707Z",
+ "updated": "2026-12-26T20:45:43.209Z",
  "checkedTikTok": "2026-12-26T19:51:54.874Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,84 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-nissan-patrol-y61",
+   "title": "Nissan Patrol Y61",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-06",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@white.spy92"
+   ],
+   "description": "Nissan Patrol Y61 headbop, 4.8 straight-six and no road needed 🏔️ Requested by @white.spy92, eight times. Green screen at the end.",
+   "tags": [
+    "#nissan",
+    "#patrol",
+    "#y61",
+    "#cartok",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T20:45:43.209Z",
+   "log": [
+    {
+     "at": "2026-12-26T19:51:52.233Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-26T20:23:36.077Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T20:23:36.077Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T20:23:36.077Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T20:26:39.670Z",
+     "text": "2% done"
+    },
+    {
+     "at": "2026-12-26T20:28:57.447Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T20:28:57.447Z",
+     "text": "12% done"
+    },
+    {
+     "at": "2026-12-26T20:33:30.695Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T20:33:30.695Z",
+     "text": "40% done"
+    },
+    {
+     "at": "2026-12-26T20:42:45.361Z",
+     "text": "90% done"
+    },
+    {
+     "at": "2026-12-26T20:45:43.209Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-bugatti-on-a-highway",
    "title": "BMW M340i on a highway",
@@ -404,70 +482,6 @@
     {
      "at": "2026-12-26T20:40:26.720Z",
      "text": "15% done"
-    }
-   ]
-  },
-  {
-   "id": "req-nissan-patrol-y61",
-   "title": "Nissan Patrol Y61",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "rendering",
-   "progress": 90,
-   "release": null,
-   "requestedBy": [
-    "@white.spy92"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T20:42:45.361Z",
-   "log": [
-    {
-     "at": "2026-12-26T19:51:52.233Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-26T20:23:36.077Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-26T20:23:36.077Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-26T20:23:36.077Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-26T20:26:39.670Z",
-     "text": "2% done"
-    },
-    {
-     "at": "2026-12-26T20:28:57.447Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-26T20:28:57.447Z",
-     "text": "12% done"
-    },
-    {
-     "at": "2026-12-26T20:33:30.695Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-26T20:33:30.695Z",
-     "text": "40% done"
-    },
-    {
-     "at": "2026-12-26T20:42:45.361Z",
-     "text": "90% done"
     }
    ]
   },
