@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T20:45:43.209Z",
+ "updated": "2026-12-26T20:45:45.569Z",
  "checkedTikTok": "2026-12-26T19:51:54.874Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,89 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-mercedes-s-class-s63-amg",
+   "title": "Mercedes S63 AMG",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-06",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@andre.malek7",
+    "@saudiaedits"
+   ],
+   "description": "Mercedes S63 AMG headbop, V8 biturbo in a suit 🖤 Requested by @andre.malek7 @saudiaedits. Green screen at the end.",
+   "tags": [
+    "#mercedes",
+    "#s63",
+    "#amg",
+    "#cartok",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T20:45:45.569Z",
+   "log": [
+    {
+     "at": "2026-12-26T19:51:52.335Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-26T20:23:36.143Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T20:23:36.143Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T20:23:36.143Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T20:28:57.566Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T20:28:57.566Z",
+     "text": "12% done"
+    },
+    {
+     "at": "2026-12-26T20:33:30.773Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T20:33:30.773Z",
+     "text": "30% done"
+    },
+    {
+     "at": "2026-12-26T20:40:26.813Z",
+     "text": "80% done"
+    },
+    {
+     "at": "2026-12-26T20:42:45.446Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T20:42:45.446Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-26T20:45:45.569Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-nissan-patrol-y61",
    "title": "Nissan Patrol Y61",
@@ -364,75 +447,6 @@
     {
      "at": "2026-12-26T20:42:45.525Z",
      "text": "5% done"
-    }
-   ]
-  },
-  {
-   "id": "req-mercedes-s-class-s63-amg",
-   "title": "Mercedes S-Class (S63 AMG)",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@andre.malek7",
-    "@saudiaedits"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T20:42:45.446Z",
-   "log": [
-    {
-     "at": "2026-12-26T19:51:52.335Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-26T20:23:36.143Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-26T20:23:36.143Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-26T20:23:36.143Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-26T20:28:57.566Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-26T20:28:57.566Z",
-     "text": "12% done"
-    },
-    {
-     "at": "2026-12-26T20:33:30.773Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-26T20:33:30.773Z",
-     "text": "30% done"
-    },
-    {
-     "at": "2026-12-26T20:40:26.813Z",
-     "text": "80% done"
-    },
-    {
-     "at": "2026-12-26T20:42:45.446Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-26T20:42:45.446Z",
-     "text": "98% done"
     }
    ]
   },
