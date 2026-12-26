@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T16:17:18.018Z",
+ "updated": "2026-12-26T16:19:36.181Z",
  "checkedTikTok": "2026-12-26T15:50:22.000Z",
  "statuses": {
   "working": "Being made",
@@ -138,8 +138,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "rendering",
-   "progress": 40,
+   "stage": "checking",
+   "progress": 90,
    "release": null,
    "requestedBy": [
     "@nasyyaan",
@@ -154,7 +154,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:11:36.394Z",
+   "updated": "2026-12-26T16:19:36.181Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.912Z",
@@ -183,6 +183,14 @@
     {
      "at": "2026-12-26T16:11:36.394Z",
      "text": "40% done"
+    },
+    {
+     "at": "2026-12-26T16:19:36.181Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T16:19:36.181Z",
+     "text": "90% done"
     }
    ]
   },
@@ -192,8 +200,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "planned",
-   "progress": 0,
+   "stage": "rendering",
+   "progress": 50,
    "release": null,
    "requestedBy": [
     "@dragon_slayerrr",
@@ -208,7 +216,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:04:41.329Z",
+   "updated": "2026-12-26T16:19:35.960Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.858Z",
@@ -225,6 +233,14 @@
     {
      "at": "2026-12-26T16:04:41.329Z",
      "text": "0% done"
+    },
+    {
+     "at": "2026-12-26T16:19:35.960Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T16:19:35.960Z",
+     "text": "50% done"
     }
    ]
   },
@@ -326,8 +342,8 @@
    "kind": "tank",
    "style": "Headbop",
    "status": "working",
-   "stage": "building",
-   "progress": 15,
+   "stage": "rendering",
+   "progress": 30,
    "release": null,
    "requestedBy": [
     "@kayserilieditor",
@@ -342,7 +358,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:14:00.067Z",
+   "updated": "2026-12-26T16:19:36.082Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.491Z",
@@ -363,6 +379,14 @@
     {
      "at": "2026-12-26T16:14:00.067Z",
      "text": "15% done"
+    },
+    {
+     "at": "2026-12-26T16:19:36.082Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T16:19:36.082Z",
+     "text": "30% done"
     }
    ]
   },
@@ -372,8 +396,8 @@
    "kind": "tank",
    "style": "Headbop",
    "status": "working",
-   "stage": "rendering",
-   "progress": 30,
+   "stage": "checking",
+   "progress": 85,
    "release": null,
    "requestedBy": [
     "@tan.bell01",
@@ -392,7 +416,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:11:36.320Z",
+   "updated": "2026-12-26T16:19:36.022Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.413Z",
@@ -421,6 +445,14 @@
     {
      "at": "2026-12-26T16:11:36.320Z",
      "text": "30% done"
+    },
+    {
+     "at": "2026-12-26T16:19:36.022Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T16:19:36.022Z",
+     "text": "85% done"
     }
    ]
   },
@@ -490,8 +522,8 @@
    "kind": "truck",
    "style": "Headbop",
    "status": "working",
-   "stage": "building",
-   "progress": 40,
+   "stage": "rendering",
+   "progress": 50,
    "release": null,
    "requestedBy": [
     "@the_dominatorlover",
@@ -507,7 +539,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:16:18.072Z",
+   "updated": "2026-12-26T16:19:36.138Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.174Z",
@@ -536,6 +568,14 @@
     {
      "at": "2026-12-26T16:16:18.072Z",
      "text": "40% done"
+    },
+    {
+     "at": "2026-12-26T16:19:36.138Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T16:19:36.138Z",
+     "text": "50% done"
     }
    ]
   },
