@@ -15,6 +15,7 @@ add <id> --title "..." --kind car --style Headbop [options]
 remove <id>
 checked                  mark TikTok as checked just now
 validate                 check the file
+dates                    fill in any missing dates
 
 Options for set and add (use "none" to clear one)
 --status ready           --stage rendering     (${B.stages.join(', ')})
@@ -23,6 +24,10 @@ Options for set and add (use "none" to clear one)
 --tags "#a #b"           --url https://...     --views 12K
 --cover covers/x.webp    --file name.mp4       --note "public note"
 --check "to verify"      --log "line for the change log"
+--posted 2026-12-26      the day it came out (fills itself in)
+
+Finished edits get an expected date 3 days out, 6 a day at most. --release sets
+a firm date, --release none leaves it without one.
 
 Then: git commit -am "Board: ..." && git push origin main`;
 function check() {
@@ -34,10 +39,24 @@ function check() {
     if (i.progress != null && !(i.progress >= 0 && i.progress <= 100)) e('progress must be 0 to 100');
     if (i.tags.length > 5) e('5 hashtags at most'); if (i.tags.some(t => !/^#\S+$/.test(t))) e('each tag starts with #');
     if (i.release && Number.isNaN(Date.parse(i.release.date))) e('release needs a date like 2026-12-27');
+    if (i.posted && Number.isNaN(Date.parse(i.posted))) e('posted needs a date like 2026-12-27');
     if (i.url && !/^https:\/\//.test(i.url)) e('url must start with https://'); if (i.cover && !existsSync(DIR + i.cover)) e(`cover file missing: ${i.cover}`); }
   if (bad.length) die(bad.join('\n'));
 }
-const save = m => { check(); B.updated = now; writeFileSync(P, JSON.stringify(B, null, 1) + '\n'); console.log(m); };
+// Dates, in New York time. Runs on every save, so hand edits to the file get dates too.
+const ny = t => new Date(t).toLocaleDateString('en-CA', { timeZone: 'America/New_York' }), plus = (d, n) => new Date(Date.parse(d + 'T12:00Z') + n * 864e5).toISOString().slice(0, 10);
+const moved = (i, s) => i.log.findLast(l => l.text === `Moved to ${B.statuses[s]}`)?.at, PER_DAY = 6;
+function dates() {
+  for (const i of B.items) {
+    if (i.status !== 'posted') { if (i.posted) i.posted = null; }
+    else if (!i.posted) { const v = /video\/(\d+)/.exec(i.url || ''), t = moved(i, 'posted') || (v ? Number(BigInt(v[1]) >> 32n) * 1000 : now); i.posted = ny(t); } // a TikTok video ID starts with its upload time
+    if (i.release?.expected && i.status !== 'ready') i.release = null;
+  }
+  // Freshly finished edits are expected 3 days later, 6 a day at most, then the next free day.
+  const fresh = B.items.filter(i => i.status === 'ready' && !i.release && !i.undated && moved(i, 'ready') && Date.now() - Date.parse(moved(i, 'ready')) < 3 * 864e5).sort((a, b) => moved(a, 'ready').localeCompare(moved(b, 'ready')));
+  for (const i of fresh) { let d = plus(ny(moved(i, 'ready')), 3); while (B.items.filter(x => x.status === 'ready' && x.release?.date === d).length >= PER_DAY) d = plus(d, 1); i.release = { date: d, label: null, expected: true }; }
+}
+const save = m => { dates(); check(); B.updated = now; writeFileSync(P, JSON.stringify(B, null, 1) + '\n'); console.log(m); };
 const item = () => B.items.find(i => i.id === id) || die(`No video with the ID "${id}". Run: list`);
 function apply(i) {
   const o = {}; for (let k = 0; k < rest.length; k += 2) { if (!rest[k].startsWith('--') || rest[k + 1] === undefined) die(`Can't read: ${rest[k]}`); o[rest[k].slice(2)] = rest[k + 1] === 'none' ? null : rest[k + 1]; }
@@ -46,7 +65,8 @@ function apply(i) {
     if (['title', 'style', 'kind', 'status', 'stage', 'description', 'url', 'views', 'cover', 'file', 'note', 'check'].includes(k)) i[k] = v;
     else if (k === 'progress') i.progress = v === null ? null : Number(v);
     else if (k === 'by') i.requestedBy = words(v); else if (k === 'tags') i.tags = words(v);
-    else if (k === 'release') i.release = v ? { date: v, label: o['release-label'] ?? null } : null;
+    else if (k === 'release') { i.release = v ? { date: v, label: o['release-label'] ?? null } : null; i.undated = !v; }
+    else if (k === 'posted') i.posted = v;
     else if (k === 'release-label') { if (!('release' in o)) i.release ? i.release.label = v : die('--release-label needs --release'); }
     else if (k !== 'log') die(`Unknown option --${k}`);
   }
@@ -61,5 +81,6 @@ else if (cmd === 'set') { if (!rest.length) die('Nothing to change'); apply(item
 else if (cmd === 'add') { if (!id || B.items.some(i => i.id === id)) die('That ID is missing or already used'); const i = { id, title: null, kind: 'car', style: 'Headbop', status: 'queued', stage: null, progress: null, release: null, requestedBy: [], description: null, tags: [], cover: null, url: null, views: null, note: null, file: null, check: null, updated: now, log: [{ at: now, text: 'Added to the board' }] }; B.items.unshift(i); apply(i); save(`Added ${id}`); }
 else if (cmd === 'remove') { B.items.splice(B.items.indexOf(item()), 1); save(`Removed ${id}`); }
 else if (cmd === 'checked') { B.checkedTikTok = now; save('TikTok marked as checked'); }
+else if (cmd === 'dates') save('Dates filled in');
 else if (cmd === 'validate') { check(); console.log(`OK, ${B.items.length} videos`); }
 else console.log(HELP);

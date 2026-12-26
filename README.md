@@ -30,6 +30,14 @@ git commit -am "Board: Apache is ready" && git push origin main
 | `posted` | Posted | Public on TikTok |
 | `queued` | Requested | Asked for, not started |
 
+## Dates
+
+The tool fills these in on every save, in New York time.
+
+- `posted` is the day an edit came out. It comes from the move to Posted, or from the TikTok video ID.
+- An edit that moves to Waiting to post gets an expected date 3 days later, 6 a day at most, then the next free day (`release.expected` is `true`).
+- `--release 2026-12-31` sets a firm date. `--release none` leaves an edit without one.
+
 `note` shows to everyone. Moves between lists show under Latest moves. `check`, `file` and the change log are not on the page, but this file is public, so keep private things out of all of them. Add covers only once a video is public.
 
 ## Read it from anywhere

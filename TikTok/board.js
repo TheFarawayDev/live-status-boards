@@ -27,17 +27,21 @@ const FK = 'board-follow'; let follow = {}; try { follow = JSON.parse(localStora
 const keep = () => { try { localStorage.setItem(FK, JSON.stringify(follow)); } catch {} };
 
 const day = s => new Date(s.length === 10 ? s + 'T12:00' : s).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
-const when = s => new Date(s).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+const when = s => { const d = new Date(s), t = d.toDateString() === new Date().toDateString(); return d.toLocaleString('en-US', t ? { hour: 'numeric', minute: '2-digit' } : { month: 'short', day: 'numeric' }); };
 const ago = s => { const m = Math.max(0, Math.round((Date.now() - new Date(s)) / 6e4)); return m < 1 ? 'Just updated' : m < 60 ? `Updated ${m} min ago` : m < 1440 ? `Updated ${Math.round(m / 60)} hr ago` : `Updated ${day(s)}`; };
 const left = d => Math.round((new Date(d + 'T12:00') - new Date(new Date().toDateString() + ' 12:00')) / 864e5);
-const due = i => { if (!i.release) return ''; const n = left(i.release.date); return n < 0 ? `Was due ${day(i.release.date)}` : n === 0 ? 'Out today' : n === 1 ? 'Out tomorrow' : `Out ${day(i.release.date)}`; };
+const iso = n => { const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() + n); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+const near = d => ({ 0: 'Today', '-1': 'Yesterday', 1: 'Tomorrow' })[left(d)] || day(d);
+const due = i => { if (!i.release) return ''; const n = left(i.release.date); if (i.release.expected) return n < 0 ? 'Any day now' : `Expected ${n < 2 ? near(i.release.date).toLowerCase() : day(i.release.date)}`; return n < 0 ? `Was due ${day(i.release.date)}` : n === 0 ? 'Out today' : n === 1 ? 'Out tomorrow' : `Out ${day(i.release.date)}`; };
 const caption = i => [i.description, i.tags.join(' ')].filter(Boolean).join(' ');
 const views = i => { const m = /([\d.,]+)\s*([KM]?)/i.exec(i.views || ''); return m ? parseFloat(m[1].replace(/,/g, '')) * ({ K: 1e3, M: 1e6 }[m[2].toUpperCase()] || 1) : -1; };
 const hay = i => [i.title, i.style, i.kind, KIND[i.kind], B.statuses[i.status], ...i.requestedBy, ...i.tags, i.description].join(' ').toLowerCase();
 const match = q => { const w = q.toLowerCase().split(/\s+/).filter(Boolean); return i => { const h = hay(i); return w.every(x => h.includes(x)); }; };
 const by = s => B.items.filter(i => i.status === s);
 const byDate = (a, b) => (a.release?.date || '9').localeCompare(b.release?.date || '9');
-const SORT = { new: (a, b) => b.updated.localeCompare(a.updated), az: (a, b) => a.title.localeCompare(b.title, 'en', { numeric: true }), views: (a, b) => views(b) - views(a) };
+const byPosted = (a, b) => (b.posted || '').localeCompare(a.posted || '');
+const waiting = i => i.release && i.status !== 'posted' && i.status !== 'queued';
+const SORT = { new: (a, b) => byPosted(a, b) || b.updated.localeCompare(a.updated), az: (a, b) => a.title.localeCompare(b.title, 'en', { numeric: true }), views: (a, b) => views(b) - views(a) };
 
 // ---- pieces
 const pic = i => el('span', { className: 'pic' }, i.cover ? el('img', { src: i.cover, alt: '', loading: 'lazy', decoding: 'async' }) : svg('k-' + (KIND[i.kind] ? i.kind : 'car')));
@@ -47,42 +51,60 @@ const step = i => Math.max(0, B.stages.indexOf(i.stage));
 const pct = i => i.progress ?? (step(i) + 1) * 20;
 const bar = i => { const b = el('span', { className: 'bar', role: 'progressbar', 'aria-valuenow': pct(i), 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-label': 'Progress' }, el('i')); b.style.setProperty('--p', pct(i) / 100); return b; };
 const doing = i => `${STAGE[i.stage] || 'Started'}${i.progress ? ` ${i.progress}%` : ''}`;
-const who = i => i.style + (i.requestedBy.length ? ` for ${i.requestedBy.join(', ')}` : '');
+const who = i => { const [a, ...b] = i.requestedBy; return i.style + (a ? ` for ${a}` : '') + (b.length ? ` +${b.length}` : ''); };
 const lane = i => el('li', {}, btn(i, 'lane', el('span', { className: 'l1' }, el('h3', { textContent: i.title }), el('span', { className: 'st' + (i.stage === 'planned' ? ' wait' : ''), textContent: doing(i) })), el('small', { textContent: who(i) }), bar(i)));
 const row = (i, tag) => el('li', {}, btn(i, 'row', pic(i), el('span', {}, el('h3', { textContent: i.title }), el('small', { textContent: who(i) })),
-  el('span', { className: 'end' }, i.release && i.status !== 'posted' ? el('span', { className: 'due', textContent: due(i) }) : tag ? el('span', { textContent: B.statuses[i.status] }) : i.views ? el('span', { textContent: i.views }) : null, follow[i.id] ? svg('i-star') : null)));
-const tile = i => el('li', {}, btn(i, 'tile glassy', pic(i), el('span', { className: 'cap' }, el('h3', { textContent: i.title }), el('small', { textContent: i.style }), i.views ? el('small', { textContent: `${i.views} views` }) : null)));
+  el('span', { className: 'end' }, tag === 'day' ? (i.status === 'posted' && i.views ? el('span', { textContent: `${i.views} views` }) : null) : waiting(i) ? el('span', { className: i.release.expected ? '' : 'due', textContent: i.release.expected && left(i.release.date) < 0 ? 'Any day' : near(i.release.date) }) : tag ? el('span', { textContent: B.statuses[i.status] }) : i.views ? el('span', { textContent: i.views }) : null, follow[i.id] ? svg('i-star') : null)));
+const tile = i => el('li', {}, btn(i, 'tile glassy', pic(i), el('span', { className: 'cap' }, el('h3', { textContent: i.title }), el('small', { textContent: i.style }), el('small', { textContent: [i.posted && near(i.posted), i.views && `${i.views} views`].filter(Boolean).join(', ') }))));
 const rows = (a, tag, quiet) => el('ul', { className: 'rows glassy' + (a.length > 1 && !tag ? ' two' : '') }, a.map(i => row(i, tag && !quiet)));
 const grid = a => el('ul', { className: 'grid' }, a.map(tile));
 const panel = a => el('ul', { className: 'lanes glassy' }, a.map(lane));
 const sec = (t, body, more) => el('section', {}, el('div', { className: 'head' }, el('h2', { textContent: t }), more ? el('button', { type: 'button', textContent: more[0], onclick: more[1] }) : null), body);
 const empty = (t, d, b) => el('div', { className: 'empty' }, el('b', { textContent: t }), d, b ? el('div', {}, el('button', { type: 'button', className: 'btn', textContent: b[0], onclick: b[1] })) : null);
-const changes = a => el('ol', { className: 'log glassy' }, a.map(l => el('li', {}, el('time', { textContent: when(l.at) }), el('button', { type: 'button', textContent: l.i.title, onclick: () => show(l.i) }), el('span', { textContent: /^(Moved|Added)/.test(l.text) ? `${l.i.style} ${l.text[0].toLowerCase()}${l.text.slice(1)}` : `${l.i.style}: ${l.text}` }))));
+const changes = a => el('ul', { className: 'rows glassy' }, a.map(l => el('li', {}, btn(l.i, 'row flat', el('span', {}, el('h3', { textContent: l.i.title }), el('small', { textContent: `${l.i.style} ${l.text[0].toLowerCase()}${l.text.slice(1)}` })), el('time', { className: 'end', textContent: when(l.at) })))));
 const allLog = f => B.items.flatMap(i => i.log.filter(l => f(l.text)).map(l => ({ ...l, i }))).sort((a, b) => b.at.localeCompare(a.at));
 
 // ---- views
-let allWork = false;
-function dates(a) {
-  const g = new Map(); for (const i of a) g.set(i.release.date, [...(g.get(i.release.date) || []), i]);
-  return el('ul', { className: 'dates' }, [...g].map(([d, x]) => { const n = left(d), t = new Date(d + 'T12:00'), f = o => t.toLocaleDateString('en-US', o);
-    return el('li', { className: 'date glassy' }, el('div', { className: 'cal' }, el('span', { textContent: f({ weekday: 'short' }) }), el('b', { textContent: f({ day: 'numeric' }) }), el('span', { textContent: f({ month: 'short' }) })),
-      el('div', {}, el('p', { className: 'in', textContent: n < 0 ? 'Date has passed' : n === 0 ? 'Out today' : n === 1 ? 'Out tomorrow' : `Out in ${n} days` }), el('ul', {}, x.map(i => el('li', {}, btn(i, 'mini', el('h3', { textContent: i.title }), el('small', { textContent: who(i) }))))))); }));
+let allWork = false, pick = '', stripX = null, allDay = '';
+// Release calendar: the last 3 days, today, and at least the next 5.
+function calendar() {
+  const today = iso(0), on = new Map(), put = (d, i) => on.set(d, [...(on.get(d) || []), i]);
+  for (const i of by('posted')) if (i.posted) put(i.posted, i);
+  for (const i of B.items.filter(waiting).sort((a, b) => !!a.release.expected - !!b.release.expected)) put(i.release.date < today ? today : i.release.date, i);
+  const last = Math.min(13, Math.max(5, ...[...on.keys()].map(left))), days = Array.from({ length: last + 4 }, (_, n) => iso(n - 3));
+  if (!days.includes(pick)) pick = today;
+  const part = d => { const a = on.get(d) || [], out = a.filter(i => i.status === 'posted').length, set = a.filter(i => i.status !== 'posted' && !i.release.expected).length; return { a, out, set, exp: a.length - out - set }; };
+  const sum = d => { const { a, out, set, exp } = part(d), n = left(d); return a.length ? [out && `${out} out`, set && `${set} set`, exp && `${exp} expected`].filter(Boolean).join(', ') : n > 0 ? '3 to 6 most days' : n === 0 ? 'None yet' : 'None'; };
+  const f = (d, o) => new Date(d + 'T12:00').toLocaleDateString('en-US', o);
+  const strip = el('div', { className: 'strip', role: 'group', 'aria-label': 'Pick a day' }, days.map(d => { const { a } = part(d), n = left(d);
+    return el('button', { type: 'button', className: 'cell' + (n < 0 ? ' gone' : ''), 'data-day': d, 'aria-pressed': String(d === pick), 'aria-label': `${f(d, { weekday: 'long', month: 'long', day: 'numeric' })}, ${sum(d)}`, onclick: () => { pick = d; draw(); $(`[data-day="${d}"]`)?.focus({ preventScroll: true }); } },
+      el('span', { textContent: n === 0 ? 'Today' : f(d, { weekday: 'short' }) }), el('b', { textContent: f(d, { day: 'numeric' }) }), el('small', { textContent: a.length ? `${a.length} ${n < 0 || (n === 0 && a.every(i => i.status === 'posted')) ? 'out' : a.length > 1 ? 'edits' : 'edit'}` : n > 0 ? '3 to 6' : 'None' })); }));
+  strip.onscroll = () => { stripX = strip.scrollLeft; };
+  const big = days.find(d => left(d) > 0 && part(d).set), names = big && part(big).a.filter(i => !i.release.expected).map(i => i.title);
+  const flag = big && big !== pick ? el('button', { type: 'button', className: 'flag', onclick: () => { pick = big; draw(); $(`[data-day="${big}"]`)?.scrollIntoView({ inline: 'center', block: 'nearest' }); } }, el('b', { textContent: `Out ${f(big, { weekday: 'short' })}, ${day(big)}` }), el('span', { textContent: names.join(', ') })) : null;
+  const { a } = part(pick), full = allDay === pick, cut = full ? a : a.slice(0, 6);
+  return el('div', { className: 'when glassy' }, strip, flag,
+    el('div', { className: 'dayhead' }, el('h3', { textContent: `${left(pick) === 0 ? 'Today' : f(pick, { weekday: 'long' })}, ${day(pick)}` }), a.length ? el('span', { textContent: sum(pick) }) : null),
+    a.length ? el('ul', { className: 'rows in' + (cut.length > 1 ? ' two' : '') }, cut.map(i => row(i, 'day')))
+      : el('div', { className: 'none' }, el('p', { textContent: left(pick) > 0 ? '3 to 6 edits come out most days. Nothing has a date for this one yet.' : left(pick) === 0 ? 'Nothing out yet today.' : 'Nothing came out this day.' }), left(pick) >= 0 ? el('button', { type: 'button', className: 'btn', textContent: "See what's waiting", onclick: () => openView('ready') }) : null),
+    a.length > 6 ? el('button', { type: 'button', className: 'more', textContent: full ? 'Show fewer' : `Show all ${a.length}`, onclick: () => { allDay = full ? '' : pick; draw(); } }) : null);
 }
 function home() {
-  const w = by('working').sort((a, b) => (b.progress ?? 0) - (a.progress ?? 0)), next = B.items.filter(i => i.release && i.status !== 'posted').sort(byDate), fr = by('friends'), po = by('posted'), fo = B.items.filter(i => follow[i.id]), mv = allLog(t => /^(Moved to|Added)/.test(t)).slice(0, 4);
+  const w = by('working').sort((a, b) => (b.progress ?? 0) - (a.progress ?? 0)), fr = by('friends'), po = by('posted').sort(SORT.views), fo = B.items.filter(i => follow[i.id]), mv = allLog(t => /^(Moved to|Added)/.test(t)).filter((l, n, a) => a.findIndex(x => x.i === l.i) === n).slice(0, 4);
   const cut = innerWidth < 860 ? 4 : 6, more = w.length > cut && [allWork ? 'Show fewer' : `All ${w.length}`, () => { allWork = !allWork; draw(); }], pair = el('div', { className: 'pair' });
   if (fr.length) pair.append(sec('Friends are previewing', rows(fr.slice(0, 4), true, true), fr.length > 4 && [`All ${fr.length}`, () => openView('friends')]));
   if (mv.length) pair.append(sec('Latest moves', changes(mv)));
-  return [next.length ? sec('Coming out', dates(next)) : null, fo.length ? sec('Following', rows(fo, true)) : null,
+  return [sec('Coming out', calendar()), fo.length ? sec('Following', rows(fo, true)) : null,
     sec('In the editor now', w.length ? panel(allWork ? w : w.slice(0, cut)) : empty('Nothing in the editor', 'New edits show up here as soon as work starts.'), more),
-    po.length ? sec('Out now', grid(po.slice(0, innerWidth < 860 ? 4 : 5)), [`All ${po.length}`, () => openView('posted')]) : null, pair];
+    po.length ? sec('Most watched', grid(po.slice(0, innerWidth < 860 ? 4 : 5)), [`All ${po.length}`, () => openView('posted', { sort: 'views' })]) : null, pair];
 }
 function list() {
   const s = S.view, base = by(s).filter(match(S.q)), a = base.filter(i => (!S.kind || i.kind === S.kind) && (!S.style || i.style === S.style)), other = S.q ? B.items.filter(match(S.q)).length - base.length : 0;
-  s === 'ready' && !S.sort ? a.sort(byDate) : S.sort && a.sort(SORT[S.sort]);
+  S.sort ? a.sort(SORT[S.sort]) : s === 'ready' ? a.sort(byDate) : s === 'posted' && a.sort(byPosted);
   const all = other > 0 ? [`Show ${other} in other lists`, () => go({ view: 'home', kind: '', style: '', sort: '' }, true)] : null;
   if (!a.length) return [S.q || S.kind || S.style ? empty('No match here', 'Try a shorter word or clear the filters.', all || ['Clear filters', () => go({ q: '', kind: '', style: '' })]) : empty({ friends: 'No previews right now', ready: 'Nothing waiting to post', posted: 'Nothing posted yet', queued: 'No open requests' }[s], 'This page updates by itself when that changes.')];
-  return [el('div', { style: 'margin-top:16px' }, s === 'posted' ? grid(a) : rows(a)), all ? el('p', { style: 'margin-top:20px' }, el('button', { type: 'button', className: 'btn', textContent: all[0], onclick: all[1] })) : null];
+  const g = s === 'ready' && !S.sort ? [['Date set', a.filter(i => i.release && !i.release.expected)], ['Expected', a.filter(i => i.release?.expected)], ['No date yet', a.filter(i => !i.release)]].filter(x => x[1].length) : [];
+  return [...(g.length > 1 ? g.map(([t, x]) => sec(`${t} ${x.length}`, rows(x))) : [el('div', { style: 'margin-top:16px' }, s === 'posted' ? grid(a) : rows(a))]), all ? el('p', { style: 'margin-top:20px' }, el('button', { type: 'button', className: 'btn', textContent: all[0], onclick: all[1] })) : null];
 }
 function results() {
   const a = B.items.filter(match(S.q)); if (!a.length) return [empty(`Nothing for "${S.q}"`, 'Try a shorter word, a brand or an @name.', ['Clear search', () => go({ q: '' })])];
@@ -99,13 +121,14 @@ function selects() {
 function draw() {
   if (!B) return;
   const V = VIEWS[S.view], y = scrollY, f = document.activeElement?.dataset?.id;
-  $('#nav').replaceChildren(...Object.entries(VIEWS).map(([k, v]) => { const n = k === 'home' ? '' : by(k).length, b = el('button', { type: 'button', onclick: () => openView(k) }, svg('i-' + k), el('b', { textContent: v.nav }), n !== '' ? el('small', { textContent: n }) : null); if (k === S.view) b.setAttribute('aria-current', 'page'); return b; }));
+  $('#nav').replaceChildren(...Object.entries(VIEWS).map(([k, v]) => { const n = k === 'home' ? '' : by(k).length, b = el('button', { type: 'button', onclick: () => openView(k) }, el('span', {}, svg('i-' + k), n !== '' ? el('small', { textContent: n }) : null), el('b', { textContent: v.nav })); if (k === S.view) b.setAttribute('aria-current', 'page'); return b; }));
   const found = S.q && S.view === 'home'; $('#title').textContent = found ? 'Search results' : V.title; $('#sub').textContent = found ? '' : V.sub; $('#sub').hidden = !!found;
   document.title = (S.view === 'home' ? '' : V.title + ', ') + '@_realdev release board';
   if (document.activeElement !== $('#q')) $('#q').value = S.q; $('#clear').hidden = !S.q;
   selects();
   $('#view').replaceChildren(...(found ? results() : S.view === 'home' ? home() : list()).filter(Boolean));
   if (f) $(`#view [data-id="${f}"]`)?.focus({ preventScroll: true });
+  const st = $('.strip'); if (st) st.scrollLeft = stripX ?? st.children[2].offsetLeft - 8;
   scrollTo(0, y); sheet(); stamp();
 }
 
@@ -118,7 +141,8 @@ function sheet() {
   const top = d.open && shown.includes(`"id":"${i.id}"`) ? $('.s-main')?.scrollTop || 0 : 0; shown = key;
   const facts = [];
   if (i.requestedBy.length) facts.push(['Requested by', i.requestedBy.join(', ')]);
-  if (!['posted', 'queued'].includes(i.status)) facts.push(['Release', i.release ? (i.release.label || due(i)) : 'No date set']);
+  if (!['posted', 'queued'].includes(i.status)) facts.push(['Release', i.release ? (i.release.label || due(i)) : 'No date yet']);
+  if (i.posted) facts.push(['Came out', near(i.posted)]);
   if (i.views) facts.push(['Views', `${i.views} as of ${day(B.checkedTikTok)}`]);
   if (i.note) facts.push(['Note', i.note]);
   const dl = f => el('dl', { className: 'facts' }, f.flatMap(([a, b]) => [el('dt', { textContent: a }), el('dd', { textContent: b })]));
