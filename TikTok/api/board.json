@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T16:31:21.389Z",
+ "updated": "2026-12-26T16:31:23.733Z",
  "checkedTikTok": "2026-12-26T15:50:22.000Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,43 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-type-10",
+   "title": "Type 10",
+   "kind": "tank",
+   "style": "Black and white cut-out edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@shirad450",
+    "@natsume.haruka.ri"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T16:31:23.733Z",
+   "log": [
+    {
+     "at": "2026-12-26T16:31:23.733Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T16:31:23.733Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T16:31:23.733Z",
+     "text": "5% done"
+    }
+   ]
+  },
   {
    "id": "req-m270a2-mlrs",
    "title": "M270A2 MLRS",
@@ -3420,30 +3457,6 @@
    "requestedBy": [
     "@catedraws",
     "@zariuswx"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "2 people asked",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "req-type-10",
-   "title": "Type 10",
-   "kind": "tank",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@shirad450",
-    "@natsume.haruka.ri"
    ],
    "description": null,
    "tags": [],
