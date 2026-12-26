@@ -9,6 +9,7 @@ const VIEWS = {
   friends: { nav: 'Friends', title: 'Friends preview', sub: 'On TikTok for friends only, before going public' },
   ready: { nav: 'Waiting', title: 'Waiting to post', sub: 'Finished edits that are not public yet' },
   posted: { nav: 'Posted', title: 'Posted', sub: 'Out now on TikTok' },
+  calendar: { title: 'Calendar', sub: 'Pick a day to see what came out or what is next' },
   queued: { nav: 'Requests', title: 'Requests', sub: 'Asked for in the comments, most asked for first. Not every request gets made' },
 };
 const KIND = { tank: 'Tanks and armor', car: 'Cars and SUVs', truck: 'Trucks', bike: 'Bikes', aircraft: 'Aircraft', helicopter: 'Helicopters', machine: 'Machines', nature: 'Nature' };
@@ -16,10 +17,10 @@ const STAGE = { planned: 'Planned', building: 'Building', rendering: 'Rendering'
 let B, ok = true, hits = new Set(), pushed = false, S = read();
 
 // ---- address bar: every view, search and video has its own link
-function read() { const p = new URLSearchParams(location.search), g = k => p.get(k) || ''; return { view: VIEWS[g('view')] ? g('view') : 'home', q: g('q'), kind: g('kind'), style: g('style'), sort: g('sort'), v: g('v') }; }
-function link(s = S) { const p = new URLSearchParams(); for (const k of ['view', 'q', 'kind', 'style', 'sort', 'v']) if (s[k] && s[k] !== 'home') p.set(k, s[k]); return location.pathname + (p.size ? '?' + p : ''); }
+function read() { const p = new URLSearchParams(location.search), g = k => p.get(k) || ''; return { view: VIEWS[g('view')] ? g('view') : 'home', q: g('q'), kind: g('kind'), style: g('style'), sort: g('sort'), v: g('v'), day: /^\d{4}-\d\d-\d\d$/.test(g('day')) ? g('day') : '' }; }
+function link(s = S) { const p = new URLSearchParams(); for (const k of ['view', 'day', 'q', 'kind', 'style', 'sort', 'v']) if (s[k] && s[k] !== 'home') p.set(k, s[k]); return location.pathname + (p.size ? '?' + p : ''); }
 const go = (c, push) => { S = { ...S, ...c }; history[push ? 'pushState' : 'replaceState'](null, '', link()); draw(); };
-const openView = (view, c = {}) => { pushed = false; go({ q: '', kind: '', style: '', sort: '', v: '', ...c, view }, true); scrollTo(0, 0); };
+const openView = (view, c = {}) => { pushed = false; go({ q: '', kind: '', style: '', sort: '', v: '', day: '', ...c, view }, true); scrollTo(0, 0); };
 addEventListener('popstate', () => { S = read(); pushed = false; draw(); });
 
 // ---- followed videos, kept on this device
@@ -65,38 +66,53 @@ const changes = a => el('ul', { className: 'rows glassy' }, a.map(l => el('li', 
 const allLog = f => B.items.flatMap(i => i.log.filter(l => f(l.text)).map(l => ({ ...l, i }))).sort((a, b) => b.at.localeCompare(a.at));
 
 // ---- views
-let allWork = false, pick = '', stripX = null, allDay = '';
-// Release calendar: the last 3 days, today, and at least the next 5.
-function calendar() {
-  const today = iso(0), on = new Map(), put = (d, i) => on.set(d, [...(on.get(d) || []), i]);
+let allWork = false;
+const fmt = (d, o) => new Date(d + 'T12:00').toLocaleDateString('en-US', o);
+// Every dated edit, grouped by day. Late ones with only an expected date count as today.
+function byDay() {
+  const on = new Map(), put = (d, i) => on.set(d, [...(on.get(d) || []), i]), today = iso(0);
   for (const i of by('posted')) if (i.posted) put(i.posted, i);
   for (const i of B.items.filter(waiting).sort((a, b) => !!a.release.expected - !!b.release.expected)) put(i.release.date < today ? today : i.release.date, i);
-  const last = Math.min(13, Math.max(5, ...[...on.keys()].map(left))), days = Array.from({ length: last + 4 }, (_, n) => iso(n - 3));
-  if (!days.includes(pick)) pick = today;
-  const part = d => { const a = on.get(d) || [], out = a.filter(i => i.status === 'posted').length, set = a.filter(i => i.status !== 'posted' && !i.release.expected).length; return { a, out, set, exp: a.length - out - set }; };
-  const sum = d => { const { a, out, set, exp } = part(d), n = left(d); return a.length ? [out && `${out} out`, set && `${set} set`, exp && `${exp} expected`].filter(Boolean).join(', ') : n > 0 ? '3 to 6 most days' : n === 0 ? 'None yet' : 'None'; };
-  const f = (d, o) => new Date(d + 'T12:00').toLocaleDateString('en-US', o);
-  const strip = el('div', { className: 'strip', role: 'group', 'aria-label': 'Pick a day' }, days.map(d => { const { a } = part(d), n = left(d);
-    return el('button', { type: 'button', className: 'cell' + (n < 0 ? ' gone' : ''), 'data-day': d, 'aria-pressed': String(d === pick), 'aria-label': `${f(d, { weekday: 'long', month: 'long', day: 'numeric' })}, ${sum(d)}`, onclick: () => { pick = d; draw(); $(`[data-day="${d}"]`)?.focus({ preventScroll: true }); } },
-      el('span', { textContent: n === 0 ? 'Today' : f(d, { weekday: 'short' }) }), el('b', { textContent: f(d, { day: 'numeric' }) }), el('small', { textContent: a.length ? `${a.length} ${n < 0 || (n === 0 && a.every(i => i.status === 'posted')) ? 'out' : a.length > 1 ? 'edits' : 'edit'}` : n > 0 ? '3 to 6' : 'None' })); }));
-  strip.onscroll = () => { stripX = strip.scrollLeft; };
-  const big = days.find(d => left(d) > 0 && part(d).set), names = big && part(big).a.filter(i => !i.release.expected).map(i => i.title);
-  const flag = big && big !== pick ? el('button', { type: 'button', className: 'flag', onclick: () => { pick = big; draw(); $(`[data-day="${big}"]`)?.scrollIntoView({ inline: 'center', block: 'nearest' }); } }, el('b', { textContent: `Out ${f(big, { weekday: 'short' })}, ${day(big)}` }), el('span', { textContent: names.join(', ') })) : null;
-  const { a } = part(pick), full = allDay === pick, cut = full ? a : a.slice(0, 6);
-  return el('div', { className: 'when glassy' }, strip, flag,
-    el('div', { className: 'dayhead' }, el('h3', { textContent: `${left(pick) === 0 ? 'Today' : f(pick, { weekday: 'long' })}, ${day(pick)}` }), a.length ? el('span', { textContent: sum(pick) }) : null),
-    a.length ? el('ul', { className: 'rows in' + (cut.length > 1 ? ' two' : '') }, cut.map(i => row(i, 'day')))
-      : el('div', { className: 'none' }, el('p', { textContent: left(pick) > 0 ? '3 to 6 edits come out most days. Nothing has a date for this one yet.' : left(pick) === 0 ? 'Nothing out yet today.' : 'Nothing came out this day.' }), left(pick) >= 0 ? el('button', { type: 'button', className: 'btn', textContent: "See what's waiting", onclick: () => openView('ready') }) : null),
-    a.length > 6 ? el('button', { type: 'button', className: 'more', textContent: full ? 'Show fewer' : `Show all ${a.length}`, onclick: () => { allDay = full ? '' : pick; draw(); } }) : null);
+  return on;
+}
+const part = (a = []) => { const out = a.filter(i => i.status === 'posted').length, set = a.filter(i => i.status !== 'posted' && !i.release.expected).length; return { out, set, exp: a.length - out - set }; };
+const sum = a => { const { out, set, exp } = part(a); return [out && `${out} out`, set && `${set} set`, exp && `${exp} expected`].filter(Boolean).join(', '); };
+const openDay = d => openView('calendar', { day: d });
+// Overview: only the nearest day with something still to come.
+function nearest() {
+  const on = byDay(), d = [...on.keys()].filter(d => left(d) >= 0 && on.get(d).some(waiting)).sort()[0];
+  if (!d) return empty('No dates yet', '3 to 6 edits come out most days. Dates show here once they are picked.');
+  const a = on.get(d).filter(waiting), n = left(d), { set, exp } = part(a), t = [...new Set(a.map(i => i.title.split(',')[0]))];
+  return el('button', { type: 'button', className: 'date glassy' + (a.some(i => hits.has(i.id)) ? ' hit' : ''), onclick: () => openDay(d) },
+    el('span', { className: 'cal' }, el('span', { textContent: fmt(d, { weekday: 'short' }) }), el('b', { textContent: fmt(d, { day: 'numeric' }) }), el('span', { textContent: fmt(d, { month: 'short' }) })),
+    el('span', { className: 'info' }, el('span', { className: 'in', textContent: n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : `In ${n} days` }), el('h3', { textContent: `${a.length} edit${a.length > 1 ? 's' : ''}${exp ? ' expected' : ''}` }), el('small', { textContent: t.join(', ') })));
+}
+function calendar() {
+  const on = byDay(), today = iso(0), sel = S.day || today, y = +sel.slice(0, 4), m = +sel.slice(5, 7) - 1, key = (y, m, d = 1) => { const t = new Date(y, m, d, 12); return `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`; };
+  const all = [...on.keys(), today].sort(), min = all[0].slice(0, 7), next = key(+today.slice(0, 4), +today.slice(5, 7)).slice(0, 7), max = [all.at(-1).slice(0, 7), next].sort()[1];
+  const turn = n => { const k = key(y, m + n).slice(0, 7); go({ day: today.startsWith(k) ? today : all.find(d => d.startsWith(k)) || k + '-01' }); };
+  const arrow = (n, name) => el('button', { type: 'button', className: 'round', 'aria-label': name, disabled: n < 0 ? sel.slice(0, 7) <= min : sel.slice(0, 7) >= max, onclick: () => turn(n) }, svg(n < 0 ? 'i-left' : 'i-right'));
+  const cells = Array.from({ length: new Date(y, m + 1, 0).getDate() }, (_, i) => key(y, m, i + 1)).map((d, i) => { const a = on.get(d), p = part(a);
+    const b = el('button', { type: 'button', className: 'cell' + (d === today ? ' now' : '') + (a ? '' : ' none'), 'data-day': d, 'aria-pressed': String(d === sel), 'aria-label': `${fmt(d, { weekday: 'long', month: 'long', day: 'numeric' })}, ${sum(a) || 'nothing listed'}`, onclick: () => { go({ day: d }); $(`[data-day="${d}"]`)?.focus({ preventScroll: true }); } },
+      el('span', { textContent: i + 1 }), el('span', { className: 'pills' }, ['out', 'set', 'exp'].map(k => p[k] ? el('i', { className: k, textContent: p[k] }) : null)));
+    if (!i) b.style.gridColumnStart = new Date(d + 'T12:00').getDay() + 1; return b; });
+  const a = on.get(sel) || [], n = left(sel);
+  return [el('div', { className: 'calwrap' },
+    el('div', { className: 'month glassy' }, el('div', { className: 'mhead' }, arrow(-1, 'Previous month'), el('h2', { 'aria-live': 'polite', textContent: fmt(sel, { month: 'long', year: 'numeric' }) }), arrow(1, 'Next month')),
+      el('div', { className: 'week', 'aria-hidden': 'true' }, ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map(t => el('span', { textContent: t }))),
+      el('div', { className: 'days', role: 'group', 'aria-label': 'Days' }, cells),
+      el('p', { className: 'key' }, [['out', 'Out'], ['set', 'Date set'], ['exp', 'Expected']].map(([k, t]) => el('span', {}, el('i', { className: k }), t)))),
+    el('div', { className: 'daylist' }, el('div', { className: 'head' }, el('h2', { textContent: `${near(sel) === day(sel) ? fmt(sel, { weekday: 'long' }) : near(sel)}, ${day(sel)}` }), a.length ? el('span', { textContent: sum(a) }) : null),
+      a.length ? el('ul', { className: 'rows glassy' }, a.map(i => row(i, 'day'))) : empty(n > 0 ? 'Nothing picked yet' : n === 0 ? 'Nothing out yet today' : 'Nothing came out', n >= 0 ? '3 to 6 edits come out most days.' : 'Pick a day with a number on it.', n >= 0 ? ["See what's waiting", () => openView('ready')] : null)))];
 }
 function home() {
-  const w = by('working').sort((a, b) => (b.progress ?? 0) - (a.progress ?? 0)), fr = by('friends'), po = by('posted').sort(SORT.views), fo = B.items.filter(i => follow[i.id]), mv = allLog(t => /^(Moved to|Added)/.test(t)).filter((l, n, a) => a.findIndex(x => x.i === l.i) === n).slice(0, 4);
+  const w = by('working').sort((a, b) => (b.progress ?? 0) - (a.progress ?? 0)), fr = by('friends'), po = by('posted').sort(byPosted), fo = B.items.filter(i => follow[i.id]), mv = allLog(t => /^(Moved to|Added)/.test(t)).filter((l, n, a) => a.findIndex(x => x.i === l.i) === n).slice(0, 4);
   const cut = innerWidth < 860 ? 4 : 6, more = w.length > cut && [allWork ? 'Show fewer' : `All ${w.length}`, () => { allWork = !allWork; draw(); }], pair = el('div', { className: 'pair' });
   if (fr.length) pair.append(sec('Friends are previewing', rows(fr.slice(0, 4), true, true), fr.length > 4 && [`All ${fr.length}`, () => openView('friends')]));
   if (mv.length) pair.append(sec('Latest moves', changes(mv)));
-  return [sec('Coming out', calendar()), fo.length ? sec('Following', rows(fo, true)) : null,
+  return [sec('Coming out', nearest(), ['All', () => openDay(iso(0))]), fo.length ? sec('Following', rows(fo, true)) : null,
     sec('In the editor now', w.length ? panel(allWork ? w : w.slice(0, cut)) : empty('Nothing in the editor', 'New edits show up here as soon as work starts.'), more),
-    po.length ? sec('Most watched', grid(po.slice(0, innerWidth < 860 ? 4 : 5)), [`All ${po.length}`, () => openView('posted', { sort: 'views' })]) : null, pair];
+    po.length ? sec('Just came out', grid(po.slice(0, innerWidth < 860 ? 4 : 5)), [`All ${po.length}`, () => openView('posted')]) : null, pair];
 }
 function list() {
   const s = S.view, base = by(s).filter(match(S.q)), a = base.filter(i => (!S.kind || i.kind === S.kind) && (!S.style || i.style === S.style)), other = S.q ? B.items.filter(match(S.q)).length - base.length : 0;
@@ -112,7 +128,7 @@ function results() {
 }
 
 function selects() {
-  const home = S.view === 'home'; $('#filters').hidden = home; if (home) return;
+  const home = S.view === 'home' || S.view === 'calendar'; $('#filters').hidden = home; if (home) return;
   const a = by(S.view), fill = (id, label, vals, name) => { const e = $(id), n = v => a.filter(i => i[id.slice(1)] === v).length; e.replaceChildren(el('option', { value: '', textContent: label }), ...vals.map(v => el('option', { value: v, textContent: `${name(v)} (${n(v)})` }))); e.value = S[id.slice(1)]; if (!e.value) S[id.slice(1)] = e.value = ''; e.classList.toggle('on', !!e.value); };
   fill('#kind', 'Vehicle', Object.keys(KIND).filter(k => a.some(i => i.kind === k)), k => KIND[k]);
   fill('#style', 'Style', [...new Set(a.map(i => i.style))].sort(), v => v);
@@ -121,14 +137,13 @@ function selects() {
 function draw() {
   if (!B) return;
   const V = VIEWS[S.view], y = scrollY, f = document.activeElement?.dataset?.id;
-  $('#nav').replaceChildren(...Object.entries(VIEWS).map(([k, v]) => { const n = k === 'home' ? '' : by(k).length, b = el('button', { type: 'button', onclick: () => openView(k) }, el('span', {}, svg('i-' + k), n !== '' ? el('small', { textContent: n }) : null), el('b', { textContent: v.nav })); if (k === S.view) b.setAttribute('aria-current', 'page'); return b; }));
+  $('#nav').replaceChildren(...Object.entries(VIEWS).filter(x => x[1].nav).map(([k, v]) => { const n = k === 'home' ? '' : by(k).length, b = el('button', { type: 'button', onclick: () => openView(k) }, el('span', {}, svg('i-' + k), n !== '' ? el('small', { textContent: n }) : null), el('b', { textContent: v.nav })); if (k === S.view || (k === 'home' && S.view === 'calendar')) b.setAttribute('aria-current', 'page'); return b; }));
   const found = S.q && S.view === 'home'; $('#title').textContent = found ? 'Search results' : V.title; $('#sub').textContent = found ? '' : V.sub; $('#sub').hidden = !!found;
   document.title = (S.view === 'home' ? '' : V.title + ', ') + '@_realdev release board';
   if (document.activeElement !== $('#q')) $('#q').value = S.q; $('#clear').hidden = !S.q;
-  selects();
-  $('#view').replaceChildren(...(found ? results() : S.view === 'home' ? home() : list()).filter(Boolean));
+  $('#tools').hidden = S.view === 'calendar'; $('#back').hidden = S.view !== 'calendar'; selects();
+  $('#view').replaceChildren(...(found ? results() : S.view === 'home' ? home() : S.view === 'calendar' ? calendar() : list()).filter(Boolean));
   if (f) $(`#view [data-id="${f}"]`)?.focus({ preventScroll: true });
-  const st = $('.strip'); if (st) st.scrollLeft = stripX ?? st.children[2].offsetLeft - 8;
   scrollTo(0, y); sheet(); stamp();
 }
 
@@ -189,6 +204,7 @@ $('#q').onkeydown = e => { if (e.key === 'Enter') $('#q').blur(); };
 $('#clear').onclick = () => { $('#q').value = ''; go({ q: '' }); $('#q').focus(); };
 for (const k of ['kind', 'style', 'sort']) $('#' + k).onchange = e => go({ [k]: e.target.value });
 $('#live').onclick = async () => { $('#ago').textContent = 'Checking'; await Promise.all([site(), repo()]); stamp(); };
+$('#back').onclick = () => openView('home');
 $('.plate').onclick = e => { e.preventDefault(); openView('home'); };
 addEventListener('keydown', e => { if (e.key === '/' && !$('#sheet').open && !/INPUT|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); $('#q').focus(); } });
 let W = innerWidth; addEventListener('resize', () => { if (innerWidth !== W) { W = innerWidth; draw(); } });

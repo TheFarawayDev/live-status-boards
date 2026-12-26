@@ -15,7 +15,7 @@
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="board.css?v=7">
+<link rel="stylesheet" href="board.css?v=8">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -25,6 +25,8 @@
 <symbol id="i-posted" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="m10 8.500 5 3.500-5 3.500z"/></symbol>
 <symbol id="i-queued" viewBox="0 0 24 24"><path d="M4 5h16v11H11l-4 4v-4H4zM8 9h8M8 12h5"/></symbol>
 <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6"/><path d="m15 15 5 5"/></symbol>
+<symbol id="i-left" viewBox="0 0 24 24"><path d="m14.5 5.5-6.500 6.500 6.500 6.500"/></symbol>
+<symbol id="i-right" viewBox="0 0 24 24"><path d="m9.500 5.500 6.500 6.500-6.500 6.500"/></symbol>
 <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
 <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 4 2.400 5 5.600.7-4.100 3.800 1.100 5.500-5-2.800L7 19l1.100-5.500L4 9.700 9.600 9z"/></symbol>
 <symbol id="k-tank" viewBox="0 0 32 32"><path fill-rule="evenodd" d="M24 3v6h-2V3zM9 9h13l3 6H7zM16 10.500a2.500 2.500 0 1 0 0 5zM3 16h26v4H3zM3 21h7v8H3zM22 21h7v8h-7zM11 21h10v4H11z"/></symbol>
@@ -45,7 +47,7 @@
 
 <main id="main">
   <p class="news" id="news" role="status"></p>
-  <h1 id="title">Release board</h1>
+  <div class="title"><button id="back" class="round" type="button" aria-label="Back to overview" hidden><svg class="ic" aria-hidden="true"><use href="#i-left"/></svg></button><h1 id="title">Release board</h1></div>
   <p class="sub" id="sub"></p>
   <div class="tools glass" id="tools">
     <div class="search">
@@ -65,7 +67,7 @@
 <dialog class="glass" id="sheet" aria-labelledby="s-title"><div id="s-body"></div></dialog>
 
 <footer><p>Updates by itself. Requests come from the comments on <a href="https://www.tiktok.com/@_realdev" rel="noopener">@_realdev</a>. Building something with this? Use the <a href="api/board.json">open data</a></p></footer>
-<script type="module" src="board.js?v=7"></script>
+<script type="module" src="board.js?v=8"></script>
 <noscript><p>This board needs JavaScript. The raw list is at <a href="api/board.json">api/board.json</a>.</p></noscript>
 </body>
 </html>

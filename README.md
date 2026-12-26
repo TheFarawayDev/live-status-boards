@@ -61,6 +61,6 @@ Pages can lag behind when many changes are pushed in an hour. Open boards also r
 
 ## Links
 
-Every list, search and video has its own address, such as `?view=ready&kind=tank`, `?q=jeep` or `?v=tacoma-headbop`. After changing `board.css` or `board.js`, raise the `?v=` number on both in `TikTok/index.html` so browsers fetch the new copy.
+Every list, search and video has its own address, such as `?view=ready&kind=tank`, `?q=jeep`, `?view=calendar&day=2026-12-24` or `?v=tacoma-headbop`. After changing `board.css` or `board.js`, raise the `?v=` number on both in `TikTok/index.html` so browsers fetch the new copy.
 
 Fonts: Barlow and Barlow Condensed, SIL Open Font License (`TikTok/fonts/LICENSE.txt`).
