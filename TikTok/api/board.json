@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-25T22:58:00-05:00",
+ "updated": "2026-12-26T04:06:48.871Z",
  "checkedTikTok": "2026-12-25T22:54:00-05:00",
  "statuses": {
   "working": "Being made",
@@ -22,6 +22,130 @@
  ],
  "items": [
   {
+   "id": "ram-bob-alight-motion",
+   "title": "Dodge Ram bob in Alight Motion",
+   "kind": "truck",
+   "style": "Alight Motion project",
+   "status": "friends",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": "car_bob_ram_lite.xml",
+   "check": null,
+   "updated": "2026-12-26T04:06:48.850Z",
+   "log": [
+    {
+     "at": "2026-12-26T04:06:48.850Z",
+     "text": "Moved to Friends preview"
+    }
+   ]
+  },
+  {
+   "id": "laredo-hologram",
+   "title": "2018 Jeep Grand Cherokee Laredo",
+   "kind": "car",
+   "style": "Hologram edit",
+   "status": "posted",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [],
+   "description": "2018 Jeep Grand Cherokee Laredo 4x4. Inspired by @shxbxnv",
+   "tags": [
+    "#jeep",
+    "#grandcherokee",
+    "#laredo",
+    "#4x4",
+    "#edit"
+   ],
+   "cover": "covers/laredo-hologram.webp",
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": "grand_cherokee_laredo_4x4_edit.mp4",
+   "check": null,
+   "updated": "2026-12-26T04:06:48.787Z",
+   "log": [
+    {
+     "at": "2026-12-26T04:06:48.787Z",
+     "text": "Moved to Posted"
+    }
+   ]
+  },
+  {
+   "id": "peterbilt-389-spin",
+   "title": "Peterbilt 389 semi",
+   "kind": "truck",
+   "style": "Spin and info edit",
+   "status": "posted",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@bentleythegoat_1"
+   ],
+   "description": "Peterbilt 389 semi, requested by @bentleythegoat_1 in the comments. Inspired by @shxbxnv",
+   "tags": [
+    "#peterbilt",
+    "#semi",
+    "#trucks",
+    "#389",
+    "#edit"
+   ],
+   "cover": "covers/peterbilt-389-spin.webp",
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": "peterbilt_389_semi_spin_info_edit.mp4",
+   "check": null,
+   "updated": "2026-12-26T04:06:48.766Z",
+   "log": [
+    {
+     "at": "2026-12-26T04:06:48.766Z",
+     "text": "Moved to Posted"
+    }
+   ]
+  },
+  {
+   "id": "maus-spin",
+   "title": "Panzer VIII Maus",
+   "kind": "tank",
+   "style": "Spin and info edit",
+   "status": "posted",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [],
+   "description": "Panzer VIII Maus, 188 tons. Only two were built. Inspired by @shxbxnv",
+   "tags": [
+    "#maus",
+    "#tank",
+    "#ww2",
+    "#tankedit",
+    "#edit"
+   ],
+   "cover": "covers/maus-spin.webp",
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": "panzer_viii_maus_spin_info_edit.mp4",
+   "check": null,
+   "updated": "2026-12-26T04:06:48.739Z",
+   "log": [
+    {
+     "at": "2026-12-26T04:06:48.739Z",
+     "text": "Moved to Posted"
+    }
+   ]
+  },
+  {
    "id": "apache-edit",
    "title": "AH-64 Apache",
    "kind": "helicopter",
@@ -38,8 +162,8 @@
    "views": null,
    "note": "Real pictures, cut out and cut to the beat",
    "file": "apache_edit.mp4",
-   "check": "May already be finished: one locked cover could be this or the Black Hawk",
-   "updated": "2026-12-25T22:58:00-05:00",
+   "check": null,
+   "updated": "2026-12-26T04:06:48.871Z",
    "log": []
   },
   {
@@ -298,89 +422,6 @@
    "note": null,
    "file": "tiger1_headbop.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "laredo-hologram",
-   "title": "2018 Jeep Grand Cherokee Laredo",
-   "kind": "car",
-   "style": "Hologram edit",
-   "status": "friends",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [],
-   "description": "2018 Jeep Grand Cherokee Laredo 4x4. Inspired by @shxbxnv",
-   "tags": [
-    "#jeep",
-    "#grandcherokee",
-    "#laredo",
-    "#4x4",
-    "#edit"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": "grand_cherokee_laredo_4x4_edit.mp4",
-   "check": "On the profile, but the public or friends icon was cut off when last checked",
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "peterbilt-389-spin",
-   "title": "Peterbilt 389 semi",
-   "kind": "truck",
-   "style": "Spin and info edit",
-   "status": "friends",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@bentleythegoat_1"
-   ],
-   "description": "Peterbilt 389 semi, requested by @bentleythegoat_1 in the comments. Inspired by @shxbxnv",
-   "tags": [
-    "#peterbilt",
-    "#semi",
-    "#trucks",
-    "#389",
-    "#edit"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": "peterbilt_389_semi_spin_info_edit.mp4",
-   "check": "On the profile, but the public or friends icon was cut off when last checked",
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "maus-spin",
-   "title": "Panzer VIII Maus",
-   "kind": "tank",
-   "style": "Spin and info edit",
-   "status": "friends",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [],
-   "description": "Panzer VIII Maus, 188 tons. Only two were built. Inspired by @shxbxnv",
-   "tags": [
-    "#maus",
-    "#tank",
-    "#ww2",
-    "#tankedit",
-    "#edit"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": "panzer_viii_maus_spin_info_edit.mp4",
-   "check": "On the profile, but the public or friends icon was cut off when last checked",
    "updated": "2026-12-25T22:58:00-05:00",
    "log": []
   },
@@ -748,34 +789,13 @@
     "#greenscreen",
     "#edit"
    ],
-   "cover": null,
+   "cover": "covers/ratte-headbop.webp",
    "url": null,
    "views": null,
    "note": null,
    "file": "ratte_headbop.mp4",
-   "check": "On the profile, but the public or friends icon was cut off when last checked",
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "ram-bob-alight-motion",
-   "title": "Dodge Ram bob in Alight Motion",
-   "kind": "truck",
-   "style": "Alight Motion project",
-   "status": "posted",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": "car_bob_ram_lite.xml",
-   "check": "On the profile, but the public or friends icon was cut off when last checked",
-   "updated": "2026-12-25T22:58:00-05:00",
+   "check": null,
+   "updated": "2026-12-26T04:06:48.806Z",
    "log": []
   },
   {
@@ -799,13 +819,13 @@
     "#greenscreen",
     "#edit"
    ],
-   "cover": null,
+   "cover": "covers/t90m-headbop.webp",
    "url": null,
    "views": null,
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:06:48.829Z",
    "log": []
   },
   {
