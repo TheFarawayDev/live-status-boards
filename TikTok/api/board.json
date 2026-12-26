@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T17:21:06.617Z",
+ "updated": "2026-12-26T17:21:09.013Z",
  "checkedTikTok": "2026-12-26T16:45:41.754Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,97 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-tiv-2-storm-chaser",
+   "title": "TIV 2 storm chaser",
+   "kind": "truck",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-05",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@kaboomn1993r",
+    "@lorenzserrano2",
+    "@fizi_editsz",
+    "@nullthagoocat",
+    "@spiderman_kay123"
+   ],
+   "description": "TIV 2 headbop, flaps down and spikes in 🌪️ Requested by @kaboomn1993r @lorenzserrano2 @fizi_editsz @nullthagoocat @spiderman_kay123. Green screen at the end.",
+   "tags": [
+    "#tiv2",
+    "#stormchaser",
+    "#tornado",
+    "#headbop",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T17:21:09.013Z",
+   "log": [
+    {
+     "at": "2026-12-26T16:02:22.770Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T16:02:22.770Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T16:02:22.770Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T16:04:41.940Z",
+     "text": "0% done"
+    },
+    {
+     "at": "2026-12-26T16:33:44.709Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T16:33:44.709Z",
+     "text": "10% done"
+    },
+    {
+     "at": "2026-12-26T16:38:20.861Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T16:38:20.861Z",
+     "text": "50% done"
+    },
+    {
+     "at": "2026-12-26T16:49:10.238Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T16:49:10.238Z",
+     "text": "85% done"
+    },
+    {
+     "at": "2026-12-26T17:10:34.779Z",
+     "text": "92% done"
+    },
+    {
+     "at": "2026-12-26T17:19:46.391Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-26T17:21:09.013Z",
+     "text": "Moved to Waiting to post"
+    }
+   ],
+   "undated": false
+  },
   {
    "id": "req-ee-t1-osorio",
    "title": "EE-T1 Osorio",
@@ -983,87 +1074,6 @@
     {
      "at": "2026-12-26T16:17:18.018Z",
      "text": "Moved to Waiting to post"
-    }
-   ],
-   "undated": false
-  },
-  {
-   "id": "req-tiv-2-storm-chaser",
-   "title": "TIV 2 storm chaser",
-   "kind": "truck",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": {
-    "date": "2027-01-05",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@kaboomn1993r",
-    "@lorenzserrano2",
-    "@fizi_editsz",
-    "@nullthagoocat",
-    "@spiderman_kay123"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T17:19:46.391Z",
-   "log": [
-    {
-     "at": "2026-12-26T16:02:22.770Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-26T16:02:22.770Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-26T16:02:22.770Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-26T16:04:41.940Z",
-     "text": "0% done"
-    },
-    {
-     "at": "2026-12-26T16:33:44.709Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-26T16:33:44.709Z",
-     "text": "10% done"
-    },
-    {
-     "at": "2026-12-26T16:38:20.861Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-26T16:38:20.861Z",
-     "text": "50% done"
-    },
-    {
-     "at": "2026-12-26T16:49:10.238Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-26T16:49:10.238Z",
-     "text": "85% done"
-    },
-    {
-     "at": "2026-12-26T17:10:34.779Z",
-     "text": "92% done"
-    },
-    {
-     "at": "2026-12-26T17:19:46.391Z",
-     "text": "98% done"
     }
    ],
    "undated": false
