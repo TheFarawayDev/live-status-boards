@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T04:34:03.938Z",
+ "updated": "2026-12-26T04:34:37.147Z",
  "checkedTikTok": "2026-12-26T04:32:42.000Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,46 @@
   "done"
  ],
  "items": [
+  {
+   "id": "armada-2022-hologram",
+   "title": "2022 Nissan Armada, gray",
+   "kind": "car",
+   "style": "Hologram edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [],
+   "description": "2022 Nissan Armada spec screen. 5.6L V8, 400 hp, made for a follower's own truck.",
+   "tags": [
+    "#nissan",
+    "#armada",
+    "#nissanarmada",
+    "#caredit",
+    "#hologram"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "Finished, not seen in the uploads yet",
+   "file": "nissan_armada_2022_hologram_edit.mp4",
+   "check": null,
+   "updated": "2026-12-26T04:34:37.147Z",
+   "log": [
+    {
+     "at": "2026-12-26T04:34:03.938Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T04:34:03.938Z",
+     "text": "90% done"
+    },
+    {
+     "at": "2026-12-26T04:34:37.147Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "laredo-alight-motion",
    "title": "2018 Grand Cherokee Laredo in Alight Motion",
@@ -342,36 +382,6 @@
     {
      "at": "2026-12-26T04:34:03.908Z",
      "text": "80% done"
-    }
-   ]
-  },
-  {
-   "id": "armada-2022-hologram",
-   "title": "2022 Nissan Armada, gray",
-   "kind": "car",
-   "style": "Hologram edit",
-   "status": "working",
-   "stage": "checking",
-   "progress": 90,
-   "release": null,
-   "requestedBy": [],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Glowing line art, like the Traverse edit",
-   "file": "nissan_armada_2022_hologram_edit.mp4",
-   "check": null,
-   "updated": "2026-12-26T04:34:03.938Z",
-   "log": [
-    {
-     "at": "2026-12-26T04:34:03.938Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-26T04:34:03.938Z",
-     "text": "90% done"
     }
    ]
   },
