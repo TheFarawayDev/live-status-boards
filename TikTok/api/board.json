@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T16:38:21.097Z",
+ "updated": "2026-12-26T16:39:21.692Z",
  "checkedTikTok": "2026-12-26T15:50:22.000Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,80 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-altay",
+   "title": "Altay",
+   "kind": "tank",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2026-12-29",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@kayserilieditor",
+    "@vapex114",
+    "@dmitry_medvedev_tfr"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T16:39:21.692Z",
+   "log": [
+    {
+     "at": "2026-12-26T16:02:22.491Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T16:02:22.491Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T16:02:22.491Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T16:14:00.067Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T16:14:00.067Z",
+     "text": "15% done"
+    },
+    {
+     "at": "2026-12-26T16:19:36.082Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T16:19:36.082Z",
+     "text": "30% done"
+    },
+    {
+     "at": "2026-12-26T16:33:44.513Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T16:33:44.513Z",
+     "text": "85% done"
+    },
+    {
+     "at": "2026-12-26T16:38:20.778Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-26T16:39:21.692Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-ram-trx",
    "title": "Ram TRX",
@@ -705,72 +779,6 @@
     {
      "at": "2026-12-26T16:33:44.612Z",
      "text": "30% done"
-    }
-   ]
-  },
-  {
-   "id": "req-altay",
-   "title": "Altay",
-   "kind": "tank",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@kayserilieditor",
-    "@vapex114",
-    "@dmitry_medvedev_tfr"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T16:38:20.778Z",
-   "log": [
-    {
-     "at": "2026-12-26T16:02:22.491Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-26T16:02:22.491Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-26T16:02:22.491Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-26T16:14:00.067Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-26T16:14:00.067Z",
-     "text": "15% done"
-    },
-    {
-     "at": "2026-12-26T16:19:36.082Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-26T16:19:36.082Z",
-     "text": "30% done"
-    },
-    {
-     "at": "2026-12-26T16:33:44.513Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-26T16:33:44.513Z",
-     "text": "85% done"
-    },
-    {
-     "at": "2026-12-26T16:38:20.778Z",
-     "text": "98% done"
     }
    ]
   },
