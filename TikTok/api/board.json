@@ -4,8 +4,8 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T04:06:48.871Z",
- "checkedTikTok": "2026-12-25T22:54:00-05:00",
+ "updated": "2026-12-26T04:34:03.938Z",
+ "checkedTikTok": "2026-12-26T04:32:42.000Z",
  "statuses": {
   "working": "Being made",
   "friends": "Friends preview",
@@ -22,11 +22,11 @@
  ],
  "items": [
   {
-   "id": "ram-bob-alight-motion",
-   "title": "Dodge Ram bob in Alight Motion",
-   "kind": "truck",
+   "id": "laredo-alight-motion",
+   "title": "2018 Grand Cherokee Laredo in Alight Motion",
+   "kind": "car",
    "style": "Alight Motion project",
-   "status": "friends",
+   "status": "ready",
    "stage": null,
    "progress": null,
    "release": null,
@@ -36,14 +36,184 @@
    "cover": null,
    "url": null,
    "views": null,
+   "note": "Project file, 3.7 MB",
+   "file": "car_bob_jeep_laredo.xml",
+   "check": null,
+   "updated": "2026-12-26T04:34:03.879Z",
+   "log": [
+    {
+     "at": "2026-12-26T04:34:03.879Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-26T04:34:03.879Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
+  {
+   "id": "police-interceptor-edit",
+   "title": "Ford Police Interceptor",
+   "kind": "car",
+   "style": "Black and white cut-out edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@astrokills1"
+   ],
+   "description": "Ford Police Interceptor Utility, requested by @astrokills1. Style by @shxkil_. Flash warning. Photos: archive.org/details/dsc-01268, CC BY 4.0, edited",
+   "tags": [
+    "#ford",
+    "#policecar",
+    "#interceptor",
+    "#caredit",
+    "#edit"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "Finished, not seen in the uploads yet",
+   "file": "ford_interceptor_edit.mp4",
+   "check": null,
+   "updated": "2026-12-26T04:34:03.845Z",
+   "log": [
+    {
+     "at": "2026-12-26T04:34:03.845Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-26T04:34:03.845Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
+  {
+   "id": "police-interceptor-headbop",
+   "title": "Ford Police Interceptor",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@astrokills1"
+   ],
+   "description": "Ford Police Interceptor headbop, requested by @astrokills1. Lights on. Green screen at the end, free to use. Inspired by @mapix30",
+   "tags": [
+    "#ford",
+    "#policecar",
+    "#interceptor",
+    "#headbop",
+    "#greenscreen"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "Finished, not seen in the uploads yet",
+   "file": "ford_police_interceptor_headbop_greenscreen.mp4",
+   "check": null,
+   "updated": "2026-12-26T04:34:03.808Z",
+   "log": [
+    {
+     "at": "2026-12-26T04:34:03.808Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
+  {
+   "id": "apache-edit",
+   "title": "AH-64 Apache",
+   "kind": "helicopter",
+   "style": "Cut-out edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [],
+   "description": "AH-64 Apache. Edit inspiration from @cultradmir. Photos: Ministerie van Defensie (defensie.nl), CC BY-SA 4.0, edited",
+   "tags": [
+    "#apache",
+    "#ah64",
+    "#helicopter",
+    "#military",
+    "#edit"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "Finished, not seen in the uploads yet",
+   "file": "apache_edit.mp4",
+   "check": null,
+   "updated": "2026-12-26T04:34:03.766Z",
+   "log": [
+    {
+     "at": "2026-12-26T04:34:03.766Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
+  {
+   "id": "armada-2022-headbop",
+   "title": "2022 Nissan Armada, gray",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [],
+   "description": "2022 Nissan Armada headbop, requested by a follower. Sunset, rainbow and one big V8. Green screen at the end, free to use. Inspired by @mapix30",
+   "tags": [
+    "#nissan",
+    "#armada",
+    "#headbop",
+    "#suv",
+    "#greenscreen"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "Uploaded and locked, ready to go public",
+   "file": "nissan_armada_2022_gray_headbop_greenscreen.mp4",
+   "check": null,
+   "updated": "2026-12-26T04:32:42.000Z",
+   "log": [
+    {
+     "at": "2026-12-26T04:32:42.000Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
+  {
+   "id": "ram-bob-alight-motion",
+   "title": "Dodge Ram bob in Alight Motion",
+   "kind": "truck",
+   "style": "Alight Motion project",
+   "status": "posted",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [],
+   "description": "Proof they were done in alight motion.",
+   "tags": [],
+   "cover": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722924951065365791",
+   "views": "2,339",
    "note": null,
    "file": "car_bob_ram_lite.xml",
    "check": null,
-   "updated": "2026-12-26T04:06:48.850Z",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": [
     {
      "at": "2026-12-26T04:06:48.850Z",
      "text": "Moved to Friends preview"
+    },
+    {
+     "at": "2026-12-26T04:32:42.000Z",
+     "text": "Moved to Posted"
     }
    ]
   },
@@ -66,12 +236,12 @@
     "#edit"
    ],
    "cover": "covers/laredo-hologram.webp",
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722988296288210206",
+   "views": "2,411",
    "note": null,
    "file": "grand_cherokee_laredo_4x4_edit.mp4",
    "check": null,
-   "updated": "2026-12-26T04:06:48.787Z",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": [
     {
      "at": "2026-12-26T04:06:48.787Z",
@@ -100,12 +270,12 @@
     "#edit"
    ],
    "cover": "covers/peterbilt-389-spin.webp",
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722987654169595167",
+   "views": "820",
    "note": null,
    "file": "peterbilt_389_semi_spin_info_edit.mp4",
    "check": null,
-   "updated": "2026-12-26T04:06:48.766Z",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": [
     {
      "at": "2026-12-26T04:06:48.766Z",
@@ -132,12 +302,12 @@
     "#edit"
    ],
    "cover": "covers/maus-spin.webp",
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722987519804968223",
+   "views": "1,334",
    "note": null,
    "file": "panzer_viii_maus_spin_info_edit.mp4",
    "check": null,
-   "updated": "2026-12-26T04:06:48.739Z",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": [
     {
      "at": "2026-12-26T04:06:48.739Z",
@@ -146,34 +316,13 @@
    ]
   },
   {
-   "id": "apache-edit",
-   "title": "AH-64 Apache",
-   "kind": "helicopter",
-   "style": "Cut-out edit",
-   "status": "working",
-   "stage": "rendering",
-   "progress": null,
-   "release": null,
-   "requestedBy": [],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Real pictures, cut out and cut to the beat",
-   "file": "apache_edit.mp4",
-   "check": null,
-   "updated": "2026-12-26T04:06:48.871Z",
-   "log": []
-  },
-  {
    "id": "cat-325d-ink",
    "title": "CAT 325D excavator",
    "kind": "machine",
    "style": "Ink comic edit",
    "status": "working",
-   "stage": "building",
-   "progress": null,
+   "stage": "rendering",
+   "progress": 80,
    "release": null,
    "requestedBy": [],
    "description": null,
@@ -184,52 +333,17 @@
    "note": "Heavy outlines and flat color, like the Maus and Gustav edits",
    "file": "cat_325d_ink_edit.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "police-interceptor-headbop",
-   "title": "Ford Police Interceptor",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "building",
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@astrokills1"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Police paint, flashing light bar, storm drive-off",
-   "file": "ford_police_interceptor_headbop_greenscreen.mp4",
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "armada-2022-headbop",
-   "title": "2022 Nissan Armada, gray",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "building",
-   "progress": null,
-   "release": null,
-   "requestedBy": [],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Sent in by message",
-   "file": "nissan_armada_2022_gray_headbop_greenscreen.mp4",
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T04:34:03.908Z",
+   "log": [
+    {
+     "at": "2026-12-26T04:34:03.908Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T04:34:03.908Z",
+     "text": "80% done"
+    }
+   ]
   },
   {
    "id": "armada-2022-hologram",
@@ -237,8 +351,8 @@
    "kind": "car",
    "style": "Hologram edit",
    "status": "working",
-   "stage": "building",
-   "progress": null,
+   "stage": "checking",
+   "progress": 90,
    "release": null,
    "requestedBy": [],
    "description": null,
@@ -249,8 +363,17 @@
    "note": "Glowing line art, like the Traverse edit",
    "file": "nissan_armada_2022_hologram_edit.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T04:34:03.938Z",
+   "log": [
+    {
+     "at": "2026-12-26T04:34:03.938Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T04:34:03.938Z",
+     "text": "90% done"
+    }
+   ]
   },
   {
    "id": "civic-type-r-track-headbop",
@@ -446,12 +569,12 @@
     "#edit"
    ],
    "cover": "covers/fire-truck-headbop.webp",
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722991905037929759",
+   "views": "419",
    "note": "Pinned",
    "file": "pierce_fire_truck_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -473,12 +596,12 @@
     "#edit"
    ],
    "cover": "covers/leclerc-night-edit.webp",
-   "url": null,
-   "views": "592",
+   "url": "https://www.tiktok.com/@_realdev/video/7723104791345253662",
+   "views": "706",
    "note": "Pinned",
    "file": "leclerc_night_edit.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -499,15 +622,15 @@
     "#tank",
     "#military",
     "#tankedit",
-    "#edit"
+    "#edits"
    ],
    "cover": "covers/ariete-flashing-edit.webp",
-   "url": null,
-   "views": "1,208",
+   "url": "https://www.tiktok.com/@_realdev/video/7723087532556078366",
+   "views": "1,317",
    "note": "Pinned",
    "file": "ariete_snappy_edit.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -531,12 +654,12 @@
     "#greenscreen"
    ],
    "cover": "covers/c250-headbop.webp",
-   "url": null,
-   "views": "1,243",
+   "url": "https://www.tiktok.com/@_realdev/video/7723431076718218526",
+   "views": "2,567",
    "note": null,
    "file": "mercedes_c250_w204_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -560,12 +683,12 @@
     "#greenscreen"
    ],
    "cover": "covers/yukon-reindeer-headbop.webp",
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722995598059736351",
+   "views": "1,418",
    "note": null,
    "file": "gmc_yukon_reindeer_christmas_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -587,12 +710,12 @@
     "#edit"
    ],
    "cover": "covers/ambulance-headbop.webp",
-   "url": null,
-   "views": "11.9K",
+   "url": "https://www.tiktok.com/@_realdev/video/7722991990320680222",
+   "views": "12K",
    "note": null,
    "file": "ambulance_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -616,12 +739,12 @@
     "#edit"
    ],
    "cover": "covers/btr82a-headbop.webp",
-   "url": null,
-   "views": "11.3K",
+   "url": "https://www.tiktok.com/@_realdev/video/7722985165210864910",
+   "views": "12K",
    "note": null,
    "file": "btr82a_headbop.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -645,12 +768,12 @@
     "#edit"
    ],
    "cover": "covers/abrams-sepv3-headbop.webp",
-   "url": null,
-   "views": "8,285",
+   "url": "https://www.tiktok.com/@_realdev/video/7722984219764428063",
+   "views": "8,453",
    "note": null,
    "file": "m1a2_sepv3_headbop.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -674,12 +797,12 @@
     "#edit"
    ],
    "cover": "covers/leclerc-headbop.webp",
-   "url": null,
-   "views": "5,179",
+   "url": "https://www.tiktok.com/@_realdev/video/7722983480572792078",
+   "views": "5,410",
    "note": null,
    "file": "leclerc_headbop.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -703,12 +826,12 @@
     "#edit"
    ],
    "cover": "covers/t64e-headbop.webp",
-   "url": null,
-   "views": "1,387",
+   "url": "https://www.tiktok.com/@_realdev/video/7722983330320272671",
+   "views": "1,526",
    "note": null,
    "file": "t64e_headbop.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -732,12 +855,12 @@
     "#greenscreen"
    ],
    "cover": "covers/t34-headbop.webp",
-   "url": null,
-   "views": "769",
+   "url": "https://www.tiktok.com/@_realdev/video/7722983127232089375",
+   "views": "897",
    "note": null,
    "file": "t34_85_headbop.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -761,12 +884,12 @@
     "#edit"
    ],
    "cover": "covers/t90m2-headbop.webp",
-   "url": null,
-   "views": "6,418",
+   "url": "https://www.tiktok.com/@_realdev/video/7722982990145441055",
+   "views": "7,733",
    "note": null,
    "file": "t90m2_headbop.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -790,12 +913,12 @@
     "#edit"
    ],
    "cover": "covers/ratte-headbop.webp",
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722981710857604383",
+   "views": "21K",
    "note": null,
    "file": "ratte_headbop.mp4",
    "check": null,
-   "updated": "2026-12-26T04:06:48.806Z",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -811,21 +934,21 @@
     "@holodok_2224",
     "@mrxk_04"
    ],
-   "description": "T-90M headbop, requested by @holodok_2224 and @mrxk_04 in the comments. Green screen at the end, free to use. Inspired by @mapix30",
+   "description": "T-90M headbop, requested in the comments. Green screen version at the end, free to use with credit. Inspired by @mapix30",
    "tags": [
     "#t90m",
     "#tank",
     "#headbop",
-    "#greenscreen",
-    "#edit"
+    "#animation",
+    "#greenscreen"
    ],
    "cover": "covers/t90m-headbop.webp",
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722606567358582047",
+   "views": "27K",
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-26T04:06:48.829Z",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -840,21 +963,21 @@
    "requestedBy": [
     "@mrxk_04"
    ],
-   "description": "Challenger 2 headbop, requested by @mrxk_04 in the comments. Green screen at the end, free to use. Inspired by @mapix30",
+   "description": "Challenger 2 headbop, requested in the comments. Green screen version at the end, free to use with credit. Inspired by @mapix30",
    "tags": [
     "#challenger2",
     "#tank",
     "#headbop",
-    "#greenscreen",
-    "#edit"
+    "#animation",
+    "#greenscreen"
    ],
    "cover": "covers/challenger2-headbop.webp",
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722606551323757855",
+   "views": "7,258",
    "note": null,
    "file": "challenger2_headbop.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -869,7 +992,7 @@
    "requestedBy": [
     "@iannhernandez18"
    ],
-   "description": "Tiger II \"King Tiger\" headbop, requested by @iannhernandez18 in the comments. Green screen at the end, free to use. Inspired by @mapix30",
+   "description": "Tiger II \"King Tiger\" headbop, requested in the comments. Green screen version at the end, free to use with credit. Inspired by @mapix30",
    "tags": [
     "#tiger2",
     "#kingtiger",
@@ -878,12 +1001,12 @@
     "#greenscreen"
    ],
    "cover": "covers/tiger2-headbop.webp",
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722602975016881439",
+   "views": "3,204",
    "note": null,
    "file": "tiger2_headbop.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -907,12 +1030,12 @@
     "#caredit"
    ],
    "cover": "covers/lexus-gx-headbop.webp",
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722540263465291039",
+   "views": "13K",
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -931,15 +1054,15 @@
     "#srt",
     "#grandcherokee",
     "#trailhawk",
-    "#headbop"
+    "#fyp"
    ],
    "cover": "covers/srt-race.webp",
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722525298490674462",
+   "views": "9,064",
    "note": null,
    "file": "srt_vs_cherokee_race_headbop.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -961,12 +1084,12 @@
     "#jdm"
    ],
    "cover": "covers/civic-fk8-edit.webp",
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722516948965199134",
+   "views": "1,230",
    "note": null,
    "file": "civic_type_r_fk8_edit.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -988,12 +1111,12 @@
     "#caredit"
    ],
    "cover": "covers/traverse-hologram.webp",
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722260860688698637",
+   "views": "1,495",
    "note": null,
    "file": "chevy_traverse_lt_edit.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -1006,15 +1129,21 @@
    "progress": null,
    "release": null,
    "requestedBy": [],
-   "description": null,
-   "tags": [],
+   "description": "Ford F‑150 STX SuperCrew 4x4. Inspired by @shxbxnv.",
+   "tags": [
+    "#f150",
+    "#fordf150",
+    "#stx",
+    "#trucktok",
+    "#caredit"
+   ],
    "cover": "covers/f150-stx-hologram.webp",
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722252644902784286",
+   "views": "1,624",
    "note": null,
    "file": "ford_f150_stx_edit_v2.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -1036,12 +1165,12 @@
     "#fyp"
    ],
    "cover": "covers/ac130-edit.webp",
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722245550770294047",
+   "views": "1,734",
    "note": null,
    "file": "ac130_edit_DEV.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -1063,12 +1192,12 @@
     "#fyp"
    ],
    "cover": "covers/c5-edit.webp",
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722245270230027550",
+   "views": "2,230",
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -1081,15 +1210,21 @@
    "progress": null,
    "release": null,
    "requestedBy": [],
-   "description": null,
-   "tags": [],
+   "description": "Blacked out F-150 STX 4x4 headbop. Inspired by @mapix30",
+   "tags": [
+    "#f150",
+    "#ford",
+    "#trucktok",
+    "#4x4",
+    "#edit"
+   ],
    "cover": "covers/f150-stx-headbop.webp",
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722211206336924958",
+   "views": "8,618",
    "note": null,
    "file": "f150_stx_headbop_v5.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -1102,15 +1237,21 @@
    "progress": null,
    "release": null,
    "requestedBy": [],
-   "description": null,
-   "tags": [],
+   "description": "Leopard 2A7 headbop edit. Edited in Alight Motion. Inspired by @mapix",
+   "tags": [
+    "#leopard2",
+    "#tank",
+    "#headbop",
+    "#alightmotion",
+    "#aianimation"
+   ],
    "cover": "covers/leopard2-headbop.webp",
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722209395773377822",
+   "views": "23K",
    "note": null,
    "file": "leopard2_headbop_v3.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -1123,7 +1264,7 @@
    "progress": null,
    "release": null,
    "requestedBy": [],
-   "description": "Yellowstone National Park edit. Real footage, credit: National Park Service. Inspired by @military.roy",
+   "description": "Yellowstone National Park edit. Real footage, credit: National Park Service. Inspired by @★𝐑𝐨𝐲®",
    "tags": [
     "#yellowstone",
     "#nationalpark",
@@ -1132,12 +1273,12 @@
     "#edit"
    ],
    "cover": "covers/yellowstone-edit.webp",
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722168483986820382",
+   "views": "1,973",
    "note": null,
    "file": "yellowstone_edit.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -1159,12 +1300,12 @@
     "#edit"
    ],
    "cover": "covers/a10-edit.webp",
-   "url": null,
-   "views": "2,499",
+   "url": "https://www.tiktok.com/@_realdev/video/7722151536683502878",
+   "views": "2,524",
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -1177,15 +1318,21 @@
    "progress": null,
    "release": null,
    "requestedBy": [],
-   "description": null,
-   "tags": [],
+   "description": "White Jeep Cherokee Trailhawk headbop edit. Plus a green screen version at the end. Inspired by @mapix",
+   "tags": [
+    "#jeep",
+    "#trailhawk",
+    "#jeepcherokee",
+    "#headbop",
+    "#animation"
+   ],
    "cover": "covers/trailhawk-headbop.webp",
-   "url": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7722141141453245727",
    "views": "11K",
    "note": null,
    "file": "cherokee_trailhawk_headbop_v2.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -1198,7 +1345,7 @@
    "progress": null,
    "release": null,
    "requestedBy": [],
-   "description": "2018 Grand Cherokee Laredo 4x4 dance animation, synced to the beat. Mileage on the left, fuel on the right. Green screen version included at the end, free to use with credit. Inspired by @mapix30",
+   "description": "2018 Grand Cherokee Laredo 4x4 dance animation, free to use with credit. Inspired by @mapix30",
    "tags": [
     "#jeep",
     "#grandcherokee",
@@ -1208,11 +1355,11 @@
    ],
    "cover": "covers/laredo-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7721986047705386253",
-   "views": "47.6K",
+   "views": "49K",
    "note": null,
    "file": "grand_cherokee_headbop_v7.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -1225,15 +1372,21 @@
    "progress": null,
    "release": null,
    "requestedBy": [],
-   "description": null,
-   "tags": [],
+   "description": "M1 Abrams headbop animation, synced to the beat. Green screen version included at the end, free to use with credit. Inspired by @mapix30",
+   "tags": [
+    "#abrams",
+    "#m1abrams",
+    "#tank",
+    "#animation",
+    "#greenscreen"
+   ],
    "cover": "covers/abrams-headbop.webp",
-   "url": null,
-   "views": "51.2K",
+   "url": "https://www.tiktok.com/@_realdev/video/7721896289159499038",
+   "views": "52K",
    "note": "The one that started the series",
    "file": null,
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
+   "updated": "2026-12-26T04:32:42.000Z",
    "log": []
   },
   {
@@ -1246,12 +1399,18 @@
    "progress": null,
    "release": null,
    "requestedBy": [],
-   "description": null,
-   "tags": [],
+   "description": "CAT 325D excavator headbop, requested by a follower. Excavadora CAT 325D, pedida por un seguidor. Green screen at the end, free to use. Inspired by @mapix30",
+   "tags": [
+    "#cat",
+    "#excavator",
+    "#excavadora",
+    "#headbop",
+    "#greenscreen"
+   ],
    "cover": null,
    "url": null,
    "views": null,
-   "note": "Uploading to TikTok",
+   "note": "Uploaded and locked, ready to go public",
    "file": "cat_325d_headbop.mp4",
    "check": null,
    "updated": "2026-12-25T22:58:00-05:00",
