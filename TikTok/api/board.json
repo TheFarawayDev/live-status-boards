@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T16:06:59.945Z",
+ "updated": "2026-12-26T16:09:18.299Z",
  "checkedTikTok": "2026-12-26T15:50:22.000Z",
  "statuses": {
   "working": "Being made",
@@ -274,8 +274,8 @@
    "kind": "tank",
    "style": "Headbop",
    "status": "working",
-   "stage": "planned",
-   "progress": 5,
+   "stage": "building",
+   "progress": 10,
    "release": null,
    "requestedBy": [
     "@tan.bell01",
@@ -294,7 +294,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:04:41.600Z",
+   "updated": "2026-12-26T16:09:18.238Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.413Z",
@@ -307,6 +307,14 @@
     {
      "at": "2026-12-26T16:02:22.413Z",
      "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T16:09:18.238Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T16:09:18.238Z",
+     "text": "10% done"
     }
    ]
   },
@@ -316,8 +324,8 @@
    "kind": "aircraft",
    "style": "Headbop",
    "status": "working",
-   "stage": "planned",
-   "progress": 0,
+   "stage": "building",
+   "progress": 15,
    "release": null,
    "requestedBy": [
     "@deongabriel8"
@@ -330,7 +338,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:04:41.266Z",
+   "updated": "2026-12-26T16:09:18.166Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.334Z",
@@ -351,6 +359,14 @@
     {
      "at": "2026-12-26T16:04:41.266Z",
      "text": "0% done"
+    },
+    {
+     "at": "2026-12-26T16:09:18.166Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T16:09:18.166Z",
+     "text": "15% done"
     }
    ]
   },
@@ -418,8 +434,8 @@
    "kind": "truck",
    "style": "Headbop",
    "status": "working",
-   "stage": "planned",
-   "progress": 5,
+   "stage": "building",
+   "progress": 12,
    "release": null,
    "requestedBy": [
     "@the_dominatorlover",
@@ -435,7 +451,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:04:41.712Z",
+   "updated": "2026-12-26T16:09:18.299Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.174Z",
@@ -452,6 +468,14 @@
     {
      "at": "2026-12-26T16:02:22.174Z",
      "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T16:09:18.299Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T16:09:18.299Z",
+     "text": "12% done"
     }
    ]
   },
