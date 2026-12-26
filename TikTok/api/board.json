@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T16:46:51.851Z",
+ "updated": "2026-12-26T16:49:10.405Z",
  "checkedTikTok": "2026-12-26T16:45:41.754Z",
  "statuses": {
   "working": "Being made",
@@ -108,7 +108,7 @@
    "style": "Colored ink edit",
    "status": "working",
    "stage": "building",
-   "progress": 10,
+   "progress": 30,
    "release": {
     "date": "2026-12-31",
     "label": null,
@@ -126,7 +126,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:45:32.578Z",
+   "updated": "2026-12-26T16:49:10.405Z",
    "log": [
     {
      "at": "2026-12-26T16:31:26.556Z",
@@ -147,6 +147,10 @@
     {
      "at": "2026-12-26T16:38:21.097Z",
      "text": "10% done"
+    },
+    {
+     "at": "2026-12-26T16:49:10.405Z",
+     "text": "30% done"
     }
    ],
    "undated": false
@@ -158,7 +162,7 @@
    "style": "Black and white cut-out edit",
    "status": "working",
    "stage": "building",
-   "progress": 40,
+   "progress": 50,
    "release": {
     "date": "2026-12-31",
     "label": null,
@@ -176,7 +180,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:46:19.209Z",
+   "updated": "2026-12-26T16:49:10.320Z",
    "log": [
     {
      "at": "2026-12-26T16:31:23.733Z",
@@ -217,6 +221,10 @@
     {
      "at": "2026-12-26T16:46:19.209Z",
      "text": "40% done"
+    },
+    {
+     "at": "2026-12-26T16:49:10.320Z",
+     "text": "50% done"
     }
    ],
    "undated": false
@@ -748,8 +756,8 @@
    "kind": "truck",
    "style": "Headbop",
    "status": "working",
-   "stage": "rendering",
-   "progress": 50,
+   "stage": "checking",
+   "progress": 85,
    "release": {
     "date": "2026-12-30",
     "label": null,
@@ -770,7 +778,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:45:32.274Z",
+   "updated": "2026-12-26T16:49:10.238Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.770Z",
@@ -803,6 +811,14 @@
     {
      "at": "2026-12-26T16:38:20.861Z",
      "text": "50% done"
+    },
+    {
+     "at": "2026-12-26T16:49:10.238Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T16:49:10.238Z",
+     "text": "85% done"
     }
    ],
    "undated": false
@@ -879,7 +895,7 @@
    "style": "Headbop",
    "status": "working",
    "stage": "checking",
-   "progress": 85,
+   "progress": 98,
    "release": {
     "date": "2026-12-30",
     "label": null,
@@ -899,7 +915,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:45:32.202Z",
+   "updated": "2026-12-26T16:49:10.147Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.174Z",
@@ -944,6 +960,10 @@
     {
      "at": "2026-12-26T16:39:51.354Z",
      "text": "85% done"
+    },
+    {
+     "at": "2026-12-26T16:49:10.147Z",
+     "text": "98% done"
     }
    ],
    "undated": false
