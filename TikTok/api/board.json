@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T16:51:08.657Z",
+ "updated": "2026-12-26T16:51:21.961Z",
  "checkedTikTok": "2026-12-26T16:45:41.754Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,96 @@
   "done"
  ],
  "items": [
+  {
+   "id": "dominator3-headbop",
+   "title": "Dominator 3 storm chaser",
+   "kind": "truck",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-05",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@the_dominatorlover",
+    "@commmunist1984",
+    "@spiderman_kay123",
+    "@lorenzserrano2"
+   ],
+   "description": "Dominator 3 headbop, everyone else drives away from it 🌪️ Requested by @the_dominatorlover @commmunist1984 @spiderman_kay123 @lorenzserrano2. Green screen at the end.",
+   "tags": [
+    "#dominator3",
+    "#stormchaser",
+    "#tornado",
+    "#headbop",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T16:51:21.961Z",
+   "log": [
+    {
+     "at": "2026-12-26T16:02:22.174Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-26T16:02:22.174Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T16:02:22.174Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T16:02:22.174Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T16:09:18.299Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T16:09:18.299Z",
+     "text": "12% done"
+    },
+    {
+     "at": "2026-12-26T16:16:18.072Z",
+     "text": "40% done"
+    },
+    {
+     "at": "2026-12-26T16:19:36.138Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T16:19:36.138Z",
+     "text": "50% done"
+    },
+    {
+     "at": "2026-12-26T16:39:51.354Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T16:39:51.354Z",
+     "text": "85% done"
+    },
+    {
+     "at": "2026-12-26T16:49:10.147Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-26T16:51:21.961Z",
+     "text": "Moved to Waiting to post"
+    }
+   ],
+   "undated": false
+  },
   {
    "id": "req-altay",
    "title": "Altay",
@@ -890,86 +980,6 @@
     {
      "at": "2026-12-26T16:42:16.616Z",
      "text": "60% done"
-    }
-   ],
-   "undated": false
-  },
-  {
-   "id": "dominator3-headbop",
-   "title": "Dominator 3 storm chaser",
-   "kind": "truck",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": {
-    "date": "2027-01-05",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@the_dominatorlover",
-    "@commmunist1984",
-    "@spiderman_kay123",
-    "@lorenzserrano2"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T16:51:07.845Z",
-   "log": [
-    {
-     "at": "2026-12-26T16:02:22.174Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-26T16:02:22.174Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-26T16:02:22.174Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-26T16:02:22.174Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-26T16:09:18.299Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-26T16:09:18.299Z",
-     "text": "12% done"
-    },
-    {
-     "at": "2026-12-26T16:16:18.072Z",
-     "text": "40% done"
-    },
-    {
-     "at": "2026-12-26T16:19:36.138Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-26T16:19:36.138Z",
-     "text": "50% done"
-    },
-    {
-     "at": "2026-12-26T16:39:51.354Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-26T16:39:51.354Z",
-     "text": "85% done"
-    },
-    {
-     "at": "2026-12-26T16:49:10.147Z",
-     "text": "98% done"
     }
    ],
    "undated": false
