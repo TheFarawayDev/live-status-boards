@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T21:34:50.891Z",
+ "updated": "2026-12-26T21:35:11.200Z",
  "checkedTikTok": "2026-12-26T19:51:54.874Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,96 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-m4-calliope",
+   "title": "M4 Calliope",
+   "kind": "tank",
+   "style": "Flashing edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-07",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@thatonestormchasinkid"
+   ],
+   "description": "M4 Calliope, 60 rockets on a Sherman. Requested by @thatonestormchasinkid. Flash warning. Film: United News and Universal Newsreel, 1945",
+   "tags": [
+    "#calliope",
+    "#sherman",
+    "#tank",
+    "#ww2",
+    "#edit"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T21:35:11.200Z",
+   "log": [
+    {
+     "at": "2026-12-26T20:23:36.259Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T20:23:36.259Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T20:23:36.259Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T20:26:39.830Z",
+     "text": "3% done"
+    },
+    {
+     "at": "2026-12-26T20:35:50.827Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T20:35:50.827Z",
+     "text": "12% done"
+    },
+    {
+     "at": "2026-12-26T20:38:08.694Z",
+     "text": "25% done"
+    },
+    {
+     "at": "2026-12-26T20:50:25.746Z",
+     "text": "45% done"
+    },
+    {
+     "at": "2026-12-26T21:01:32.857Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T21:01:32.857Z",
+     "text": "65% done"
+    },
+    {
+     "at": "2026-12-26T21:23:29.139Z",
+     "text": "94% done"
+    },
+    {
+     "at": "2026-12-26T21:34:50.891Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T21:34:50.891Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-26T21:35:11.200Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-bugatti-on-a-highway",
    "title": "BMW M340i on a highway",
@@ -618,82 +708,6 @@
     {
      "at": "2026-12-26T20:45:43.209Z",
      "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "req-m4-calliope",
-   "title": "M4 Calliope",
-   "kind": "tank",
-   "style": "Flashing edit",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@thatonestormchasinkid"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T21:34:50.891Z",
-   "log": [
-    {
-     "at": "2026-12-26T20:23:36.259Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-26T20:23:36.259Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-26T20:23:36.259Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-26T20:26:39.830Z",
-     "text": "3% done"
-    },
-    {
-     "at": "2026-12-26T20:35:50.827Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-26T20:35:50.827Z",
-     "text": "12% done"
-    },
-    {
-     "at": "2026-12-26T20:38:08.694Z",
-     "text": "25% done"
-    },
-    {
-     "at": "2026-12-26T20:50:25.746Z",
-     "text": "45% done"
-    },
-    {
-     "at": "2026-12-26T21:01:32.857Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-26T21:01:32.857Z",
-     "text": "65% done"
-    },
-    {
-     "at": "2026-12-26T21:23:29.139Z",
-     "text": "94% done"
-    },
-    {
-     "at": "2026-12-26T21:34:50.891Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-26T21:34:50.891Z",
-     "text": "98% done"
     }
    ]
   },
