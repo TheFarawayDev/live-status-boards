@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T16:14:00.067Z",
+ "updated": "2026-12-26T16:16:18.072Z",
  "checkedTikTok": "2026-12-26T15:50:22.000Z",
  "statuses": {
   "working": "Being made",
@@ -204,8 +204,8 @@
    "kind": "tank",
    "style": "Headbop",
    "status": "working",
-   "stage": "planned",
-   "progress": 5,
+   "stage": "building",
+   "progress": 15,
    "release": null,
    "requestedBy": [
     "@dixon.48",
@@ -222,7 +222,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:02:22.578Z",
+   "updated": "2026-12-26T16:16:18.010Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.578Z",
@@ -235,6 +235,14 @@
     {
      "at": "2026-12-26T16:02:22.578Z",
      "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T16:16:18.010Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T16:16:18.010Z",
+     "text": "15% done"
     }
    ]
   },
@@ -348,8 +356,8 @@
    "kind": "aircraft",
    "style": "Headbop",
    "status": "working",
-   "stage": "building",
-   "progress": 15,
+   "stage": "rendering",
+   "progress": 50,
    "release": null,
    "requestedBy": [
     "@deongabriel8"
@@ -362,7 +370,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:09:18.166Z",
+   "updated": "2026-12-26T16:16:17.926Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.334Z",
@@ -391,6 +399,14 @@
     {
      "at": "2026-12-26T16:09:18.166Z",
      "text": "15% done"
+    },
+    {
+     "at": "2026-12-26T16:16:17.926Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T16:16:17.926Z",
+     "text": "50% done"
     }
    ]
   },
@@ -401,7 +417,7 @@
    "style": "Headbop",
    "status": "working",
    "stage": "checking",
-   "progress": 85,
+   "progress": 98,
    "release": null,
    "requestedBy": [
     "@kind_sapper",
@@ -416,7 +432,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:11:36.245Z",
+   "updated": "2026-12-26T16:16:17.852Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.261Z",
@@ -457,6 +473,10 @@
     {
      "at": "2026-12-26T16:11:36.245Z",
      "text": "85% done"
+    },
+    {
+     "at": "2026-12-26T16:16:17.852Z",
+     "text": "98% done"
     }
    ]
   },
@@ -467,7 +487,7 @@
    "style": "Headbop",
    "status": "working",
    "stage": "building",
-   "progress": 12,
+   "progress": 40,
    "release": null,
    "requestedBy": [
     "@the_dominatorlover",
@@ -483,7 +503,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:09:18.299Z",
+   "updated": "2026-12-26T16:16:18.072Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.174Z",
@@ -508,6 +528,10 @@
     {
      "at": "2026-12-26T16:09:18.299Z",
      "text": "12% done"
+    },
+    {
+     "at": "2026-12-26T16:16:18.072Z",
+     "text": "40% done"
     }
    ]
   },
