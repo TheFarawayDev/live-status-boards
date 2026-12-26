@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T16:29:21.777Z",
+ "updated": "2026-12-26T16:30:43.914Z",
  "checkedTikTok": "2026-12-26T15:50:22.000Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,82 @@
   "done"
  ],
  "items": [
+  {
+   "id": "f22-headbop-v3",
+   "title": "F-22 Raptor",
+   "kind": "aircraft",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@deongabriel8"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T16:30:43.914Z",
+   "log": [
+    {
+     "at": "2026-12-26T16:02:22.334Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-26T16:02:22.334Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T16:02:22.334Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T16:02:22.334Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T16:04:41.266Z",
+     "text": "0% done"
+    },
+    {
+     "at": "2026-12-26T16:09:18.166Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T16:09:18.166Z",
+     "text": "15% done"
+    },
+    {
+     "at": "2026-12-26T16:16:17.926Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T16:16:17.926Z",
+     "text": "50% done"
+    },
+    {
+     "at": "2026-12-26T16:21:54.025Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T16:21:54.025Z",
+     "text": "85% done"
+    },
+    {
+     "at": "2026-12-26T16:29:21.681Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-26T16:30:43.914Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-t-90a",
    "title": "T-90A",
@@ -493,78 +569,6 @@
     {
      "at": "2026-12-26T16:19:36.082Z",
      "text": "30% done"
-    }
-   ]
-  },
-  {
-   "id": "f22-headbop-v3",
-   "title": "F-22 Raptor",
-   "kind": "aircraft",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@deongabriel8"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T16:29:21.681Z",
-   "log": [
-    {
-     "at": "2026-12-26T16:02:22.334Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-26T16:02:22.334Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-26T16:02:22.334Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-26T16:02:22.334Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-26T16:04:41.266Z",
-     "text": "0% done"
-    },
-    {
-     "at": "2026-12-26T16:09:18.166Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-26T16:09:18.166Z",
-     "text": "15% done"
-    },
-    {
-     "at": "2026-12-26T16:16:17.926Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-26T16:16:17.926Z",
-     "text": "50% done"
-    },
-    {
-     "at": "2026-12-26T16:21:54.025Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-26T16:21:54.025Z",
-     "text": "85% done"
-    },
-    {
-     "at": "2026-12-26T16:29:21.681Z",
-     "text": "98% done"
     }
    ]
   },
