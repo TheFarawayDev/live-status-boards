@@ -30,7 +30,7 @@ git commit -am "Board: Apache is ready" && git push origin main
 | `posted` | Posted | Public on TikTok |
 | `queued` | Requested | Asked for, not started |
 
-`note` shows to everyone. Moves between lists show under Latest moves. `check`, `file` and the full change log only show in Dev view (`?dev`), but this repo is public, so keep private things out of all of them. Add covers only once a video is public.
+`note` shows to everyone. Moves between lists show under Latest moves. `check`, `file` and the change log are not on the page, but this file is public, so keep private things out of all of them. Add covers only once a video is public.
 
 ## Read it from anywhere
 

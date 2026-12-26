@@ -16,8 +16,8 @@ const STAGE = { planned: 'Planned', building: 'Building', rendering: 'Rendering'
 let B, ok = true, hits = new Set(), pushed = false, S = read();
 
 // ---- address bar: every view, search and video has its own link
-function read() { const p = new URLSearchParams(location.search), g = k => p.get(k) || ''; return { view: VIEWS[g('view')] ? g('view') : 'home', q: g('q'), kind: g('kind'), style: g('style'), sort: g('sort'), v: g('v'), dev: p.has('dev') || location.hash === '#dev' }; }
-function link(s = S) { const p = new URLSearchParams(); for (const k of ['view', 'q', 'kind', 'style', 'sort', 'v']) if (s[k] && s[k] !== 'home') p.set(k, s[k]); if (s.dev) p.set('dev', 1); return location.pathname + (p.size ? '?' + p : ''); }
+function read() { const p = new URLSearchParams(location.search), g = k => p.get(k) || ''; return { view: VIEWS[g('view')] ? g('view') : 'home', q: g('q'), kind: g('kind'), style: g('style'), sort: g('sort'), v: g('v') }; }
+function link(s = S) { const p = new URLSearchParams(); for (const k of ['view', 'q', 'kind', 'style', 'sort', 'v']) if (s[k] && s[k] !== 'home') p.set(k, s[k]); return location.pathname + (p.size ? '?' + p : ''); }
 const go = (c, push) => { S = { ...S, ...c }; history[push ? 'pushState' : 'replaceState'](null, '', link()); draw(); };
 const openView = (view, c = {}) => { pushed = false; go({ q: '', kind: '', style: '', sort: '', v: '', ...c, view }, true); scrollTo(0, 0); };
 addEventListener('popstate', () => { S = read(); pushed = false; draw(); });
@@ -29,7 +29,8 @@ const keep = () => { try { localStorage.setItem(FK, JSON.stringify(follow)); } c
 const day = s => new Date(s.length === 10 ? s + 'T12:00' : s).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
 const when = s => new Date(s).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
 const ago = s => { const m = Math.max(0, Math.round((Date.now() - new Date(s)) / 6e4)); return m < 1 ? 'Just updated' : m < 60 ? `Updated ${m} min ago` : m < 1440 ? `Updated ${Math.round(m / 60)} hr ago` : `Updated ${day(s)}`; };
-const due = i => { if (!i.release) return ''; const d = new Date(i.release.date + 'T23:59'), n = Math.ceil((d - Date.now()) / 864e5) - 1; return n < 0 ? `Was due ${day(i.release.date)}` : n === 0 ? 'Due today' : n === 1 ? 'By tomorrow' : `By ${day(i.release.date)}`; };
+const left = d => Math.round((new Date(d + 'T12:00') - new Date(new Date().toDateString() + ' 12:00')) / 864e5);
+const due = i => { if (!i.release) return ''; const n = left(i.release.date); return n < 0 ? `Was due ${day(i.release.date)}` : n === 0 ? 'Out today' : n === 1 ? 'Out tomorrow' : `Out ${day(i.release.date)}`; };
 const caption = i => [i.description, i.tags.join(' ')].filter(Boolean).join(' ');
 const views = i => { const m = /([\d.,]+)\s*([KM]?)/i.exec(i.views || ''); return m ? parseFloat(m[1].replace(/,/g, '')) * ({ K: 1e3, M: 1e6 }[m[2].toUpperCase()] || 1) : -1; };
 const hay = i => [i.title, i.style, i.kind, KIND[i.kind], B.statuses[i.status], ...i.requestedBy, ...i.tags, i.description].join(' ').toLowerCase();
@@ -43,48 +44,45 @@ const pic = i => el('span', { className: 'pic' }, i.cover ? el('img', { src: i.c
 const show = i => { pushed = true; go({ v: i.id }, true); };
 const btn = (i, c, ...k) => el('button', { type: 'button', className: c + (hits.has(i.id) ? ' hit' : ''), 'data-id': i.id, 'aria-haspopup': 'dialog', onclick: () => show(i) }, ...k);
 const step = i => Math.max(0, B.stages.indexOf(i.stage));
-const steps = i => { const n = step(i), g = el('span', { className: 'steps', 'aria-hidden': 'true' }, B.stages.map((_, k) => el('i', { className: k <= n ? 'on' : '' })), el('u')); g.style.setProperty('--at', (n + 1) * 20 + '%'); return g; };
-const doing = i => i.progress != null ? `${STAGE[i.stage] || 'Started'}, ${i.progress}%` : STAGE[i.stage] || 'Started';
+const pct = i => i.progress ?? (step(i) + 1) * 20;
+const bar = i => { const b = el('span', { className: 'bar', role: 'progressbar', 'aria-valuenow': pct(i), 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-label': 'Progress' }, el('i')); b.style.setProperty('--p', pct(i) / 100); return b; };
+const doing = i => `${STAGE[i.stage] || 'Started'}${i.progress ? ` ${i.progress}%` : ''}`;
 const who = i => i.style + (i.requestedBy.length ? ` for ${i.requestedBy.join(', ')}` : '');
-const lane = i => el('li', {}, btn(i, 'lane', el('span', { className: 'l1' }, el('h3', { textContent: i.title }), el('span', { className: 'st', textContent: doing(i) })), el('small', { textContent: who(i) }), steps(i)));
+const lane = i => el('li', {}, btn(i, 'lane', el('span', { className: 'l1' }, el('h3', { textContent: i.title }), el('span', { className: 'st' + (i.stage === 'planned' ? ' wait' : ''), textContent: doing(i) })), el('small', { textContent: who(i) }), bar(i)));
 const row = (i, tag) => el('li', {}, btn(i, 'row', pic(i), el('span', {}, el('h3', { textContent: i.title }), el('small', { textContent: who(i) })),
   el('span', { className: 'end' }, i.release && i.status !== 'posted' ? el('span', { className: 'due', textContent: due(i) }) : tag ? el('span', { textContent: B.statuses[i.status] }) : i.views ? el('span', { textContent: i.views }) : null, follow[i.id] ? svg('i-star') : null)));
-const tile = i => el('li', {}, btn(i, 'tile', pic(i), el('h3', { textContent: i.title }), el('small', { textContent: i.views ? `${i.views} views` : i.style })));
-const rows = (a, tag) => el('ul', { className: 'rows' + (a.length > 1 && !tag ? ' two' : '') }, a.map(i => row(i, tag)));
+const tile = i => el('li', {}, btn(i, 'tile glassy', pic(i), el('span', { className: 'cap' }, el('h3', { textContent: i.title }), el('small', { textContent: i.style }), i.views ? el('small', { textContent: `${i.views} views` }) : null)));
+const rows = (a, tag, quiet) => el('ul', { className: 'rows glassy' + (a.length > 1 && !tag ? ' two' : '') }, a.map(i => row(i, tag && !quiet)));
 const grid = a => el('ul', { className: 'grid' }, a.map(tile));
-const panel = a => el('ul', { className: 'panel' }, a.map(lane));
+const panel = a => el('ul', { className: 'lanes glassy' }, a.map(lane));
 const sec = (t, body, more) => el('section', {}, el('div', { className: 'head' }, el('h2', { textContent: t }), more ? el('button', { type: 'button', textContent: more[0], onclick: more[1] }) : null), body);
 const empty = (t, d, b) => el('div', { className: 'empty' }, el('b', { textContent: t }), d, b ? el('div', {}, el('button', { type: 'button', className: 'btn', textContent: b[0], onclick: b[1] })) : null);
-const changes = a => el('ol', { className: 'log panel' }, a.map(l => el('li', {}, el('time', { textContent: when(l.at) }), el('button', { type: 'button', textContent: l.i.title, onclick: () => show(l.i) }), el('span', { textContent: /^(Moved|Added)/.test(l.text) ? `${l.i.style} ${l.text[0].toLowerCase()}${l.text.slice(1)}` : `${l.i.style}: ${l.text}` }))));
+const changes = a => el('ol', { className: 'log glassy' }, a.map(l => el('li', {}, el('time', { textContent: when(l.at) }), el('button', { type: 'button', textContent: l.i.title, onclick: () => show(l.i) }), el('span', { textContent: /^(Moved|Added)/.test(l.text) ? `${l.i.style} ${l.text[0].toLowerCase()}${l.text.slice(1)}` : `${l.i.style}: ${l.text}` }))));
 const allLog = f => B.items.flatMap(i => i.log.filter(l => f(l.text)).map(l => ({ ...l, i }))).sort((a, b) => b.at.localeCompare(a.at));
 
 // ---- views
-function home() {
-  const w = by('working'), next = B.items.filter(i => i.release && i.status !== 'posted').sort(byDate), fr = by('friends'), po = by('posted'), fo = B.items.filter(i => follow[i.id]), mv = allLog(t => /^(Moved to|Added)/.test(t)).slice(0, 4);
-  const L = el('div'), R = el('div');
-  L.append(sec('In the editor now', w.length ? panel(w) : empty('Nothing in the editor', 'New edits show up here as soon as work starts.')));
-  if (fr.length) L.append(sec('Friends are previewing', rows(fr.slice(0, 4)), fr.length > 4 && [`All ${fr.length}`, () => openView('friends')]));
-  if (next.length) R.append(sec('Next with a date', rows(next)));
-  if (fo.length) R.append(sec('Following', rows(fo, true)));
-  if (mv.length) R.append(sec('Latest moves', changes(mv)));
-  const out = [el('div', { className: 'cols' }, L, R)];
-  if (innerWidth < 980 && next.length) { L.prepend(R.firstChild); }
-  if (po.length) out.push(sec('Out now', grid(po.slice(0, innerWidth < 640 ? 6 : 7)), [`All ${po.length}`, () => openView('posted')]));
-  return out;
+let allWork = false;
+function dates(a) {
+  const g = new Map(); for (const i of a) g.set(i.release.date, [...(g.get(i.release.date) || []), i]);
+  return el('ul', { className: 'dates' }, [...g].map(([d, x]) => { const n = left(d), t = new Date(d + 'T12:00'), f = o => t.toLocaleDateString('en-US', o);
+    return el('li', { className: 'date glassy' }, el('div', { className: 'cal' }, el('span', { textContent: f({ weekday: 'short' }) }), el('b', { textContent: f({ day: 'numeric' }) }), el('span', { textContent: f({ month: 'short' }) })),
+      el('div', {}, el('p', { className: 'in', textContent: n < 0 ? 'Date has passed' : n === 0 ? 'Out today' : n === 1 ? 'Out tomorrow' : `Out in ${n} days` }), el('ul', {}, x.map(i => el('li', {}, btn(i, 'mini', el('h3', { textContent: i.title }), el('small', { textContent: who(i) }))))))); }));
 }
-function dev() {
-  const li = t => el('li', {}, t), gap = (n, f, s) => { const a = B.items.filter(i => s.includes(i.status) && f(i)); return el('details', {}, el('summary', { textContent: `${n}: ${a.length}` }), el('ul', {}, a.map(i => li(el('button', { type: 'button', textContent: `${i.title}, ${i.style.toLowerCase()}`, onclick: () => show(i) }))))); };
-  const chk = B.items.filter(i => i.check), lg = allLog(() => true).slice(0, 5);
-  return sec('Dev', el('div', { className: 'log panel devp' }, el('p', { textContent: `${B.items.length} videos. Board changed ${when(B.updated)}. TikTok checked ${when(B.checkedTikTok)}.` }),
-    gap('No description', i => !i.description, ['friends', 'ready']), gap('No release date', i => !i.release, ['working', 'friends', 'ready']), gap('No file name', i => !i.file, ['working', 'friends', 'ready']), gap('No cover', i => !i.cover, ['posted']), gap('No TikTok link', i => !i.url, ['posted']),
-    chk.length ? el('ul', {}, chk.map(i => li(`${i.title}: ${i.check}`))) : null, el('h3', { textContent: 'Change log', style: 'margin-top:16px' }), changes(lg)));
+function home() {
+  const w = by('working').sort((a, b) => (b.progress ?? 0) - (a.progress ?? 0)), next = B.items.filter(i => i.release && i.status !== 'posted').sort(byDate), fr = by('friends'), po = by('posted'), fo = B.items.filter(i => follow[i.id]), mv = allLog(t => /^(Moved to|Added)/.test(t)).slice(0, 4);
+  const cut = innerWidth < 860 ? 4 : 6, more = w.length > cut && [allWork ? 'Show fewer' : `All ${w.length}`, () => { allWork = !allWork; draw(); }], pair = el('div', { className: 'pair' });
+  if (fr.length) pair.append(sec('Friends are previewing', rows(fr.slice(0, 4), true, true), fr.length > 4 && [`All ${fr.length}`, () => openView('friends')]));
+  if (mv.length) pair.append(sec('Latest moves', changes(mv)));
+  return [next.length ? sec('Coming out', dates(next)) : null, fo.length ? sec('Following', rows(fo, true)) : null,
+    sec('In the editor now', w.length ? panel(allWork ? w : w.slice(0, cut)) : empty('Nothing in the editor', 'New edits show up here as soon as work starts.'), more),
+    po.length ? sec('Out now', grid(po.slice(0, innerWidth < 860 ? 4 : 5)), [`All ${po.length}`, () => openView('posted')]) : null, pair];
 }
 function list() {
   const s = S.view, base = by(s).filter(match(S.q)), a = base.filter(i => (!S.kind || i.kind === S.kind) && (!S.style || i.style === S.style)), other = S.q ? B.items.filter(match(S.q)).length - base.length : 0;
   s === 'ready' && !S.sort ? a.sort(byDate) : S.sort && a.sort(SORT[S.sort]);
   const all = other > 0 ? [`Show ${other} in other lists`, () => go({ view: 'home', kind: '', style: '', sort: '' }, true)] : null;
   if (!a.length) return [S.q || S.kind || S.style ? empty('No match here', 'Try a shorter word or clear the filters.', all || ['Clear filters', () => go({ q: '', kind: '', style: '' })]) : empty({ friends: 'No previews right now', ready: 'Nothing waiting to post', posted: 'Nothing posted yet', queued: 'No open requests' }[s], 'This page updates by itself when that changes.')];
-  return [el('div', { style: 'margin-top:8px' }, s === 'posted' ? grid(a) : rows(a)), all ? el('p', { style: 'margin-top:20px' }, el('button', { type: 'button', className: 'btn', textContent: all[0], onclick: all[1] })) : null];
+  return [el('div', { style: 'margin-top:16px' }, s === 'posted' ? grid(a) : rows(a)), all ? el('p', { style: 'margin-top:20px' }, el('button', { type: 'button', className: 'btn', textContent: all[0], onclick: all[1] })) : null];
 }
 function results() {
   const a = B.items.filter(match(S.q)); if (!a.length) return [empty(`Nothing for "${S.q}"`, 'Try a shorter word, a brand or an @name.', ['Clear search', () => go({ q: '' })])];
@@ -105,8 +103,8 @@ function draw() {
   const found = S.q && S.view === 'home'; $('#title').textContent = found ? 'Search results' : V.title; $('#sub').textContent = found ? '' : V.sub; $('#sub').hidden = !!found;
   document.title = (S.view === 'home' ? '' : V.title + ', ') + '@_realdev release board';
   if (document.activeElement !== $('#q')) $('#q').value = S.q; $('#clear').hidden = !S.q;
-  $('#dev').setAttribute('aria-pressed', S.dev); selects();
-  $('#view').replaceChildren(...[S.dev && S.view === 'home' && !found ? dev() : null, ...(found ? results() : S.view === 'home' ? home() : list())].filter(Boolean));
+  selects();
+  $('#view').replaceChildren(...(found ? results() : S.view === 'home' ? home() : list()).filter(Boolean));
   if (f) $(`#view [data-id="${f}"]`)?.focus({ preventScroll: true });
   scrollTo(0, y); sheet(); stamp();
 }
@@ -116,7 +114,7 @@ let shown = '';
 function sheet() {
   const d = $('#sheet'), i = S.v && B.items.find(x => x.id === S.v);
   if (!i) { if (d.open) d.close(); shown = ''; if (S.v) { S.v = ''; history.replaceState(null, '', link()); } return; }
-  const key = JSON.stringify([i, S.dev, !!follow[i.id]]); if (key === shown && d.open) return;
+  const key = JSON.stringify([i, !!follow[i.id]]); if (key === shown && d.open) return;
   const top = d.open && shown.includes(`"id":"${i.id}"`) ? $('.s-main')?.scrollTop || 0 : 0; shown = key;
   const facts = [];
   if (i.requestedBy.length) facts.push(['Requested by', i.requestedBy.join(', ')]);
@@ -130,10 +128,10 @@ function sheet() {
   const top_ = el('div', { className: 's-top' }, el('div', {}, el('h2', { id: 's-title', tabIndex: -1, autofocus: true, textContent: i.title }), el('p', { textContent: `${i.style}, ${B.statuses[i.status].toLowerCase()}` })), el('button', { type: 'button', 'aria-label': 'Close', onclick: shut }, svg('i-x')));
   $('#s-body').replaceChildren(top_, el('div', { className: 's-main' },
     i.cover ? el('img', { className: 's-cover', src: i.cover, alt: '' }) : null,
-    i.status === 'working' ? el('div', { className: 's-stage' }, el('p', {}, el('b', { textContent: doing(i) }), ` (step ${step(i) + 1} of ${B.stages.length})`), steps(i)) : null,
+    i.status === 'working' ? el('div', { className: 's-stage' }, el('p', { className: 'l1' }, el('b', { textContent: doing(i) }), el('span', { textContent: `Step ${step(i) + 1} of ${B.stages.length}` })), bar(i)) : null,
     el('div', {}, el('h3', { textContent: 'Description' }), el('p', { className: 'desc', textContent: i.description || none }), i.tags.length ? el('ul', { className: 'tags' }, i.tags.map(t => el('li', {}, el('button', { type: 'button', textContent: t, onclick: () => { pushed = false; go({ view: 'home', q: t, v: '', kind: '', style: '' }, true); scrollTo(0, 0); } })))) : null),
     facts.length ? dl(facts) : null,
-    S.dev ? el('div', { className: 'devbox' }, dl([['ID', i.id], ['File', i.file || 'Not recorded'], ['Changed', when(i.updated)], ...(i.check ? [['To check', i.check]] : []), ...i.log.slice(-8).reverse().map(l => [when(l.at), l.text])])) : null),
+  ),
   el('div', { className: 's-acts' },
     i.url ? el('a', { className: 'btn main', href: i.url, rel: 'noopener', textContent: 'Watch' }) : i.status === 'posted' ? el('a', { className: 'btn main', href: B.profile, rel: 'noopener', textContent: 'TikTok' }) : null,
     i.description ? el('button', { type: 'button', className: 'btn' + (i.status === 'posted' ? '' : ' main'), onclick: async e => { const b = e.currentTarget; try { await navigator.clipboard.writeText(caption(i)); flash(b, 'Copied'); } catch { getSelection().selectAllChildren($('.desc')); flash(b, 'Selected'); } } }, el('span', { textContent: 'Copy text' })) : null,
@@ -166,7 +164,6 @@ let T; $('#q').oninput = () => { clearTimeout(T); T = setTimeout(() => go({ q: $
 $('#q').onkeydown = e => { if (e.key === 'Enter') $('#q').blur(); };
 $('#clear').onclick = () => { $('#q').value = ''; go({ q: '' }); $('#q').focus(); };
 for (const k of ['kind', 'style', 'sort']) $('#' + k).onchange = e => go({ [k]: e.target.value });
-$('#dev').onclick = () => { const on = !S.dev; if (on && S.view !== 'home') openView('home', { dev: true }); else go({ dev: on }); if (on) scrollTo(0, 0); };
 $('#live').onclick = async () => { $('#ago').textContent = 'Checking'; await Promise.all([site(), repo()]); stamp(); };
 $('.plate').onclick = e => { e.preventDefault(); openView('home'); };
 addEventListener('keydown', e => { if (e.key === '/' && !$('#sheet').open && !/INPUT|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); $('#q').focus(); } });

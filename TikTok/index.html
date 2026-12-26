@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>@_realdev release board</title>
 <meta name="description" content="Every edit from @_realdev: what's being made, what friends are previewing, what's waiting to post and what's out.">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f5f7">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141d26">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#c9dbe9">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14304a">
 <meta property="og:title" content="@_realdev release board">
 <meta property="og:description" content="What's being made, what's waiting to post and what's out.">
 <meta property="og:image" content="https://statusboard.thefarawaydev.com/TikTok/icon-512.png">
@@ -15,7 +15,7 @@
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="board.css?v=4">
+<link rel="stylesheet" href="board.css?v=6">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -37,20 +37,18 @@
 <symbol id="k-nature" viewBox="0 0 32 32"><path d="M2 27 12 7l5 9 3-5 10 16z"/></symbol>
 </svg>
 
+<div class="bg" aria-hidden="true"></div>
 <header class="top">
-  <div class="wrap">
-    <a class="plate" href="./" data-view="home" aria-label="Release board home">_DEV</a>
-    <button class="live" id="live" type="button" title="Check for updates"><i></i><span id="ago">Loading</span></button>
-    <nav class="nav" id="nav" aria-label="Board"></nav>
-    <button class="dev" id="dev" type="button" aria-pressed="false">Dev</button>
-  </div>
+  <a class="plate" href="./" aria-label="Release board home">_DEV</a>
+  <button class="live" id="live" type="button" title="Check for updates"><i></i><span id="ago">Loading</span></button>
 </header>
+<nav class="nav glass" id="nav" aria-label="Board"></nav>
 
-<main class="wrap" id="main">
+<main id="main">
   <p class="news" id="news" role="status"></p>
   <h1 id="title">Release board</h1>
   <p class="sub" id="sub"></p>
-  <div class="tools" id="tools">
+  <div class="tools glass" id="tools">
     <div class="search">
       <svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>
       <input id="q" type="search" placeholder="Vehicle, @name or #tag" aria-label="Search every video" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
@@ -65,10 +63,10 @@
   <div id="view"></div>
 </main>
 
-<dialog id="sheet" aria-labelledby="s-title"><div id="s-body"></div></dialog>
+<dialog class="glass" id="sheet" aria-labelledby="s-title"><div id="s-body"></div></dialog>
 
-<footer class="wrap"><p>Updates by itself. Requests come from the comments on <a href="https://www.tiktok.com/@_realdev" rel="noopener">@_realdev</a>. Building something with this? Use the <a href="api/board.json">open data</a></p></footer>
-<script type="module" src="board.js?v=5"></script>
-<noscript><p class="wrap">This board needs JavaScript. The raw list is at <a href="api/board.json">api/board.json</a>.</p></noscript>
+<footer><p>Updates by itself. Requests come from the comments on <a href="https://www.tiktok.com/@_realdev" rel="noopener">@_realdev</a>. Building something with this? Use the <a href="api/board.json">open data</a></p></footer>
+<script type="module" src="board.js?v=6"></script>
+<noscript><p>This board needs JavaScript. The raw list is at <a href="api/board.json">api/board.json</a>.</p></noscript>
 </body>
 </html>
