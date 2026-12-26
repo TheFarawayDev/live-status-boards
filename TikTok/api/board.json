@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T20:52:44.045Z",
+ "updated": "2026-12-26T20:54:40.191Z",
  "checkedTikTok": "2026-12-26T19:51:54.874Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,90 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-bmpt-terminator",
+   "title": "BMPT Terminator",
+   "kind": "tank",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-06",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@artw_55",
+    "@user9057141204260",
+    "@pmkk_dkhs"
+   ],
+   "description": "BMPT Terminator headbop, two cannons and four missiles 🔥 Requested by @artw_55 @user9057141204260 @pmkk_dkhs. Green screen at the end.",
+   "tags": [
+    "#bmpt",
+    "#terminator",
+    "#tank",
+    "#tanktok",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "2 people asked",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T20:54:40.191Z",
+   "log": [
+    {
+     "at": "2026-12-26T20:23:36.201Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T20:23:36.201Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T20:23:36.201Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T20:26:39.765Z",
+     "text": "0% done"
+    },
+    {
+     "at": "2026-12-26T20:40:26.925Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T20:40:26.925Z",
+     "text": "20% done"
+    },
+    {
+     "at": "2026-12-26T20:42:45.619Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T20:42:45.619Z",
+     "text": "45% done"
+    },
+    {
+     "at": "2026-12-26T20:48:05.930Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T20:48:05.930Z",
+     "text": "80% done"
+    },
+    {
+     "at": "2026-12-26T20:52:43.918Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-26T20:54:40.191Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-georgia-state-patrol-car",
    "title": "Georgia State Patrol Charger",
@@ -362,76 +446,6 @@
     {
      "at": "2026-12-26T20:50:25.746Z",
      "text": "45% done"
-    }
-   ]
-  },
-  {
-   "id": "req-bmpt-terminator",
-   "title": "BMPT Terminator",
-   "kind": "tank",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@artw_55",
-    "@user9057141204260",
-    "@pmkk_dkhs"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "2 people asked",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T20:52:43.918Z",
-   "log": [
-    {
-     "at": "2026-12-26T20:23:36.201Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-26T20:23:36.201Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-26T20:23:36.201Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-26T20:26:39.765Z",
-     "text": "0% done"
-    },
-    {
-     "at": "2026-12-26T20:40:26.925Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-26T20:40:26.925Z",
-     "text": "20% done"
-    },
-    {
-     "at": "2026-12-26T20:42:45.619Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-26T20:42:45.619Z",
-     "text": "45% done"
-    },
-    {
-     "at": "2026-12-26T20:48:05.930Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-26T20:48:05.930Z",
-     "text": "80% done"
-    },
-    {
-     "at": "2026-12-26T20:52:43.918Z",
-     "text": "98% done"
     }
    ]
   },
