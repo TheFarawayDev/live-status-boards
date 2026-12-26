@@ -9,7 +9,7 @@ const VIEWS = {
   friends: { nav: 'Friends', title: 'Friends preview', sub: 'On TikTok for friends only, before going public' },
   ready: { nav: 'Waiting', title: 'Waiting to post', sub: 'Finished edits that are not public yet' },
   posted: { nav: 'Posted', title: 'Posted', sub: 'Out now on TikTok' },
-  queued: { nav: 'Requests', title: 'Requests', sub: 'Asked for in the comments, in no set order. Not every request gets made' },
+  queued: { nav: 'Requests', title: 'Requests', sub: 'Asked for in the comments, most asked for first. Not every request gets made' },
 };
 const KIND = { tank: 'Tanks and armor', car: 'Cars and SUVs', truck: 'Trucks', bike: 'Bikes', aircraft: 'Aircraft', helicopter: 'Helicopters', machine: 'Machines', nature: 'Nature' };
 const STAGE = { planned: 'Planned', building: 'Building', rendering: 'Rendering', checking: 'Checking', done: 'Done' };
