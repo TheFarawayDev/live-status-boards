@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T20:54:43.023Z",
+ "updated": "2026-12-26T20:59:02.111Z",
  "checkedTikTok": "2026-12-26T19:51:54.874Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,46 @@
   "done"
  ],
  "items": [
+  {
+   "id": "leopard2-paint-swap",
+   "title": "Leopard 2",
+   "kind": "tank",
+   "style": "Paint swap edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-07",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [],
+   "description": "Leopard 2, which paint job wins? Flash warning. Photo: U.S. Army, Kevin Sterling Payne, edited",
+   "tags": [
+    "#leopard2",
+    "#tank",
+    "#military",
+    "#tanktok",
+    "#edit"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": "leopard_2_paint_swap_edit.mp4",
+   "check": null,
+   "updated": "2026-12-26T20:59:02.111Z",
+   "log": [
+    {
+     "at": "2026-12-26T20:59:02.111Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-26T20:59:02.111Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-bmpt-terminator",
    "title": "BMPT Terminator",
