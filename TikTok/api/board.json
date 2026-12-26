@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T16:16:18.072Z",
+ "updated": "2026-12-26T16:17:07.693Z",
  "checkedTikTok": "2026-12-26T15:50:22.000Z",
  "statuses": {
   "working": "Being made",
@@ -555,13 +555,13 @@
     "#greenscreen",
     "#edit"
    ],
-   "cover": null,
+   "cover": "covers/tiger1-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722984134536138015",
    "views": "93",
    "note": null,
    "file": "tiger1_headbop.mp4",
    "check": null,
-   "updated": "2026-12-26T15:50:22.000Z",
+   "updated": "2026-12-26T16:17:07.579Z",
    "log": [
     {
      "at": "2026-12-26T15:50:22.000Z",
@@ -587,13 +587,13 @@
     "#tankedit",
     "#edit"
    ],
-   "cover": null,
+   "cover": "covers/k2-spin.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722986318640270606",
    "views": "54",
    "note": null,
    "file": "k2_black_panther_spin_info_edit.mp4",
    "check": null,
-   "updated": "2026-12-26T15:50:22.000Z",
+   "updated": "2026-12-26T16:17:07.601Z",
    "log": [
     {
      "at": "2026-12-26T15:50:22.000Z",
@@ -654,13 +654,13 @@
     "#greenscreen",
     "#edit"
    ],
-   "cover": null,
+   "cover": "covers/cherokee-sport-2018-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722990410414476575",
    "views": "94",
    "note": null,
    "file": "2018_jeep_cherokee_sport_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-26T15:50:22.000Z",
+   "updated": "2026-12-26T16:17:07.623Z",
    "log": [
     {
      "at": "2026-12-26T15:50:22.000Z",
@@ -722,13 +722,13 @@
     "#greenscreen",
     "#edit"
    ],
-   "cover": null,
+   "cover": "covers/land-cruiser-2025-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722991804974402847",
    "views": "123",
    "note": null,
    "file": "2025_toyota_land_cruiser_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-26T15:50:22.000Z",
+   "updated": "2026-12-26T16:17:07.643Z",
    "log": [
     {
      "at": "2026-12-26T15:50:22.000Z",
@@ -756,13 +756,13 @@
     "#greenscreen",
     "#edit"
    ],
-   "cover": null,
+   "cover": "covers/civic-type-r-track-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722992750790053150",
    "views": "135",
    "note": null,
    "file": "honda_civic_type_r_track_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-26T15:50:22.000Z",
+   "updated": "2026-12-26T16:17:07.669Z",
    "log": [
     {
      "at": "2026-12-26T15:50:22.000Z",
@@ -867,6 +867,80 @@
     {
      "at": "2026-12-26T15:50:22.000Z",
      "text": "Moved to Friends preview"
+    }
+   ]
+  },
+  {
+   "id": "tacoma-headbop",
+   "title": "Black Toyota Tacoma",
+   "kind": "truck",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2026-12-31",
+    "label": null
+   },
+   "requestedBy": [
+    "@bdl4881"
+   ],
+   "description": "Black Toyota Tacoma headbop, requested by @bdl4881 in the comments. Green screen at the end, free to use. Inspired by @mapix30",
+   "tags": [
+    "#toyota",
+    "#tacoma",
+    "#truck",
+    "#headbop",
+    "#greenscreen"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "Uploaded and locked, ready to go public",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T16:17:07.522Z",
+   "log": [
+    {
+     "at": "2026-12-26T16:17:07.522Z",
+     "text": "Out Dec 31"
+    }
+   ]
+  },
+  {
+   "id": "maybach-headbop",
+   "title": "Mercedes-Maybach GLS 600",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2026-12-31",
+    "label": null
+   },
+   "requestedBy": [
+    "@kamxsi"
+   ],
+   "description": "Mercedes-Maybach GLS 600 headbop, requested by @kamxsi in the comments. Green screen at the end, free to use. Inspired by @mapix30",
+   "tags": [
+    "#maybach",
+    "#gls600",
+    "#mercedes",
+    "#headbop",
+    "#greenscreen"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "Uploaded and locked, ready to go public",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T16:17:07.553Z",
+   "log": [
+    {
+     "at": "2026-12-26T16:17:07.553Z",
+     "text": "Out Dec 31"
     }
    ]
   },
@@ -1114,13 +1188,13 @@
    "requestedBy": [],
    "description": "Proof they were done in alight motion.",
    "tags": [],
-   "cover": null,
+   "cover": "covers/ram-bob-alight-motion.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722924951065365791",
    "views": "4,205",
    "note": null,
    "file": "car_bob_ram_lite.xml",
    "check": null,
-   "updated": "2026-12-26T04:32:42.000Z",
+   "updated": "2026-12-26T16:17:07.693Z",
    "log": [
     {
      "at": "2026-12-26T04:06:48.850Z",
