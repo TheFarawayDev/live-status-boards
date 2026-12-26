@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T16:31:26.556Z",
+ "updated": "2026-12-26T16:33:45.044Z",
  "checkedTikTok": "2026-12-26T15:50:22.000Z",
  "statuses": {
   "working": "Being made",
@@ -42,7 +42,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:31:26.556Z",
+   "updated": "2026-12-26T16:33:45.044Z",
    "log": [
     {
      "at": "2026-12-26T16:31:26.556Z",
@@ -65,7 +65,7 @@
    "style": "Black and white cut-out edit",
    "status": "working",
    "stage": "planned",
-   "progress": 5,
+   "progress": 3,
    "release": null,
    "requestedBy": [
     "@shirad450",
@@ -79,7 +79,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:31:23.733Z",
+   "updated": "2026-12-26T16:33:44.964Z",
    "log": [
     {
      "at": "2026-12-26T16:31:23.733Z",
@@ -92,6 +92,10 @@
     {
      "at": "2026-12-26T16:31:23.733Z",
      "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T16:33:44.964Z",
+     "text": "3% done"
     }
    ]
   },
@@ -115,7 +119,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:31:21.389Z",
+   "updated": "2026-12-26T16:33:44.878Z",
    "log": [
     {
      "at": "2026-12-26T16:31:21.389Z",
@@ -513,8 +517,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "rendering",
-   "progress": 40,
+   "stage": "checking",
+   "progress": 90,
    "release": null,
    "requestedBy": [
     "@orderempire13",
@@ -528,7 +532,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:26:19.641Z",
+   "updated": "2026-12-26T16:33:44.797Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.962Z",
@@ -557,6 +561,14 @@
     {
      "at": "2026-12-26T16:26:19.641Z",
      "text": "40% done"
+    },
+    {
+     "at": "2026-12-26T16:33:44.797Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T16:33:44.797Z",
+     "text": "90% done"
     }
    ]
   },
@@ -566,8 +578,8 @@
    "kind": "truck",
    "style": "Headbop",
    "status": "working",
-   "stage": "planned",
-   "progress": 0,
+   "stage": "building",
+   "progress": 10,
    "release": null,
    "requestedBy": [
     "@kaboomn1993r",
@@ -584,7 +596,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:04:41.940Z",
+   "updated": "2026-12-26T16:33:44.709Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.770Z",
@@ -601,6 +613,14 @@
     {
      "at": "2026-12-26T16:04:41.940Z",
      "text": "0% done"
+    },
+    {
+     "at": "2026-12-26T16:33:44.709Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T16:33:44.709Z",
+     "text": "10% done"
     }
    ]
   },
@@ -610,8 +630,8 @@
    "kind": "tank",
    "style": "Headbop",
    "status": "working",
-   "stage": "building",
-   "progress": 15,
+   "stage": "rendering",
+   "progress": 30,
    "release": null,
    "requestedBy": [
     "@dixon.48",
@@ -628,7 +648,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:16:18.010Z",
+   "updated": "2026-12-26T16:33:44.612Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.578Z",
@@ -649,6 +669,14 @@
     {
      "at": "2026-12-26T16:16:18.010Z",
      "text": "15% done"
+    },
+    {
+     "at": "2026-12-26T16:33:44.612Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T16:33:44.612Z",
+     "text": "30% done"
     }
    ]
   },
@@ -658,8 +686,8 @@
    "kind": "tank",
    "style": "Headbop",
    "status": "working",
-   "stage": "rendering",
-   "progress": 30,
+   "stage": "checking",
+   "progress": 85,
    "release": null,
    "requestedBy": [
     "@kayserilieditor",
@@ -674,7 +702,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:19:36.082Z",
+   "updated": "2026-12-26T16:33:44.513Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.491Z",
@@ -703,6 +731,14 @@
     {
      "at": "2026-12-26T16:19:36.082Z",
      "text": "30% done"
+    },
+    {
+     "at": "2026-12-26T16:33:44.513Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T16:33:44.513Z",
+     "text": "85% done"
     }
    ]
   },
