@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T16:30:43.914Z",
+ "updated": "2026-12-26T16:30:46.281Z",
  "checkedTikTok": "2026-12-26T15:50:22.000Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,68 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-cadillac-escalade",
+   "title": "Cadillac Escalade-V",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@dragon_slayerrr",
+    "@sarahefk0i6",
+    "@dj_jbx_official"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T16:30:46.281Z",
+   "log": [
+    {
+     "at": "2026-12-26T16:02:22.858Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T16:02:22.858Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T16:02:22.858Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T16:04:41.329Z",
+     "text": "0% done"
+    },
+    {
+     "at": "2026-12-26T16:19:35.960Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T16:19:35.960Z",
+     "text": "50% done"
+    },
+    {
+     "at": "2026-12-26T16:29:21.777Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T16:29:21.777Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-26T16:30:46.281Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "f22-headbop-v3",
    "title": "F-22 Raptor",
@@ -365,64 +427,6 @@
     {
      "at": "2026-12-26T16:26:19.641Z",
      "text": "40% done"
-    }
-   ]
-  },
-  {
-   "id": "req-cadillac-escalade",
-   "title": "Cadillac Escalade",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@dragon_slayerrr",
-    "@sarahefk0i6",
-    "@dj_jbx_official"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T16:29:21.777Z",
-   "log": [
-    {
-     "at": "2026-12-26T16:02:22.858Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-26T16:02:22.858Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-26T16:02:22.858Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-26T16:04:41.329Z",
-     "text": "0% done"
-    },
-    {
-     "at": "2026-12-26T16:19:35.960Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-26T16:19:35.960Z",
-     "text": "50% done"
-    },
-    {
-     "at": "2026-12-26T16:29:21.777Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-26T16:29:21.777Z",
-     "text": "98% done"
     }
    ]
   },
