@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T17:27:02.509Z",
+ "updated": "2026-12-26T17:40:37.879Z",
  "checkedTikTok": "2026-12-26T16:45:41.754Z",
  "statuses": {
   "working": "Being made",
@@ -649,7 +649,7 @@
    "style": "Dark night edit",
    "status": "working",
    "stage": "rendering",
-   "progress": 50,
+   "progress": 80,
    "release": {
     "date": "2027-01-05",
     "label": null,
@@ -666,7 +666,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T17:27:02.509Z",
+   "updated": "2026-12-26T17:40:37.879Z",
    "log": [
     {
      "at": "2026-12-26T16:31:21.389Z",
@@ -703,6 +703,10 @@
     {
      "at": "2026-12-26T17:27:02.509Z",
      "text": "50% done"
+    },
+    {
+     "at": "2026-12-26T17:40:37.879Z",
+     "text": "80% done"
     }
    ],
    "undated": false
