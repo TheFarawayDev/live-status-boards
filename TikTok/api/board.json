@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T16:19:36.181Z",
+ "updated": "2026-12-26T16:21:54.189Z",
  "checkedTikTok": "2026-12-26T15:50:22.000Z",
  "statuses": {
   "working": "Being made",
@@ -101,8 +101,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "planned",
-   "progress": 5,
+   "stage": "building",
+   "progress": 15,
    "release": null,
    "requestedBy": [
     "@orderempire13",
@@ -116,7 +116,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:02:22.962Z",
+   "updated": "2026-12-26T16:21:54.189Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.962Z",
@@ -129,6 +129,14 @@
     {
      "at": "2026-12-26T16:02:22.962Z",
      "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T16:21:54.189Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T16:21:54.189Z",
+     "text": "15% done"
     }
    ]
   },
@@ -139,7 +147,7 @@
    "style": "Headbop",
    "status": "working",
    "stage": "checking",
-   "progress": 90,
+   "progress": 98,
    "release": null,
    "requestedBy": [
     "@nasyyaan",
@@ -154,7 +162,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:19:36.181Z",
+   "updated": "2026-12-26T16:21:54.114Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.912Z",
@@ -191,6 +199,10 @@
     {
      "at": "2026-12-26T16:19:36.181Z",
      "text": "90% done"
+    },
+    {
+     "at": "2026-12-26T16:21:54.114Z",
+     "text": "98% done"
     }
    ]
   },
@@ -462,8 +474,8 @@
    "kind": "aircraft",
    "style": "Headbop",
    "status": "working",
-   "stage": "rendering",
-   "progress": 50,
+   "stage": "checking",
+   "progress": 85,
    "release": null,
    "requestedBy": [
     "@deongabriel8"
@@ -476,7 +488,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:16:17.926Z",
+   "updated": "2026-12-26T16:21:54.025Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.334Z",
@@ -513,6 +525,14 @@
     {
      "at": "2026-12-26T16:16:17.926Z",
      "text": "50% done"
+    },
+    {
+     "at": "2026-12-26T16:21:54.025Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T16:21:54.025Z",
+     "text": "85% done"
     }
    ]
   },
