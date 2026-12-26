@@ -4,8 +4,8 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T04:34:37.147Z",
- "checkedTikTok": "2026-12-26T04:32:42.000Z",
+ "updated": "2026-12-26T04:42:49.807Z",
+ "checkedTikTok": "2026-12-26T04:42:49.807Z",
  "statuses": {
   "working": "Being made",
   "friends": "Friends preview",
@@ -42,10 +42,10 @@
    "cover": null,
    "url": null,
    "views": null,
-   "note": "Finished, not seen in the uploads yet",
+   "note": "Uploaded and locked, ready to go public",
    "file": "nissan_armada_2022_hologram_edit.mp4",
    "check": null,
-   "updated": "2026-12-26T04:34:37.147Z",
+   "updated": "2026-12-26T04:42:49.646Z",
    "log": [
     {
      "at": "2026-12-26T04:34:03.938Z",
@@ -103,7 +103,7 @@
    "requestedBy": [
     "@astrokills1"
    ],
-   "description": "Ford Police Interceptor Utility, requested by @astrokills1. Style by @shxkil_. Flash warning. Photos: archive.org/details/dsc-01268, CC BY 4.0, edited",
+   "description": "Ford Police Interceptor Utility, requested by @astrokills1. Flash warning. Photos: archive.org/details/dsc-01268, CC BY 4.0, edited",
    "tags": [
     "#ford",
     "#policecar",
@@ -114,10 +114,10 @@
    "cover": null,
    "url": null,
    "views": null,
-   "note": "Finished, not seen in the uploads yet",
+   "note": "Uploaded and locked, ready to go public",
    "file": "ford_interceptor_edit.mp4",
    "check": null,
-   "updated": "2026-12-26T04:34:03.845Z",
+   "updated": "2026-12-26T04:42:49.755Z",
    "log": [
     {
      "at": "2026-12-26T04:34:03.845Z",
@@ -152,10 +152,10 @@
    "cover": null,
    "url": null,
    "views": null,
-   "note": "Finished, not seen in the uploads yet",
+   "note": "Uploaded and locked, ready to go public",
    "file": "ford_police_interceptor_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-26T04:34:03.808Z",
+   "updated": "2026-12-26T04:42:49.701Z",
    "log": [
     {
      "at": "2026-12-26T04:34:03.808Z",
@@ -184,10 +184,10 @@
    "cover": null,
    "url": null,
    "views": null,
-   "note": "Finished, not seen in the uploads yet",
+   "note": "Uploaded and locked, ready to go public",
    "file": "apache_edit.mp4",
    "check": null,
-   "updated": "2026-12-26T04:34:03.766Z",
+   "updated": "2026-12-26T04:42:49.727Z",
    "log": [
     {
      "at": "2026-12-26T04:34:03.766Z",
@@ -362,7 +362,7 @@
    "style": "Ink comic edit",
    "status": "working",
    "stage": "rendering",
-   "progress": 80,
+   "progress": 90,
    "release": null,
    "requestedBy": [],
    "description": null,
@@ -373,7 +373,7 @@
    "note": "Heavy outlines and flat color, like the Maus and Gustav edits",
    "file": "cat_325d_ink_edit.mp4",
    "check": null,
-   "updated": "2026-12-26T04:34:03.908Z",
+   "updated": "2026-12-26T04:42:49.782Z",
    "log": [
     {
      "at": "2026-12-26T04:34:03.908Z",
@@ -382,6 +382,10 @@
     {
      "at": "2026-12-26T04:34:03.908Z",
      "text": "80% done"
+    },
+    {
+     "at": "2026-12-26T04:42:49.782Z",
+     "text": "90% done"
     }
    ]
   },
@@ -1628,70 +1632,6 @@
    "log": []
   },
   {
-   "id": "tacoma-headbop",
-   "title": "Black Toyota Tacoma",
-   "kind": "truck",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": {
-    "date": "2026-12-27",
-    "label": "Promised by Dec 27"
-   },
-   "requestedBy": [
-    "@bdl4881"
-   ],
-   "description": "Black Toyota Tacoma headbop, requested by @bdl4881 in the comments. Green screen at the end, free to use. Inspired by @mapix30",
-   "tags": [
-    "#toyota",
-    "#tacoma",
-    "#truck",
-    "#headbop",
-    "#greenscreen"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Uploaded and locked, ready to go public",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "maybach-headbop",
-   "title": "Mercedes-Maybach GLS 600",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": {
-    "date": "2026-12-27",
-    "label": "Promised by Dec 27"
-   },
-   "requestedBy": [
-    "@kamxsi"
-   ],
-   "description": "Mercedes-Maybach GLS 600 headbop, requested by @kamxsi in the comments. Green screen at the end, free to use. Inspired by @mapix30",
-   "tags": [
-    "#maybach",
-    "#gls600",
-    "#mercedes",
-    "#headbop",
-    "#greenscreen"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Uploaded and locked, ready to go public",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
    "id": "laredo-closeups-edit",
    "title": "2018 Jeep Grand Cherokee Laredo",
    "kind": "car",
@@ -2592,424 +2532,6 @@
    "log": []
   },
   {
-   "id": "wrangler-headbop",
-   "title": "2-door Jeep Wrangler",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@snapperjake"
-   ],
-   "description": "2-door Jeep Wrangler headbop, requested by @snapperjake in the comments. Green screen at the end, free to use. Inspired by @mapix30",
-   "tags": [
-    "#wrangler",
-    "#jeep",
-    "#headbop",
-    "#greenscreen",
-    "#edit"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Finished, not seen in the uploads yet",
-   "file": "jeep_wrangler_jl_2door_headbop_greenscreen.mp4",
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "land-cruiser-200-headbop",
-   "title": "Toyota Land Cruiser 200",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@_8202122"
-   ],
-   "description": "Toyota Land Cruiser 200 headbop, requested by @_8202122 in the comments. Green screen at the end, free to use. Inspired by @mapix30",
-   "tags": [
-    "#landcruiser",
-    "#toyota",
-    "#headbop",
-    "#greenscreen",
-    "#edit"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Finished, not seen in the uploads yet",
-   "file": "toyota_land_cruiser_200_headbop_greenscreen.mp4",
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "yukon-denali-headbop",
-   "title": "2011 GMC Yukon Denali XL",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@uhdowehaveaproblem"
-   ],
-   "description": "2011 GMC Yukon Denali XL headbop, requested by @uhdowehaveaproblem in the comments. Green screen at the end, free to use. Inspired by @mapix30",
-   "tags": [
-    "#yukon",
-    "#denali",
-    "#headbop",
-    "#greenscreen",
-    "#edit"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Finished, not seen in the uploads yet",
-   "file": "gmc_yukon_denali_xl_2011_headbop_greenscreen.mp4",
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "volvo-vnl-headbop",
-   "title": "Volvo VNL 860 semi",
-   "kind": "truck",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [],
-   "description": "Volvo VNL 860 semi headbop. Green screen at the end, free to use. Inspired by @mapix30",
-   "tags": [
-    "#volvo",
-    "#semi",
-    "#headbop",
-    "#greenscreen",
-    "#edit"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Finished, not seen in the uploads yet",
-   "file": "volvo_vnl_860_semi_headbop_greenscreen.mp4",
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "grand-cherokee-2011-headbop",
-   "title": "2011 Jeep Grand Cherokee Limited",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@_._._d3xt3r_._._"
-   ],
-   "description": "2011 Jeep Grand Cherokee Limited headbop, requested by @_._._d3xt3r_._._ in the comments. Green screen at the end, free to use. Inspired by @mapix30",
-   "tags": [
-    "#jeep",
-    "#grandcherokee",
-    "#headbop",
-    "#greenscreen",
-    "#edit"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Finished, not seen in the uploads yet",
-   "file": "2011_jeep_grand_cherokee_limited_headbop_greenscreen.mp4",
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "t90m-drones-headbop",
-   "title": "T-90M, drone version",
-   "kind": "tank",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@holodok_2224",
-    "@mrxk_04"
-   ],
-   "description": "T-90M headbop, requested by @holodok_2224 and @mrxk_04 in the comments. Green screen at the end, free to use. Inspired by @mapix30",
-   "tags": [
-    "#t90m",
-    "#tank",
-    "#headbop",
-    "#greenscreen",
-    "#edit"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Finished, not seen in the uploads yet",
-   "file": "t90m_headbop_drones.mp4",
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "b52-dark-edit",
-   "title": "B-52 \"Wise Guy\"",
-   "kind": "aircraft",
-   "style": "Glow-up edit",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [],
-   "description": "Retired in 2008, then brought back. B-52 \"Wise Guy\" Footage: U.S. Air Force",
-   "tags": [
-    "#b52",
-    "#aviation",
-    "#airforce",
-    "#planeedit",
-    "#edit"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Finished, not seen in the uploads yet",
-   "file": "b52_wise_guy_dark_edit.mp4",
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "sr71-trauma-edit",
-   "title": "SR-71 Blackbird",
-   "kind": "aircraft",
-   "style": "Night edit",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [],
-   "description": "SR-71 Blackbird. Mach 3+ Footage: U.S. Air Force and NASA",
-   "tags": [
-    "#sr71",
-    "#blackbird",
-    "#aviation",
-    "#planeedit",
-    "#edit"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Finished, not seen in the uploads yet",
-   "file": "sr71_blackbird_edit_trauma.mp4",
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "ariete-night-edit",
-   "title": "C1 Ariete",
-   "kind": "tank",
-   "style": "Night edit",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@ltg.main"
-   ],
-   "description": "C1 Ariete, requested by @ltg.main in the comments.",
-   "tags": [
-    "#ariete",
-    "#tank",
-    "#military",
-    "#tankedit",
-    "#edit"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Finished, not seen in the uploads yet",
-   "file": "ariete_tank_edit_trauma_slowed.mp4",
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "civic-lx-headbop",
-   "title": "2015 Honda Civic LX",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "chelino"
-   ],
-   "description": "2015 Honda Civic LX, requested by chelino. A childhood car, one more drive. Photo references: Elise240SX and Mr.choppers, Wikimedia Commons (CC BY-SA).",
-   "tags": [
-    "#honda",
-    "#civic",
-    "#hondacivic",
-    "#caredit",
-    "#caranimation"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Finished, not seen in the uploads yet",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "c1500-headbop",
-   "title": "1998 Chevy C1500",
-   "kind": "truck",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "Josh"
-   ],
-   "description": "1998 Chevy C1500, requested by Josh. Photo references: Elise240SX, order_242 and SsmIntrigue, Wikimedia Commons (CC BY-SA).",
-   "tags": [
-    "#chevy",
-    "#c1500",
-    "#obs",
-    "#trucks",
-    "#caredit"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Finished, not seen in the uploads yet",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "camry-nightshade-headbop",
-   "title": "2020 Toyota Camry SE Nightshade",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "Sleepy"
-   ],
-   "description": "2020 Toyota Camry SE Nightshade in white, requested by Sleepy. Photo references: HJUdall (CC0), Kevauto and Alexander Migl (CC BY-SA), Wikimedia Commons.",
-   "tags": [
-    "#toyota",
-    "#camry",
-    "#nightshade",
-    "#caredit",
-    "#caranimation"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Finished, not seen in the uploads yet",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "porsche-911-gts-edit",
-   "title": "Porsche 911 GTS",
-   "kind": "car",
-   "style": "Black and white edit",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [],
-   "description": "Porsche 911 GTS. 3.8L flat-six, 430 hp. Inspired by @shxbxnv. 3D model: Karol Miklas / Lionsharp Studios (CC BY-SA 4.0).",
-   "tags": [
-    "#porsche",
-    "#911gts",
-    "#porsche911",
-    "#caredit",
-    "#fyp"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Finished, not seen in the uploads yet",
-   "file": "porsche_911_gts_edit.mp4",
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "f22-headbop",
-   "title": "F-22 Raptor",
-   "kind": "aircraft",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [],
-   "description": "F-22 Raptor headbop, carrier edition. Yes, we know it's an Air Force jet. Inspired by @mapix30",
-   "tags": [
-    "#f22",
-    "#raptor",
-    "#fighterjet",
-    "#aviation",
-    "#edit"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Finished, not seen in the uploads yet",
-   "file": "f22_raptor_headbop_v2.mp4",
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "civic-she-wolf-edit",
-   "title": "Honda Civic Type R",
-   "kind": "car",
-   "style": "Song edit",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Finished, not seen in the uploads yet",
-   "file": "civic_type_r_edit_v3.mp4",
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
    "id": "req-tahoe-ltz",
    "title": "2008 Chevy Tahoe LTZ",
    "kind": "car",
@@ -3754,27 +3276,6 @@
    "id": "req-toyota-hiace",
    "title": "Toyota Hiace",
    "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "req-c1-ariete",
-   "title": "C1 Ariete",
-   "kind": "tank",
    "style": "Headbop",
    "status": "queued",
    "stage": null,
