@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T04:46:33.260Z",
+ "updated": "2026-12-26T04:55:25.051Z",
  "checkedTikTok": "2026-12-26T04:46:33.228Z",
  "statuses": {
   "working": "Being made",
@@ -57,36 +57,6 @@
     },
     {
      "at": "2026-12-26T04:34:37.147Z",
-     "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "laredo-alight-motion",
-   "title": "2018 Grand Cherokee Laredo in Alight Motion",
-   "kind": "car",
-   "style": "Alight Motion project",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Project file, 3.7 MB",
-   "file": "car_bob_jeep_laredo.xml",
-   "check": null,
-   "updated": "2026-12-26T04:34:03.879Z",
-   "log": [
-    {
-     "at": "2026-12-26T04:34:03.879Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-26T04:34:03.879Z",
      "text": "Moved to Waiting to post"
     }
    ]
@@ -361,8 +331,8 @@
    "kind": "machine",
    "style": "Ink comic edit",
    "status": "working",
-   "stage": "rendering",
-   "progress": 95,
+   "stage": "checking",
+   "progress": 98,
    "release": null,
    "requestedBy": [],
    "description": null,
@@ -373,7 +343,7 @@
    "note": "Heavy outlines and flat color, like the Maus and Gustav edits",
    "file": "cat_325d_ink_edit.mp4",
    "check": null,
-   "updated": "2026-12-26T04:46:33.260Z",
+   "updated": "2026-12-26T04:55:25.051Z",
    "log": [
     {
      "at": "2026-12-26T04:34:03.908Z",
@@ -390,6 +360,14 @@
     {
      "at": "2026-12-26T04:46:33.260Z",
      "text": "95% done"
+    },
+    {
+     "at": "2026-12-26T04:55:25.051Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T04:55:25.051Z",
+     "text": "98% done"
     }
    ]
   },
