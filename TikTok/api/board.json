@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T16:31:23.733Z",
+ "updated": "2026-12-26T16:31:26.556Z",
  "checkedTikTok": "2026-12-26T15:50:22.000Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,43 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-ram-trx",
+   "title": "Ram TRX",
+   "kind": "truck",
+   "style": "Colored ink edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@leonardo.hernande6963",
+    "@iamkj78"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T16:31:26.556Z",
+   "log": [
+    {
+     "at": "2026-12-26T16:31:26.556Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T16:31:26.556Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T16:31:26.556Z",
+     "text": "5% done"
+    }
+   ]
+  },
   {
    "id": "req-type-10",
    "title": "Type 10",
@@ -3577,30 +3614,6 @@
    "requestedBy": [
     "@duc.hoa0120",
     "@bayanda.nkululeko"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "2 people asked",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T15:50:22.000Z",
-   "log": []
-  },
-  {
-   "id": "req-ram-trx",
-   "title": "Ram TRX",
-   "kind": "truck",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@leonardo.hernande6963",
-    "@iamkj78"
    ],
    "description": null,
    "tags": [],
