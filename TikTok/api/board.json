@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T17:19:46.391Z",
+ "updated": "2026-12-26T17:21:06.617Z",
  "checkedTikTok": "2026-12-26T16:45:41.754Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,93 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-ee-t1-osorio",
+   "title": "EE-T1 Osorio",
+   "kind": "tank",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-05",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@dixon.48",
+    "@studizhjcjv",
+    "@uai_edits1",
+    "@kaster922",
+    "@fepasaoficialstp"
+   ],
+   "description": "EE-T1 Osório headbop, Brazil's tank that almost made it 🇧🇷 Requested by @dixon.48 @studizhjcjv @uai_edits1 @kaster922 @fepasaoficialstp. Green screen at the end.",
+   "tags": [
+    "#osorio",
+    "#tank",
+    "#brasil",
+    "#tanktok",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T17:21:06.617Z",
+   "log": [
+    {
+     "at": "2026-12-26T16:02:22.578Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T16:02:22.578Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T16:02:22.578Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T16:16:18.010Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T16:16:18.010Z",
+     "text": "15% done"
+    },
+    {
+     "at": "2026-12-26T16:33:44.612Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T16:33:44.612Z",
+     "text": "30% done"
+    },
+    {
+     "at": "2026-12-26T16:42:16.616Z",
+     "text": "60% done"
+    },
+    {
+     "at": "2026-12-26T16:55:58.314Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T16:55:58.314Z",
+     "text": "90% done"
+    },
+    {
+     "at": "2026-12-26T17:19:46.269Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-26T17:21:06.617Z",
+     "text": "Moved to Waiting to post"
+    }
+   ],
+   "undated": false
+  },
   {
    "id": "req-audi-a6-c6",
    "title": "Audi A6 C6",
@@ -976,83 +1063,6 @@
     },
     {
      "at": "2026-12-26T17:19:46.391Z",
-     "text": "98% done"
-    }
-   ],
-   "undated": false
-  },
-  {
-   "id": "req-ee-t1-osorio",
-   "title": "EE-T1 Osorio",
-   "kind": "tank",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": {
-    "date": "2027-01-05",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@dixon.48",
-    "@studizhjcjv",
-    "@uai_edits1",
-    "@kaster922",
-    "@fepasaoficialstp"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T17:19:46.269Z",
-   "log": [
-    {
-     "at": "2026-12-26T16:02:22.578Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-26T16:02:22.578Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-26T16:02:22.578Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-26T16:16:18.010Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-26T16:16:18.010Z",
-     "text": "15% done"
-    },
-    {
-     "at": "2026-12-26T16:33:44.612Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-26T16:33:44.612Z",
-     "text": "30% done"
-    },
-    {
-     "at": "2026-12-26T16:42:16.616Z",
-     "text": "60% done"
-    },
-    {
-     "at": "2026-12-26T16:55:58.314Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-26T16:55:58.314Z",
-     "text": "90% done"
-    },
-    {
-     "at": "2026-12-26T17:19:46.269Z",
      "text": "98% done"
     }
    ],
