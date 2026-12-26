@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T21:16:09.230Z",
+ "updated": "2026-12-26T21:16:41.361Z",
  "checkedTikTok": "2026-12-26T19:51:54.874Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,88 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-bugatti-on-a-highway",
+   "title": "BMW M340i on a highway",
+   "kind": "car",
+   "style": "Ink comic edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-07",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@yx5h.h"
+   ],
+   "description": "BMW M340i, empty lane and a full tank 🌆 Requested by @yx5h.h. Flash warning",
+   "tags": [
+    "#bmw",
+    "#m340i",
+    "#bmwm",
+    "#caredit",
+    "#edit"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T21:16:41.361Z",
+   "log": [
+    {
+     "at": "2026-12-26T20:23:36.288Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T20:23:36.288Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T20:23:36.288Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T20:42:45.707Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T20:42:45.707Z",
+     "text": "12% done"
+    },
+    {
+     "at": "2026-12-26T20:48:06.029Z",
+     "text": "35% done"
+    },
+    {
+     "at": "2026-12-26T20:52:44.045Z",
+     "text": "65% done"
+    },
+    {
+     "at": "2026-12-26T21:01:32.934Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T21:01:32.934Z",
+     "text": "72% done"
+    },
+    {
+     "at": "2026-12-26T21:16:09.230Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T21:16:09.230Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-26T21:16:41.361Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-2005-jeep-grand-cherokee-wj-v8",
    "title": "Jeep Grand Cherokee WJ V8",
@@ -536,74 +618,6 @@
     {
      "at": "2026-12-26T20:45:43.209Z",
      "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "req-bugatti-on-a-highway",
-   "title": "BMW M340i on a highway",
-   "kind": "car",
-   "style": "Ink comic edit",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@yx5h.h"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T21:16:09.230Z",
-   "log": [
-    {
-     "at": "2026-12-26T20:23:36.288Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-26T20:23:36.288Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-26T20:23:36.288Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-26T20:42:45.707Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-26T20:42:45.707Z",
-     "text": "12% done"
-    },
-    {
-     "at": "2026-12-26T20:48:06.029Z",
-     "text": "35% done"
-    },
-    {
-     "at": "2026-12-26T20:52:44.045Z",
-     "text": "65% done"
-    },
-    {
-     "at": "2026-12-26T21:01:32.934Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-26T21:01:32.934Z",
-     "text": "72% done"
-    },
-    {
-     "at": "2026-12-26T21:16:09.230Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-26T21:16:09.230Z",
-     "text": "98% done"
     }
    ]
   },
