@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T19:51:54.874Z",
+ "updated": "2026-12-26T20:23:36.288Z",
  "checkedTikTok": "2026-12-26T19:51:54.874Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,316 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-bugatti-on-a-highway",
+   "title": "BMW M340i on a highway",
+   "kind": "car",
+   "style": "Ink comic edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@yx5h.h"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T20:23:36.288Z",
+   "log": [
+    {
+     "at": "2026-12-26T20:23:36.288Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T20:23:36.288Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T20:23:36.288Z",
+     "text": "5% done"
+    }
+   ]
+  },
+  {
+   "id": "req-m4-calliope",
+   "title": "M4 Calliope",
+   "kind": "tank",
+   "style": "Flashing edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@thatonestormchasinkid"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T20:23:36.259Z",
+   "log": [
+    {
+     "at": "2026-12-26T20:23:36.259Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T20:23:36.259Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T20:23:36.259Z",
+     "text": "5% done"
+    }
+   ]
+  },
+  {
+   "id": "req-georgia-state-patrol-car",
+   "title": "Georgia State Patrol car",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@code3georgia",
+    "@r.r.red_"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T20:23:36.230Z",
+   "log": [
+    {
+     "at": "2026-12-26T20:23:36.230Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T20:23:36.230Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T20:23:36.230Z",
+     "text": "5% done"
+    }
+   ]
+  },
+  {
+   "id": "req-bmpt-terminator",
+   "title": "BMPT Terminator",
+   "kind": "tank",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@artw_55",
+    "@user9057141204260",
+    "@pmkk_dkhs"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "2 people asked",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T20:23:36.201Z",
+   "log": [
+    {
+     "at": "2026-12-26T20:23:36.201Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T20:23:36.201Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T20:23:36.201Z",
+     "text": "5% done"
+    }
+   ]
+  },
+  {
+   "id": "req-2005-jeep-grand-cherokee-wj-v8",
+   "title": "2005 Jeep Grand Cherokee WJ V8",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@juansoto4007",
+    "@linoart27.7"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T20:23:36.173Z",
+   "log": [
+    {
+     "at": "2026-12-26T19:51:52.270Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-26T20:23:36.173Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T20:23:36.173Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T20:23:36.173Z",
+     "text": "5% done"
+    }
+   ]
+  },
+  {
+   "id": "req-mercedes-s-class-s63-amg",
+   "title": "Mercedes S-Class (S63 AMG)",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@andre.malek7",
+    "@saudiaedits"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T20:23:36.143Z",
+   "log": [
+    {
+     "at": "2026-12-26T19:51:52.335Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-26T20:23:36.143Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T20:23:36.143Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T20:23:36.143Z",
+     "text": "5% done"
+    }
+   ]
+  },
+  {
+   "id": "req-bmw-e39",
+   "title": "BMW E39",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@tavartkill",
+    "@user7958561973876"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T20:23:36.115Z",
+   "log": [
+    {
+     "at": "2026-12-26T19:51:52.302Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-26T20:23:36.115Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T20:23:36.115Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T20:23:36.115Z",
+     "text": "5% done"
+    }
+   ]
+  },
+  {
+   "id": "req-nissan-patrol-y61",
+   "title": "Nissan Patrol Y61",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@white.spy92"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T20:23:36.077Z",
+   "log": [
+    {
+     "at": "2026-12-26T19:51:52.233Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-26T20:23:36.077Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T20:23:36.077Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T20:23:36.077Z",
+     "text": "5% done"
+    }
+   ]
+  },
   {
    "id": "req-m270a2-mlrs",
    "title": "M270 MLRS",
@@ -4074,31 +4384,6 @@
    "undated": false
   },
   {
-   "id": "req-bmpt-terminator",
-   "title": "BMPT Terminator",
-   "kind": "tank",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@artw_55",
-    "@user9057141204260",
-    "@pmkk_dkhs"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "2 people asked",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T19:51:53.469Z",
-   "log": []
-  },
-  {
    "id": "req-2002-ram-2500-single-cab",
    "title": "2002 Ram 2500 single cab",
    "kind": "truck",
@@ -4387,30 +4672,6 @@
    "log": []
   },
   {
-   "id": "req-georgia-state-patrol-car",
-   "title": "Georgia State Patrol car",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@code3georgia",
-    "@r.r.red_"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T19:51:53.409Z",
-   "log": []
-  },
-  {
    "id": "req-ford-f-150-raptor",
    "title": "Ford F-150 Raptor",
    "kind": "truck",
@@ -4481,121 +4742,6 @@
    "check": null,
    "updated": "2026-12-26T19:51:53.351Z",
    "log": []
-  },
-  {
-   "id": "req-2005-jeep-grand-cherokee-wj-v8",
-   "title": "2005 Jeep Grand Cherokee WJ V8",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@juansoto4007",
-    "@linoart27.7"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T19:51:52.270Z",
-   "log": [
-    {
-     "at": "2026-12-26T19:51:52.270Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-bmw-e39",
-   "title": "BMW E39",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@tavartkill",
-    "@user7958561973876"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T19:51:52.302Z",
-   "log": [
-    {
-     "at": "2026-12-26T19:51:52.302Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-mercedes-s-class-s63-amg",
-   "title": "Mercedes S-Class (S63 AMG)",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@andre.malek7",
-    "@saudiaedits"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T19:51:52.335Z",
-   "log": [
-    {
-     "at": "2026-12-26T19:51:52.335Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-nissan-patrol-y61",
-   "title": "Nissan Patrol Y61",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@white.spy92"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T19:51:52.233Z",
-   "log": [
-    {
-     "at": "2026-12-26T19:51:52.233Z",
-     "text": "Added to the board"
-    }
-   ]
   },
   {
    "id": "req-tractor",
@@ -5095,29 +5241,6 @@
    "log": []
   },
   {
-   "id": "req-bugatti-on-a-highway",
-   "title": "BMW M340i on a highway",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@yx5h.h"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T19:51:53.711Z",
-   "log": []
-  },
-  {
    "id": "req-1969-pontiac-gto-judge",
    "title": "1969 Pontiac GTO Judge",
    "kind": "car",
@@ -5509,29 +5632,6 @@
    "release": null,
    "requestedBy": [
     "@odst_sports"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T15:50:22.000Z",
-   "log": []
-  },
-  {
-   "id": "req-m4-calliope",
-   "title": "M4 Calliope",
-   "kind": "tank",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@thatonestormchasinkid"
    ],
    "description": null,
    "tags": [],
