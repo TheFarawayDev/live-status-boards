@@ -35,7 +35,7 @@ git commit -am "Board: Apache is ready" && git push origin main
 The tool fills these in on every save, in New York time.
 
 - `posted` is the day an edit came out. It comes from the move to Posted, or from the TikTok video ID.
-- An edit that moves to Waiting to post gets an expected date 3 days later, 6 a day at most, then the next free day (`release.expected` is `true`).
+- Older edits come out first. An edit that moves to Waiting to post gets an expected date after everything already waiting, at least 3 days later, 6 a day at most (`release.expected` is `true`).
 - `--expected 2026-12-30` sets a likely date, also for a video still being made or on friends preview.
 - `--release 2026-12-31` sets a firm date. `--release none` leaves an edit without one.
 
