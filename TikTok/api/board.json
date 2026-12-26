@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T16:33:45.044Z",
+ "updated": "2026-12-26T16:36:02.621Z",
  "checkedTikTok": "2026-12-26T15:50:22.000Z",
  "statuses": {
   "working": "Being made",
@@ -64,8 +64,8 @@
    "kind": "tank",
    "style": "Black and white cut-out edit",
    "status": "working",
-   "stage": "planned",
-   "progress": 3,
+   "stage": "building",
+   "progress": 8,
    "release": null,
    "requestedBy": [
     "@shirad450",
@@ -79,7 +79,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:33:44.964Z",
+   "updated": "2026-12-26T16:36:02.621Z",
    "log": [
     {
      "at": "2026-12-26T16:31:23.733Z",
@@ -96,6 +96,14 @@
     {
      "at": "2026-12-26T16:33:44.964Z",
      "text": "3% done"
+    },
+    {
+     "at": "2026-12-26T16:36:02.621Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T16:36:02.621Z",
+     "text": "8% done"
     }
    ]
   },
