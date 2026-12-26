@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T20:59:14.888Z",
+ "updated": "2026-12-26T21:01:32.934Z",
  "checkedTikTok": "2026-12-26T19:51:54.874Z",
  "statuses": {
   "working": "Being made",
@@ -52,7 +52,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-26T20:59:04.713Z",
+   "updated": "2026-12-26T21:01:32.713Z",
    "log": [
     {
      "at": "2026-12-26T19:51:52.302Z",
@@ -458,8 +458,8 @@
    "kind": "car",
    "style": "Ink comic edit",
    "status": "working",
-   "stage": "building",
-   "progress": 65,
+   "stage": "rendering",
+   "progress": 72,
    "release": null,
    "requestedBy": [
     "@yx5h.h"
@@ -472,7 +472,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-26T20:52:44.045Z",
+   "updated": "2026-12-26T21:01:32.934Z",
    "log": [
     {
      "at": "2026-12-26T20:23:36.288Z",
@@ -501,6 +501,14 @@
     {
      "at": "2026-12-26T20:52:44.045Z",
      "text": "65% done"
+    },
+    {
+     "at": "2026-12-26T21:01:32.934Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T21:01:32.934Z",
+     "text": "72% done"
     }
    ]
   },
@@ -510,8 +518,8 @@
    "kind": "tank",
    "style": "Flashing edit",
    "status": "working",
-   "stage": "building",
-   "progress": 45,
+   "stage": "rendering",
+   "progress": 65,
    "release": null,
    "requestedBy": [
     "@thatonestormchasinkid"
@@ -524,7 +532,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-26T20:50:25.746Z",
+   "updated": "2026-12-26T21:01:32.857Z",
    "log": [
     {
      "at": "2026-12-26T20:23:36.259Z",
@@ -557,6 +565,14 @@
     {
      "at": "2026-12-26T20:50:25.746Z",
      "text": "45% done"
+    },
+    {
+     "at": "2026-12-26T21:01:32.857Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T21:01:32.857Z",
+     "text": "65% done"
     }
    ]
   },
@@ -566,8 +582,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "rendering",
-   "progress": 35,
+   "stage": "checking",
+   "progress": 92,
    "release": null,
    "requestedBy": [
     "@juansoto4007",
@@ -581,7 +597,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-26T20:48:05.870Z",
+   "updated": "2026-12-26T21:01:32.787Z",
    "log": [
     {
      "at": "2026-12-26T19:51:52.270Z",
@@ -618,6 +634,14 @@
     {
      "at": "2026-12-26T20:48:05.870Z",
      "text": "35% done"
+    },
+    {
+     "at": "2026-12-26T21:01:32.787Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T21:01:32.787Z",
+     "text": "92% done"
     }
    ]
   },
