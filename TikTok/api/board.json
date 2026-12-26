@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T20:23:36.288Z",
+ "updated": "2026-12-26T20:26:39.860Z",
  "checkedTikTok": "2026-12-26T19:51:54.874Z",
  "statuses": {
   "working": "Being made",
@@ -41,7 +41,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-26T20:23:36.288Z",
+   "updated": "2026-12-26T20:26:39.860Z",
    "log": [
     {
      "at": "2026-12-26T20:23:36.288Z",
@@ -64,7 +64,7 @@
    "style": "Flashing edit",
    "status": "working",
    "stage": "planned",
-   "progress": 5,
+   "progress": 3,
    "release": null,
    "requestedBy": [
     "@thatonestormchasinkid"
@@ -77,7 +77,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-26T20:23:36.259Z",
+   "updated": "2026-12-26T20:26:39.830Z",
    "log": [
     {
      "at": "2026-12-26T20:23:36.259Z",
@@ -90,6 +90,10 @@
     {
      "at": "2026-12-26T20:23:36.259Z",
      "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T20:26:39.830Z",
+     "text": "3% done"
     }
    ]
   },
@@ -99,8 +103,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "planned",
-   "progress": 5,
+   "stage": "building",
+   "progress": 10,
    "release": null,
    "requestedBy": [
     "@code3georgia",
@@ -114,7 +118,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-26T20:23:36.230Z",
+   "updated": "2026-12-26T20:26:39.799Z",
    "log": [
     {
      "at": "2026-12-26T20:23:36.230Z",
@@ -127,6 +131,14 @@
     {
      "at": "2026-12-26T20:23:36.230Z",
      "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T20:26:39.799Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T20:26:39.799Z",
+     "text": "10% done"
     }
    ]
   },
@@ -137,7 +149,7 @@
    "style": "Headbop",
    "status": "working",
    "stage": "planned",
-   "progress": 5,
+   "progress": 0,
    "release": null,
    "requestedBy": [
     "@artw_55",
@@ -152,7 +164,7 @@
    "note": "2 people asked",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T20:23:36.201Z",
+   "updated": "2026-12-26T20:26:39.765Z",
    "log": [
     {
      "at": "2026-12-26T20:23:36.201Z",
@@ -165,6 +177,10 @@
     {
      "at": "2026-12-26T20:23:36.201Z",
      "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T20:26:39.765Z",
+     "text": "0% done"
     }
    ]
   },
@@ -175,7 +191,7 @@
    "style": "Headbop",
    "status": "working",
    "stage": "planned",
-   "progress": 5,
+   "progress": 0,
    "release": null,
    "requestedBy": [
     "@juansoto4007",
@@ -189,7 +205,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-26T20:23:36.173Z",
+   "updated": "2026-12-26T20:26:39.734Z",
    "log": [
     {
      "at": "2026-12-26T19:51:52.270Z",
@@ -206,6 +222,10 @@
     {
      "at": "2026-12-26T20:23:36.173Z",
      "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T20:26:39.734Z",
+     "text": "0% done"
     }
    ]
   },
@@ -230,7 +250,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-26T20:23:36.143Z",
+   "updated": "2026-12-26T20:26:39.703Z",
    "log": [
     {
      "at": "2026-12-26T19:51:52.335Z",
@@ -298,7 +318,7 @@
    "style": "Headbop",
    "status": "working",
    "stage": "planned",
-   "progress": 5,
+   "progress": 2,
    "release": null,
    "requestedBy": [
     "@white.spy92"
@@ -311,7 +331,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-26T20:23:36.077Z",
+   "updated": "2026-12-26T20:26:39.670Z",
    "log": [
     {
      "at": "2026-12-26T19:51:52.233Z",
@@ -328,6 +348,10 @@
     {
      "at": "2026-12-26T20:23:36.077Z",
      "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T20:26:39.670Z",
+     "text": "2% done"
     }
    ]
   },
