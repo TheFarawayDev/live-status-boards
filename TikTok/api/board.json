@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T17:24:42.349Z",
+ "updated": "2026-12-26T17:24:44.856Z",
  "checkedTikTok": "2026-12-26T16:45:41.754Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,90 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-ram-trx",
+   "title": "Ram TRX",
+   "kind": "truck",
+   "style": "Colored ink edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-06",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@leonardo.hernande6963",
+    "@iamkj78"
+   ],
+   "description": "Ram TRX, 702 hp and nothing but sand 🏜️ Requested by @leonardo.hernande6963 @iamkj78. Flash warning",
+   "tags": [
+    "#ram",
+    "#trx",
+    "#ramtrx",
+    "#trucktok",
+    "#edit"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T17:24:44.856Z",
+   "log": [
+    {
+     "at": "2026-12-26T16:31:26.556Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T16:31:26.556Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T16:31:26.556Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T16:38:21.097Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T16:38:21.097Z",
+     "text": "10% done"
+    },
+    {
+     "at": "2026-12-26T16:49:10.405Z",
+     "text": "30% done"
+    },
+    {
+     "at": "2026-12-26T17:01:29.419Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T17:01:29.419Z",
+     "text": "50% done"
+    },
+    {
+     "at": "2026-12-26T17:17:26.050Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T17:17:26.050Z",
+     "text": "90% done"
+    },
+    {
+     "at": "2026-12-26T17:23:26.878Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-26T17:24:44.856Z",
+     "text": "Moved to Waiting to post"
+    }
+   ],
+   "undated": false
+  },
   {
    "id": "req-type-10",
    "title": "Type 10",
@@ -554,80 +638,6 @@
     {
      "at": "2026-12-26T16:39:21.692Z",
      "text": "Moved to Waiting to post"
-    }
-   ],
-   "undated": false
-  },
-  {
-   "id": "req-ram-trx",
-   "title": "Ram TRX",
-   "kind": "truck",
-   "style": "Colored ink edit",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": {
-    "date": "2027-01-06",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@leonardo.hernande6963",
-    "@iamkj78"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T17:23:26.878Z",
-   "log": [
-    {
-     "at": "2026-12-26T16:31:26.556Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-26T16:31:26.556Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-26T16:31:26.556Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-26T16:38:21.097Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-26T16:38:21.097Z",
-     "text": "10% done"
-    },
-    {
-     "at": "2026-12-26T16:49:10.405Z",
-     "text": "30% done"
-    },
-    {
-     "at": "2026-12-26T17:01:29.419Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-26T17:01:29.419Z",
-     "text": "50% done"
-    },
-    {
-     "at": "2026-12-26T17:17:26.050Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-26T17:17:26.050Z",
-     "text": "90% done"
-    },
-    {
-     "at": "2026-12-26T17:23:26.878Z",
-     "text": "98% done"
     }
    ],
    "undated": false
