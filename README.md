@@ -43,6 +43,12 @@ const ready = board.items.filter(v => v.status === 'ready');
 
 ## Hosting
 
-It is plain files with no build step. Import the repo in Vercel, keep the defaults, then add `statusboard.thefarawaydev.com` under Settings, Domains.
+Plain files with no build step, served by GitHub Pages.
+
+1. Settings, Pages: Deploy from a branch, `main`, `/ (root)`.
+2. DNS for `thefarawaydev.com`: a `CNAME` record named `statusboard` pointing to `thefarawaydev.github.io`, DNS only (grey cloud).
+3. Settings, Pages: the custom domain is `statusboard.thefarawaydev.com` (from the `CNAME` file, so keep it). Turn on Enforce HTTPS once it is offered.
+
+Pages can lag behind when many changes are pushed in an hour. Open boards also read this repo directly, so they still catch up.
 
 Fonts: Barlow and Barlow Condensed, SIL Open Font License (`TikTok/fonts/LICENSE.txt`).
