@@ -4,8 +4,8 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T16:42:16.750Z",
- "checkedTikTok": "2026-12-26T15:50:22.000Z",
+ "updated": "2026-12-26T16:45:41.754Z",
+ "checkedTikTok": "2026-12-26T16:45:41.754Z",
  "statuses": {
   "working": "Being made",
   "friends": "Friends preview",
@@ -103,7 +103,11 @@
    "status": "working",
    "stage": "building",
    "progress": 10,
-   "release": null,
+   "release": {
+    "date": "2026-12-31",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@leonardo.hernande6963",
     "@iamkj78"
@@ -116,7 +120,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:38:21.097Z",
+   "updated": "2026-12-26T16:45:32.578Z",
    "log": [
     {
      "at": "2026-12-26T16:31:26.556Z",
@@ -138,7 +142,8 @@
      "at": "2026-12-26T16:38:21.097Z",
      "text": "10% done"
     }
-   ]
+   ],
+   "undated": false
   },
   {
    "id": "req-type-10",
@@ -148,7 +153,11 @@
    "status": "working",
    "stage": "building",
    "progress": 20,
-   "release": null,
+   "release": {
+    "date": "2026-12-31",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@shirad450",
     "@natsume.haruka.ri"
@@ -161,7 +170,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:42:16.750Z",
+   "updated": "2026-12-26T16:45:32.515Z",
    "log": [
     {
      "at": "2026-12-26T16:31:23.733Z",
@@ -199,7 +208,8 @@
      "at": "2026-12-26T16:42:16.750Z",
      "text": "20% done"
     }
-   ]
+   ],
+   "undated": false
   },
   {
    "id": "req-m270a2-mlrs",
@@ -209,7 +219,11 @@
    "status": "working",
    "stage": "building",
    "progress": 15,
-   "release": null,
+   "release": {
+    "date": "2026-12-31",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@whiteviper07"
    ],
@@ -221,7 +235,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:42:16.678Z",
+   "updated": "2026-12-26T16:45:32.448Z",
    "log": [
     {
      "at": "2026-12-26T16:31:21.389Z",
@@ -243,7 +257,8 @@
      "at": "2026-12-26T16:42:16.678Z",
      "text": "15% done"
     }
-   ]
+   ],
+   "undated": false
   },
   {
    "id": "req-cadillac-escalade",
@@ -629,7 +644,11 @@
    "status": "working",
    "stage": "checking",
    "progress": 90,
-   "release": null,
+   "release": {
+    "date": "2026-12-30",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@orderempire13",
     "@orderempire20"
@@ -642,7 +661,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:33:44.797Z",
+   "updated": "2026-12-26T16:45:32.112Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.962Z",
@@ -680,7 +699,8 @@
      "at": "2026-12-26T16:33:44.797Z",
      "text": "90% done"
     }
-   ]
+   ],
+   "undated": false
   },
   {
    "id": "req-tiv-2-storm-chaser",
@@ -690,7 +710,11 @@
    "status": "working",
    "stage": "rendering",
    "progress": 50,
-   "release": null,
+   "release": {
+    "date": "2026-12-30",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@kaboomn1993r",
     "@lorenzserrano2",
@@ -706,7 +730,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:38:20.861Z",
+   "updated": "2026-12-26T16:45:32.274Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.770Z",
@@ -740,7 +764,8 @@
      "at": "2026-12-26T16:38:20.861Z",
      "text": "50% done"
     }
-   ]
+   ],
+   "undated": false
   },
   {
    "id": "req-ee-t1-osorio",
@@ -750,7 +775,11 @@
    "status": "working",
    "stage": "rendering",
    "progress": 60,
-   "release": null,
+   "release": {
+    "date": "2026-12-30",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@dixon.48",
     "@studizhjcjv",
@@ -766,7 +795,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:42:16.616Z",
+   "updated": "2026-12-26T16:45:32.358Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.578Z",
@@ -800,7 +829,8 @@
      "at": "2026-12-26T16:42:16.616Z",
      "text": "60% done"
     }
-   ]
+   ],
+   "undated": false
   },
   {
    "id": "dominator3-headbop",
@@ -810,7 +840,11 @@
    "status": "working",
    "stage": "checking",
    "progress": 85,
-   "release": null,
+   "release": {
+    "date": "2026-12-30",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@the_dominatorlover",
     "@commmunist1984",
@@ -825,7 +859,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:39:51.354Z",
+   "updated": "2026-12-26T16:45:32.202Z",
    "log": [
     {
      "at": "2026-12-26T16:02:22.174Z",
@@ -871,7 +905,8 @@
      "at": "2026-12-26T16:39:51.354Z",
      "text": "85% done"
     }
-   ]
+   ],
+   "undated": false
   },
   {
    "id": "tiger1-headbop",
@@ -949,7 +984,11 @@
    "status": "friends",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2026-12-27",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "T-14 Armata, the tank with no crew in the turret. Inspired by @shxbxnv",
    "tags": [
@@ -965,13 +1004,14 @@
    "note": null,
    "file": "t14_armata_spin_info_edit.mp4",
    "check": null,
-   "updated": "2026-12-26T15:50:22.000Z",
+   "updated": "2026-12-26T16:45:31.626Z",
    "log": [
     {
      "at": "2026-12-26T15:50:22.000Z",
      "text": "Moved to Friends preview"
     }
-   ]
+   ],
+   "undated": false
   },
   {
    "id": "cherokee-sport-2018-headbop",
@@ -1017,7 +1057,11 @@
    "status": "friends",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2026-12-27",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@the_one_n_only_rajae"
    ],
@@ -1035,13 +1079,14 @@
    "note": null,
    "file": "chevy_cruze_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-26T15:50:22.000Z",
+   "updated": "2026-12-26T16:45:31.715Z",
    "log": [
     {
      "at": "2026-12-26T15:50:22.000Z",
      "text": "Moved to Friends preview"
     }
-   ]
+   ],
+   "undated": false
   },
   {
    "id": "land-cruiser-2025-headbop",
@@ -1121,7 +1166,11 @@
    "status": "friends",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2026-12-27",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@ihave1braincelll"
    ],
@@ -1139,13 +1188,14 @@
    "note": null,
    "file": "2004_ford_f150_black_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-26T15:50:22.000Z",
+   "updated": "2026-12-26T16:45:31.789Z",
    "log": [
     {
      "at": "2026-12-26T15:50:22.000Z",
      "text": "Moved to Friends preview"
     }
-   ]
+   ],
+   "undated": false
   },
   {
    "id": "malibu-headbop",
@@ -1155,7 +1205,11 @@
    "status": "friends",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2026-12-27",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@dvrn014"
    ],
@@ -1173,13 +1227,14 @@
    "note": null,
    "file": "2003_chevy_malibu_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-26T15:50:22.000Z",
+   "updated": "2026-12-26T16:45:31.883Z",
    "log": [
     {
      "at": "2026-12-26T15:50:22.000Z",
      "text": "Moved to Friends preview"
     }
-   ]
+   ],
+   "undated": false
   },
   {
    "id": "abrams-flashing-edit",
@@ -1189,7 +1244,11 @@
    "status": "friends",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2026-12-27",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "M1A2 Abrams. 120 mm of bad news. ⚠️ Flash warning. Footage: U.S. Army / DVIDS",
    "tags": [
@@ -1205,13 +1264,14 @@
    "note": null,
    "file": "m1a2_abrams_flashing_edit.mp4",
    "check": null,
-   "updated": "2026-12-26T15:50:22.000Z",
+   "updated": "2026-12-26T16:45:31.970Z",
    "log": [
     {
      "at": "2026-12-26T15:50:22.000Z",
      "text": "Moved to Friends preview"
     }
-   ]
+   ],
+   "undated": false
   },
   {
    "id": "tacoma-headbop",
@@ -1561,7 +1621,7 @@
    "note": null,
    "file": "car_bob_ram_lite.xml",
    "check": null,
-   "updated": "2026-12-26T16:17:07.693Z",
+   "updated": "2026-12-26T16:45:31.542Z",
    "log": [
     {
      "at": "2026-12-26T04:06:48.850Z",
@@ -1572,7 +1632,7 @@
      "text": "Moved to Posted"
     }
    ],
-   "posted": "2026-12-25"
+   "posted": "2026-12-24"
   },
   {
    "id": "laredo-hologram",
@@ -1683,7 +1743,11 @@
    "status": "friends",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2026-12-27",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@dravkkkk"
    ],
@@ -1701,8 +1765,9 @@
    "note": null,
    "file": "kv2_headbop.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:32.037Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "fire-truck-headbop",
@@ -2583,7 +2648,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-05",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "CAT 325D excavator headbop, requested by a follower. Excavadora CAT 325D, pedida por un seguidor. Green screen at the end, free to use. Inspired by @mapix30",
    "tags": [
@@ -2599,8 +2668,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "cat_325d_headbop.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:35.200Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "black-hawk-vhs",
@@ -2610,7 +2680,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-04",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "UH-60 Black Hawk, found on tape. Song and edit inspiration from @w_zynyx",
    "tags": [
@@ -2626,8 +2700,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "black_hawk_vhs_edit.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:34.847Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "maus-headbop",
@@ -2637,7 +2712,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-06",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "Panzer VIII Maus headbop, the heaviest tank ever built. Green screen at the end, free to use. Inspired by @mapix30",
    "tags": [
@@ -2653,8 +2732,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "panzer_viii_maus_headbop.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:35.458Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "police-charger-headbop",
@@ -2664,7 +2744,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-04",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@realover2026",
     "@realnamecunix111"
@@ -2683,8 +2767,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": null,
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:34.780Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "armada-headbop",
@@ -2694,7 +2779,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-04",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "Nissan Armada headbop, requested in the comments. Green screen at the end, free to use. Inspired by @mapix30",
    "tags": [
@@ -2710,8 +2799,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "nissan_armada_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:34.712Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "fv4005-spin",
@@ -2721,7 +2811,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-06",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@terrypalmer033",
     "@candice.lacson"
@@ -2740,8 +2834,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "fv4005_stage_2_spin_info_edit.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:35.389Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "t72m4cz-flashing-edit",
@@ -2751,7 +2846,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-05",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@aviation_guy75"
    ],
@@ -2769,8 +2868,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "t72m4cz_flashing_edit.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:35.332Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "oplot-headbop",
@@ -2780,7 +2880,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-05",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@stalker1530951559748",
     "@_ebarb_man_",
@@ -2800,8 +2904,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": null,
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:35.141Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "laredo-closeups-edit",
@@ -2811,7 +2916,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-03",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "2018 Grand Cherokee Laredo 4x4 🏔️ Silver on black. Best angle: front, side or rear?",
    "tags": [
@@ -2827,8 +2936,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "jeep_laredo_edit.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:34.401Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "fighter-jets-edit",
@@ -2838,7 +2948,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-04",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "Which one are you taking? ✈️🔥 F-22, F-35, Typhoon, Rafale, Gripen or Su-27? Photos (CC BY): HooLengSiong, Dave_S., sagesolar, Steve Snodgrass, bikashdas, Ronnie Macdonald, Clemens Vasters, ESO, Nils Tamlag, francisco.j.gonzalez, Rennett Stowe, sergei.gussev. Also U.S. Air Force/DoD",
    "tags": [
@@ -2854,8 +2968,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "fighter_jets_edit.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:34.629Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "gustav-ink-edit",
@@ -2865,7 +2980,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-05",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "12.8 cm ➡️ 80 cm. The biggest gun ever used in combat. ⚠️ Flash warning",
    "tags": [
@@ -2881,8 +3000,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "gustav_edit.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:35.055Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "maus-ink-edit",
@@ -2892,7 +3012,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-04",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "Panzer VI ➡️ Panzer VIII. 188 tons and only 2 built. ⚠️ Flash warning",
    "tags": [
@@ -2908,8 +3032,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "maus_edit.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:34.559Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "leopard2-edit",
@@ -2919,7 +3044,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-04",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "Leopard 2. Germany's main battle tank. ⚠️ Flash warning. Footage: U.S. Army / DVIDS",
    "tags": [
@@ -2935,8 +3064,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "leopard_2_edit.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:34.483Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "sr71-flashing-edit",
@@ -2946,7 +3076,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-05",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "SR-71 Blackbird. Flash warning. Footage: U.S. Air Force and NASA",
    "tags": [
@@ -2962,8 +3096,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "sr71_flashing_edit.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:34.914Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "world-tanks-edit",
@@ -2973,7 +3108,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-03",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "15 countries, 15 tanks. Which one wins? Photos: U.S. Army/DVIDS, Boevaya mashina, Mike1979 Russia, Tyg728 (CC BY-SA, edited)",
    "tags": [
@@ -2989,8 +3128,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "world_tanks_edit.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:34.337Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "sr71-headbop",
@@ -3000,7 +3140,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-03",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "SR-71 Blackbird headbop. Green screen at the end, free to use. Inspired by @mapix30",
    "tags": [
@@ -3016,8 +3160,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "sr71_blackbird_headbop.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:34.255Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "camry-2026-headbop",
@@ -3027,7 +3172,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-03",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@redcamryboy"
    ],
@@ -3045,8 +3194,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "2026_toyota_camry_se_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:34.166Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "sherman-headbop",
@@ -3056,7 +3206,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-03",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@1944sherman"
    ],
@@ -3074,8 +3228,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "m4_sherman_headbop.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:34.075Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "boeing-747-headbop",
@@ -3085,7 +3240,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-03",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "Boeing 747 headbop. Green screen at the end, free to use. Inspired by @mapix30",
    "tags": [
@@ -3101,8 +3260,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "boeing_747_headbop.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:33.945Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "b2-headbop",
@@ -3112,7 +3272,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-02",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@aj2muchgoated"
    ],
@@ -3130,8 +3294,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "b2_spirit_headbop.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:33.832Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "dakota-headbop",
@@ -3141,7 +3306,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-02",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@emmettritchey"
    ],
@@ -3159,8 +3328,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "2006_dodge_dakota_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:33.737Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "passat-headbop",
@@ -3170,7 +3340,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-02",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@jason_aeo"
    ],
@@ -3188,8 +3362,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "vw_passat_b5_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:33.645Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "hummer-ev-headbop",
@@ -3199,7 +3374,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-01",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@numberonepolnarefffan"
    ],
@@ -3217,8 +3396,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "gmc_hummer_ev_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:33.293Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "ram-2nd-gen-headbop",
@@ -3228,7 +3408,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-02",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@profalcone"
    ],
@@ -3246,8 +3430,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "dodge_ram_2nd_gen_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:33.573Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "summit-reserve-headbop",
@@ -3257,7 +3442,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-02",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@dom1guyalt"
    ],
@@ -3275,8 +3464,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "2025_jeep_grand_cherokee_summit_reserve_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:33.493Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "explorer-headbop",
@@ -3286,7 +3476,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-01",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@obe_xz"
    ],
@@ -3304,8 +3498,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "2025_ford_explorer_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:33.224Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "impala-lowrider-headbop",
@@ -3315,7 +3510,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-01",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@tyresetyetye"
    ],
@@ -3333,8 +3532,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "1964_impala_lowrider_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:33.146Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "grand-wagoneer-headbop",
@@ -3344,7 +3544,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-01",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@.amorkay"
    ],
@@ -3362,8 +3566,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "2026_jeep_grand_wagoneer_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:33.073Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "tahoe-2012-headbop",
@@ -3373,7 +3578,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2026-12-30",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@lezvie_rapira"
    ],
@@ -3391,8 +3600,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "2012_chevy_tahoe_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:32.737Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "crf450r-headbop",
@@ -3402,7 +3612,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-02",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "Honda CRF450R dirt bike headbop. Green screen at the end, free to use. Inspired by @mapix30",
    "tags": [
@@ -3418,8 +3632,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "honda_crf450r_dirt_bike_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:33.406Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "grom-headbop",
@@ -3429,7 +3644,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-01",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "Honda Grom headbop. Green screen at the end, free to use. Inspired by @mapix30",
    "tags": [
@@ -3445,8 +3664,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "honda_grom_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:32.989Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "cbr1000rr-headbop",
@@ -3456,7 +3676,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2026-12-31",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "Honda CBR1000RR headbop. Green screen at the end, free to use. Inspired by @mapix30",
    "tags": [
@@ -3472,8 +3696,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "honda_cbr1000rr_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:32.812Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "yz450f-headbop",
@@ -3483,7 +3708,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2026-12-30",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@midshiftedits"
    ],
@@ -3501,8 +3730,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "yamaha_yz450f_dirt_bike_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:32.650Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "f150-tremor-spin",
@@ -3512,7 +3742,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-01",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@peter_john15.09"
    ],
@@ -3530,8 +3764,9 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "ford_f150_tremor_v8_spin_info_edit.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:32.906Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "dominator3-ink-edit",
@@ -3541,7 +3776,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2027-01-05",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@the_dominatorlover"
    ],
@@ -3559,8 +3798,9 @@
    "note": "Finished, not seen in the uploads yet",
    "file": "dominator_3_ink_edit.mp4",
    "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
+   "updated": "2026-12-26T16:45:35.262Z",
+   "log": [],
+   "undated": false
   },
   {
    "id": "req-2002-ram-2500-single-cab",

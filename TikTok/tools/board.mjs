@@ -25,6 +25,7 @@ Options for set and add (use "none" to clear one)
 --cover covers/x.webp    --file name.mp4       --note "public note"
 --check "to verify"      --log "line for the change log"
 --posted 2026-12-26      the day it came out (fills itself in)
+--expected 2026-12-30    a likely date, for any video not out yet
 
 Finished edits get an expected date 3 days out, 6 a day at most. --release sets
 a firm date, --release none leaves it without one.
@@ -50,11 +51,11 @@ function dates() {
   for (const i of B.items) {
     if (i.status !== 'posted') { if (i.posted) i.posted = null; }
     else if (!i.posted) { const v = /video\/(\d+)/.exec(i.url || ''), t = moved(i, 'posted') || (v ? Number(BigInt(v[1]) >> 32n) * 1000 : now); i.posted = ny(t); } // a TikTok video ID starts with its upload time
-    if (i.release?.expected && i.status !== 'ready') i.release = null;
+    if (i.release?.expected && ['posted', 'queued'].includes(i.status)) i.release = null;
   }
   // Freshly finished edits are expected 3 days later, 6 a day at most, then the next free day.
   const fresh = B.items.filter(i => i.status === 'ready' && !i.release && !i.undated && moved(i, 'ready') && Date.now() - Date.parse(moved(i, 'ready')) < 3 * 864e5).sort((a, b) => moved(a, 'ready').localeCompare(moved(b, 'ready')));
-  for (const i of fresh) { let d = plus(ny(moved(i, 'ready')), 3); while (B.items.filter(x => x.status === 'ready' && x.release?.date === d).length >= PER_DAY) d = plus(d, 1); i.release = { date: d, label: null, expected: true }; }
+  for (const i of fresh) { let d = plus(ny(moved(i, 'ready')), 3); while (B.items.filter(x => x.release?.date === d && x.status !== 'posted').length >= PER_DAY) d = plus(d, 1); i.release = { date: d, label: null, expected: true }; }
 }
 const save = m => { dates(); check(); B.updated = now; writeFileSync(P, JSON.stringify(B, null, 1) + '\n'); console.log(m); };
 const item = () => B.items.find(i => i.id === id) || die(`No video with the ID "${id}". Run: list`);
@@ -66,6 +67,7 @@ function apply(i) {
     else if (k === 'progress') i.progress = v === null ? null : Number(v);
     else if (k === 'by') i.requestedBy = words(v); else if (k === 'tags') i.tags = words(v);
     else if (k === 'release') { i.release = v ? { date: v, label: o['release-label'] ?? null } : null; i.undated = !v; }
+    else if (k === 'expected') { const d = v || die('--expected needs a date'); i.release = { date: d, label: null, expected: true }; i.undated = false; }
     else if (k === 'posted') i.posted = v;
     else if (k === 'release-label') { if (!('release' in o)) i.release ? i.release.label = v : die('--release-label needs --release'); }
     else if (k !== 'log') die(`Unknown option --${k}`);
