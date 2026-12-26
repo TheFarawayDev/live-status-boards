@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T16:30:46.281Z",
+ "updated": "2026-12-26T16:31:18.924Z",
  "checkedTikTok": "2026-12-26T15:50:22.000Z",
  "statuses": {
   "working": "Being made",
@@ -29,7 +29,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2026-12-29",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@dragon_slayerrr",
     "@sarahefk0i6",
@@ -91,7 +95,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2026-12-29",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@deongabriel8"
    ],
@@ -167,7 +175,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2026-12-29",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@tan.bell01",
     "@storm_chaser54",
@@ -241,7 +253,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2026-12-29",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@nasyyaan",
     "@verkuz25",
@@ -311,7 +327,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2026-12-29",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@kind_sapper",
     "@altu_02",
@@ -671,7 +691,8 @@
      "at": "2026-12-26T15:50:22.000Z",
      "text": "Moved to Posted"
     }
-   ]
+   ],
+   "posted": "2026-12-26"
   },
   {
    "id": "k2-spin",
@@ -703,7 +724,8 @@
      "at": "2026-12-26T15:50:22.000Z",
      "text": "Moved to Posted"
     }
-   ]
+   ],
+   "posted": "2026-12-26"
   },
   {
    "id": "t14-spin",
@@ -770,7 +792,8 @@
      "at": "2026-12-26T15:50:22.000Z",
      "text": "Moved to Posted"
     }
-   ]
+   ],
+   "posted": "2026-12-26"
   },
   {
    "id": "cruze-headbop",
@@ -838,7 +861,8 @@
      "at": "2026-12-26T15:50:22.000Z",
      "text": "Moved to Posted"
     }
-   ]
+   ],
+   "posted": "2026-12-26"
   },
   {
    "id": "civic-type-r-track-headbop",
@@ -872,7 +896,8 @@
      "at": "2026-12-26T15:50:22.000Z",
      "text": "Moved to Posted"
     }
-   ]
+   ],
+   "posted": "2026-12-26"
   },
   {
    "id": "f150-2004-headbop",
@@ -1056,7 +1081,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2026-12-28",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "CAT 325D excavator, requested by a follower. Excavadora CAT 325D. 64,460 pounds. Flash warning.",
    "tags": [
@@ -1112,7 +1141,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2026-12-28",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "2022 Nissan Armada spec screen. 5.6L V8, 400 hp, made for a follower's own truck.",
    "tags": [
@@ -1152,7 +1185,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2026-12-28",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@astrokills1"
    ],
@@ -1190,7 +1227,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2026-12-28",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@astrokills1"
    ],
@@ -1224,7 +1265,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2026-12-28",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "AH-64 Apache. Edit inspiration from @cultradmir. Photos: Ministerie van Defensie (defensie.nl), CC BY-SA 4.0, edited",
    "tags": [
@@ -1256,7 +1301,11 @@
    "status": "ready",
    "stage": null,
    "progress": null,
-   "release": null,
+   "release": {
+    "date": "2026-12-28",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [],
    "description": "2022 Nissan Armada headbop, requested by a follower. Sunset, rainbow and one big V8. Green screen at the end, free to use. Inspired by @mapix30",
    "tags": [
@@ -1308,7 +1357,8 @@
      "at": "2026-12-26T04:32:42.000Z",
      "text": "Moved to Posted"
     }
-   ]
+   ],
+   "posted": "2026-12-25"
   },
   {
    "id": "laredo-hologram",
@@ -1340,7 +1390,8 @@
      "at": "2026-12-26T04:06:48.787Z",
      "text": "Moved to Posted"
     }
-   ]
+   ],
+   "posted": "2026-12-25"
   },
   {
    "id": "peterbilt-389-spin",
@@ -1374,7 +1425,8 @@
      "at": "2026-12-26T04:06:48.766Z",
      "text": "Moved to Posted"
     }
-   ]
+   ],
+   "posted": "2026-12-25"
   },
   {
    "id": "maus-spin",
@@ -1406,7 +1458,8 @@
      "at": "2026-12-26T04:06:48.739Z",
      "text": "Moved to Posted"
     }
-   ]
+   ],
+   "posted": "2026-12-25"
   },
   {
    "id": "kv2-headbop",
@@ -1464,7 +1517,8 @@
    "file": "pierce_fire_truck_headbop_greenscreen.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-24"
   },
   {
    "id": "leclerc-night-edit",
@@ -1491,7 +1545,8 @@
    "file": "leclerc_night_edit.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-25"
   },
   {
    "id": "ariete-flashing-edit",
@@ -1520,7 +1575,8 @@
    "file": "ariete_snappy_edit.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-24"
   },
   {
    "id": "c250-headbop",
@@ -1549,7 +1605,8 @@
    "file": "mercedes_c250_w204_headbop_greenscreen.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-25"
   },
   {
    "id": "yukon-reindeer-headbop",
@@ -1578,7 +1635,8 @@
    "file": "gmc_yukon_reindeer_christmas_headbop_greenscreen.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-24"
   },
   {
    "id": "ambulance-headbop",
@@ -1605,7 +1663,8 @@
    "file": "ambulance_headbop_greenscreen.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-24"
   },
   {
    "id": "btr82a-headbop",
@@ -1634,7 +1693,8 @@
    "file": "btr82a_headbop.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-24"
   },
   {
    "id": "abrams-sepv3-headbop",
@@ -1663,7 +1723,8 @@
    "file": "m1a2_sepv3_headbop.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-24"
   },
   {
    "id": "leclerc-headbop",
@@ -1692,7 +1753,8 @@
    "file": "leclerc_headbop.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-24"
   },
   {
    "id": "t64e-headbop",
@@ -1721,7 +1783,8 @@
    "file": "t64e_headbop.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-24"
   },
   {
    "id": "t34-headbop",
@@ -1750,7 +1813,8 @@
    "file": "t34_85_headbop.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-24"
   },
   {
    "id": "t90m2-headbop",
@@ -1779,7 +1843,8 @@
    "file": "t90m2_headbop.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-24"
   },
   {
    "id": "ratte-headbop",
@@ -1808,7 +1873,8 @@
    "file": "ratte_headbop.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-24"
   },
   {
    "id": "t90m-headbop",
@@ -1838,7 +1904,8 @@
    "file": null,
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-23"
   },
   {
    "id": "challenger2-headbop",
@@ -1867,7 +1934,8 @@
    "file": "challenger2_headbop.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-23"
   },
   {
    "id": "tiger2-headbop",
@@ -1896,7 +1964,8 @@
    "file": "tiger2_headbop.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-23"
   },
   {
    "id": "lexus-gx-headbop",
@@ -1925,7 +1994,8 @@
    "file": null,
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-23"
   },
   {
    "id": "srt-race",
@@ -1952,7 +2022,8 @@
    "file": "srt_vs_cherokee_race_headbop.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-23"
   },
   {
    "id": "civic-fk8-edit",
@@ -1979,7 +2050,8 @@
    "file": "civic_type_r_fk8_edit.mp4",
    "check": null,
    "updated": "2026-12-26T04:43:24.258Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-23"
   },
   {
    "id": "traverse-hologram",
@@ -2006,7 +2078,8 @@
    "file": "chevy_traverse_lt_edit.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-22"
   },
   {
    "id": "f150-stx-hologram",
@@ -2033,7 +2106,8 @@
    "file": "ford_f150_stx_edit_v2.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-22"
   },
   {
    "id": "ac130-edit",
@@ -2060,7 +2134,8 @@
    "file": "ac130_edit_DEV.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-22"
   },
   {
    "id": "c5-edit",
@@ -2087,7 +2162,8 @@
    "file": null,
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-22"
   },
   {
    "id": "f150-stx-headbop",
@@ -2114,7 +2190,8 @@
    "file": "f150_stx_headbop_v5.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-22"
   },
   {
    "id": "leopard2-headbop",
@@ -2141,7 +2218,8 @@
    "file": "leopard2_headbop_v3.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-22"
   },
   {
    "id": "yellowstone-edit",
@@ -2168,7 +2246,8 @@
    "file": "yellowstone_edit.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-22"
   },
   {
    "id": "a10-edit",
@@ -2195,7 +2274,8 @@
    "file": null,
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-22"
   },
   {
    "id": "trailhawk-headbop",
@@ -2222,7 +2302,8 @@
    "file": "cherokee_trailhawk_headbop_v2.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-22"
   },
   {
    "id": "laredo-headbop",
@@ -2249,7 +2330,8 @@
    "file": "grand_cherokee_headbop_v7.mp4",
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-21"
   },
   {
    "id": "abrams-headbop",
@@ -2276,7 +2358,8 @@
    "file": null,
    "check": null,
    "updated": "2026-12-26T04:32:42.000Z",
-   "log": []
+   "log": [],
+   "posted": "2026-12-21"
   },
   {
    "id": "cat-325d-headbop",
