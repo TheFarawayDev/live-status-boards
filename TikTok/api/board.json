@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T18:04:26.931Z",
+ "updated": "2026-12-26T18:08:02.132Z",
  "checkedTikTok": "2026-12-26T16:45:41.754Z",
  "statuses": {
   "working": "Being made",
@@ -25,10 +25,10 @@
    "id": "req-m270a2-mlrs",
    "title": "M270 MLRS",
    "kind": "tank",
-   "style": "Dark night edit",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
+   "style": "Flashing edit",
+   "status": "working",
+   "stage": "building",
+   "progress": 40,
    "release": {
     "date": "2027-01-06",
     "label": null,
@@ -51,7 +51,7 @@
    "note": "",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T18:04:26.931Z",
+   "updated": "2026-12-26T18:08:02.132Z",
    "log": [
     {
      "at": "2026-12-26T16:31:21.389Z",
@@ -108,6 +108,18 @@
     {
      "at": "2026-12-26T18:04:26.931Z",
      "text": "Moved to Waiting to post"
+    },
+    {
+     "at": "2026-12-26T18:08:02.132Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T18:08:02.132Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T18:08:02.132Z",
+     "text": "40% done"
     }
    ],
    "undated": false
