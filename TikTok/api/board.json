@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T04:55:25.051Z",
+ "updated": "2026-12-26T04:56:02.615Z",
  "checkedTikTok": "2026-12-26T04:46:33.228Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,62 @@
   "done"
  ],
  "items": [
+  {
+   "id": "cat-325d-ink",
+   "title": "CAT 325D excavator",
+   "kind": "machine",
+   "style": "Ink comic edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [],
+   "description": "CAT 325D excavator, requested by a follower. Excavadora CAT 325D. 64,460 pounds. Flash warning.",
+   "tags": [
+    "#cat",
+    "#excavator",
+    "#excavadora",
+    "#heavyequipment",
+    "#edit"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "Finished, not seen in the uploads yet",
+   "file": "cat_325d_ink_edit.mp4",
+   "check": null,
+   "updated": "2026-12-26T04:56:02.615Z",
+   "log": [
+    {
+     "at": "2026-12-26T04:34:03.908Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T04:34:03.908Z",
+     "text": "80% done"
+    },
+    {
+     "at": "2026-12-26T04:42:49.782Z",
+     "text": "90% done"
+    },
+    {
+     "at": "2026-12-26T04:46:33.260Z",
+     "text": "95% done"
+    },
+    {
+     "at": "2026-12-26T04:55:25.051Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T04:55:25.051Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-26T04:56:02.615Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "armada-2022-hologram",
    "title": "2022 Nissan Armada, gray",
@@ -322,52 +378,6 @@
     {
      "at": "2026-12-26T04:06:48.739Z",
      "text": "Moved to Posted"
-    }
-   ]
-  },
-  {
-   "id": "cat-325d-ink",
-   "title": "CAT 325D excavator",
-   "kind": "machine",
-   "style": "Ink comic edit",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Heavy outlines and flat color, like the Maus and Gustav edits",
-   "file": "cat_325d_ink_edit.mp4",
-   "check": null,
-   "updated": "2026-12-26T04:55:25.051Z",
-   "log": [
-    {
-     "at": "2026-12-26T04:34:03.908Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-26T04:34:03.908Z",
-     "text": "80% done"
-    },
-    {
-     "at": "2026-12-26T04:42:49.782Z",
-     "text": "90% done"
-    },
-    {
-     "at": "2026-12-26T04:46:33.260Z",
-     "text": "95% done"
-    },
-    {
-     "at": "2026-12-26T04:55:25.051Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-26T04:55:25.051Z",
-     "text": "98% done"
     }
    ]
   },
