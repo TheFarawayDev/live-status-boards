@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T20:59:02.111Z",
+ "updated": "2026-12-26T20:59:04.713Z",
  "checkedTikTok": "2026-12-26T19:51:54.874Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,77 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-bmw-e39",
+   "title": "BMW E39 530i",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-07",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@tavartkill",
+    "@user7958561973876"
+   ],
+   "description": "BMW E39 530i headbop, angel eyes on 👀 Requested by @tavartkill @user7958561973876. Green screen at the end.",
+   "tags": [
+    "#bmw",
+    "#e39",
+    "#530i",
+    "#cartok",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-26T20:59:04.713Z",
+   "log": [
+    {
+     "at": "2026-12-26T19:51:52.302Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-26T20:23:36.115Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T20:23:36.115Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T20:23:36.115Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T20:40:26.720Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T20:40:26.720Z",
+     "text": "15% done"
+    },
+    {
+     "at": "2026-12-26T20:48:05.801Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T20:48:05.801Z",
+     "text": "40% done"
+    },
+    {
+     "at": "2026-12-26T20:59:04.713Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "leopard2-paint-swap",
    "title": "Leopard 2",
@@ -547,63 +618,6 @@
     {
      "at": "2026-12-26T20:48:05.870Z",
      "text": "35% done"
-    }
-   ]
-  },
-  {
-   "id": "req-bmw-e39",
-   "title": "BMW E39",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "rendering",
-   "progress": 40,
-   "release": null,
-   "requestedBy": [
-    "@tavartkill",
-    "@user7958561973876"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T20:48:05.801Z",
-   "log": [
-    {
-     "at": "2026-12-26T19:51:52.302Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-26T20:23:36.115Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-26T20:23:36.115Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-26T20:23:36.115Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-26T20:40:26.720Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-26T20:40:26.720Z",
-     "text": "15% done"
-    },
-    {
-     "at": "2026-12-26T20:48:05.801Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-26T20:48:05.801Z",
-     "text": "40% done"
     }
    ]
   },
