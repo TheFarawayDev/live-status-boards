@@ -5,16 +5,29 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>@_realdev release board</title>
 <meta name="description" content="Every edit from @_realdev: what's being made, what friends are previewing, what's waiting to post and what's out.">
-<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f5f7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141d26">
 <meta property="og:title" content="@_realdev release board">
 <meta property="og:description" content="What's being made, what's waiting to post and what's out.">
+<meta property="og:image" content="https://statusboard.thefarawaydev.com/TikTok/icon-512.png">
+<meta name="apple-mobile-web-app-title" content="_DEV board">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="board.css">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="board.css?v=4">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<symbol id="k-tank" viewBox="0 0 32 32"><path d="M24 3v6h-2V3zM9 9h13l3 6H7zM3 16h26v4H3zM3 21h7v8H3zM22 21h7v8h-7zM11 21h10v4H11z"/><circle cx="16" cy="13" r="2.6" fill="var(--tile)"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 6h18M3 12h11M3 18h7M18 9v12"/></symbol>
+<symbol id="i-friends" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c0-3.600 2.900-6 6.500-6s6.500 2.400 6.500 6M16 4.800a3.500 3.500 0 0 1 0 6.400M18.500 14.500c1.900.9 3 2.900 3 5.500"/></symbol>
+<symbol id="i-ready" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M12 7v5l3.500 2"/></symbol>
+<symbol id="i-posted" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="m10 8.500 5 3.500-5 3.500z"/></symbol>
+<symbol id="i-queued" viewBox="0 0 24 24"><path d="M4 5h16v11H11l-4 4v-4H4zM8 9h8M8 12h5"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6"/><path d="m15 15 5 5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="m12 4 2.400 5 5.600.7-4.100 3.800 1.100 5.500-5-2.800L7 19l1.100-5.500L4 9.700 9.600 9z"/></symbol>
+<symbol id="k-tank" viewBox="0 0 32 32"><path fill-rule="evenodd" d="M24 3v6h-2V3zM9 9h13l3 6H7zM16 10.500a2.500 2.500 0 1 0 0 5zM3 16h26v4H3zM3 21h7v8H3zM22 21h7v8h-7zM11 21h10v4H11z"/></symbol>
 <symbol id="k-car" viewBox="0 0 32 32"><path fill-rule="evenodd" d="M9 6h14l3 8 3 2v9h-3v3h-4v-3H10v3H6v-3H3v-9l3-2zM10.500 8l-2 6h15l-2-6zM6 18v3h5v-3zM21 18v3h5v-3z"/></symbol>
 <symbol id="k-truck" viewBox="0 0 32 32"><path fill-rule="evenodd" d="M7 3h18v10h3v13h-2v3h-5v-3H11v3H6v-3H4V13h3zM9 5v8h14V5zM7 16v4h4v-4zM21 16v4h4v-4zM13 16v1.500h6V16zM13 18.500V20h6v-1.500z"/></symbol>
 <symbol id="k-bike" viewBox="0 0 32 32"><path d="M4 7h7l2 2h6l2-2h7v3h-6l-2 3v4h-1v12h-6V17h-1v-4l-2-3H4z"/></symbol>
@@ -26,35 +39,36 @@
 
 <header class="top">
   <div class="wrap">
-    <div class="bar">
-      <a class="plate" id="profile" href="https://www.tiktok.com/@_realdev" rel="noopener">_DEV</a>
-      <p class="live" id="live"><i></i><span id="ago">Loading</span></p>
-      <button class="dev" id="dev" type="button" aria-pressed="false">Dev view</button>
-    </div>
-    <h1>What's next from @_realdev</h1>
+    <a class="plate" href="./" data-view="home" aria-label="Release board home">_DEV</a>
+    <button class="live" id="live" type="button" title="Check for updates"><i></i><span id="ago">Loading</span></button>
+    <nav class="nav" id="nav" aria-label="Board"></nav>
+    <button class="dev" id="dev" type="button" aria-pressed="false">Dev</button>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="editor" aria-labelledby="ed-h">
-    <h2 id="ed-h">In the editor now</h2>
-    <div class="time" id="time"></div>
-  </section>
-
-  <div class="find">
-    <input id="q" type="search" placeholder="Search a vehicle, @name or #tag" aria-label="Search a vehicle, @name or #tag" autocomplete="off" enterkeyhint="search">
-    <div class="tabs" id="tabs" role="group" aria-label="Show"></div>
-  </div>
-
+<main class="wrap" id="main">
   <p class="news" id="news" role="status"></p>
-  <div id="lists"></div>
-  <p class="none" id="none" hidden></p>
+  <h1 id="title">Release board</h1>
+  <p class="sub" id="sub"></p>
+  <div class="tools" id="tools">
+    <div class="search">
+      <svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>
+      <input id="q" type="search" placeholder="Vehicle, @name or #tag" aria-label="Search every video" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+      <button id="clear" type="button" aria-label="Clear search" hidden><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="filters" id="filters">
+      <label><span>Vehicle</span><select id="kind"></select></label>
+      <label><span>Style</span><select id="style"></select></label>
+      <label><span>Sort</span><select id="sort"><option value="">Sort</option><option value="new">Last changed</option><option value="az">A to Z</option><option value="views">Most views</option></select></label>
+    </div>
+  </div>
+  <div id="view"></div>
 </main>
 
-<footer class="wrap">
-  <p>This page updates by itself. The same data is public at <a href="api/board.json">api/board.json</a>.</p>
-</footer>
-<script type="module" src="board.js"></script>
+<dialog id="sheet" aria-labelledby="s-title"><div id="s-body"></div></dialog>
+
+<footer class="wrap"><p>Updates by itself. Requests come from the comments on <a href="https://www.tiktok.com/@_realdev" rel="noopener">@_realdev</a>. Building something with this? Use the <a href="api/board.json">open data</a></p></footer>
+<script type="module" src="board.js?v=4"></script>
 <noscript><p class="wrap">This board needs JavaScript. The raw list is at <a href="api/board.json">api/board.json</a>.</p></noscript>
 </body>
 </html>

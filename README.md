@@ -30,7 +30,7 @@ git commit -am "Board: Apache is ready" && git push origin main
 | `posted` | Posted | Public on TikTok |
 | `queued` | Requested | Asked for, not started |
 
-`note` shows to everyone. `check`, `file` and the change log only show in Dev view (`#dev`), but this repo is public, so keep private things out of all of them. Add covers only once a video is public.
+`note` shows to everyone. Moves between lists show under Latest moves. `check`, `file` and the full change log only show in Dev view (`?dev`), but this repo is public, so keep private things out of all of them. Add covers only once a video is public.
 
 ## Read it from anywhere
 
@@ -50,5 +50,9 @@ Plain files with no build step, served by GitHub Pages.
 3. Settings, Pages: the custom domain is `statusboard.thefarawaydev.com` (from the `CNAME` file, so keep it). Turn on Enforce HTTPS once it is offered.
 
 Pages can lag behind when many changes are pushed in an hour. Open boards also read this repo directly, so they still catch up.
+
+## Links
+
+Every list, search and video has its own address, such as `?view=ready&kind=tank`, `?q=jeep` or `?v=tacoma-headbop`. After changing `board.css` or `board.js`, raise the `?v=` number on both in `TikTok/index.html` so browsers fetch the new copy.
 
 Fonts: Barlow and Barlow Condensed, SIL Open Font License (`TikTok/fonts/LICENSE.txt`).
