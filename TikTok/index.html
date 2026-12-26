@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>@_realdev release board</title>
+<meta name="description" content="Every edit from @_realdev: what's being made, what friends are previewing, what's waiting to post and what's out.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="@_realdev release board">
+<meta property="og:description" content="What's being made, what's waiting to post and what's out.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="board.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="k-tank" viewBox="0 0 32 32"><path d="M24 3v6h-2V3zM9 9h13l3 6H7zM3 16h26v4H3zM3 21h7v8H3zM22 21h7v8h-7zM11 21h10v4H11z"/><circle cx="16" cy="13" r="2.6" fill="var(--tile)"/></symbol>
+<symbol id="k-car" viewBox="0 0 32 32"><path fill-rule="evenodd" d="M9 6h14l3 8 3 2v9h-3v3h-4v-3H10v3H6v-3H3v-9l3-2zM10.500 8l-2 6h15l-2-6zM6 18v3h5v-3zM21 18v3h5v-3z"/></symbol>
+<symbol id="k-truck" viewBox="0 0 32 32"><path fill-rule="evenodd" d="M7 3h18v10h3v13h-2v3h-5v-3H11v3H6v-3H4V13h3zM9 5v8h14V5zM7 16v4h4v-4zM21 16v4h4v-4zM13 16v1.500h6V16zM13 18.500V20h6v-1.500z"/></symbol>
+<symbol id="k-bike" viewBox="0 0 32 32"><path d="M4 7h7l2 2h6l2-2h7v3h-6l-2 3v4h-1v12h-6V17h-1v-4l-2-3H4z"/></symbol>
+<symbol id="k-aircraft" viewBox="0 0 32 32"><path d="M15 2h2v8a5 5 0 0 1 4 5l10 3v2.500L20 20a5 5 0 0 1-8 0L1 20.500V18l10-3a5 5 0 0 1 4-5zM15 23h2v5h-2zM6 21h2v5H6zM24 21h2v5h-2z"/></symbol>
+<symbol id="k-helicopter" viewBox="0 0 32 32"><path d="M1 5h30v2H17v3a7 7 0 0 1 6 7v3a5 5 0 0 1-3 4.500V27h4v2H8v-2h4v-2.500A5 5 0 0 1 9 20v-3a7 7 0 0 1 6-7V7H1zM2 15h6v3H2zM24 15h6v3h-6z"/></symbol>
+<symbol id="k-machine" viewBox="0 0 32 32"><path d="M20 12h8v8H16v-6l-5-7-4 8 3 5-7 1 1-8 5-11h4zM13 22h16a3 3 0 0 1 0 6H13a3 3 0 0 1 0-6z"/></symbol>
+<symbol id="k-nature" viewBox="0 0 32 32"><path d="M2 27 12 7l5 9 3-5 10 16z"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <div class="bar">
+      <a class="plate" id="profile" href="https://www.tiktok.com/@_realdev" rel="noopener">_DEV</a>
+      <p class="live" id="live"><i></i><span id="ago">Loading</span></p>
+      <button class="dev" id="dev" type="button" aria-pressed="false">Dev view</button>
+    </div>
+    <h1>What's next from @_realdev</h1>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="editor" aria-labelledby="ed-h">
+    <h2 id="ed-h">In the editor now</h2>
+    <div class="time" id="time"></div>
+  </section>
+
+  <div class="find">
+    <input id="q" type="search" placeholder="Search a vehicle, @name or #tag" aria-label="Search a vehicle, @name or #tag" autocomplete="off" enterkeyhint="search">
+    <div class="tabs" id="tabs" role="group" aria-label="Show"></div>
+  </div>
+
+  <p class="news" id="news" role="status"></p>
+  <div id="lists"></div>
+  <p class="none" id="none" hidden></p>
+</main>
+
+<footer class="wrap">
+  <p>This page updates by itself. The same data is public at <a href="api/board.json">api/board.json</a>.</p>
+</footer>
+<script type="module" src="board.js"></script>
+<noscript><p class="wrap">This board needs JavaScript. The raw list is at <a href="api/board.json">api/board.json</a>.</p></noscript>
+</body>
+</html>
