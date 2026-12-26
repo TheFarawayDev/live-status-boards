@@ -4,8 +4,8 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T04:43:24.258Z",
- "checkedTikTok": "2026-12-26T04:42:49.807Z",
+ "updated": "2026-12-26T04:46:33.260Z",
+ "checkedTikTok": "2026-12-26T04:46:33.228Z",
  "statuses": {
   "working": "Being made",
   "friends": "Friends preview",
@@ -362,7 +362,7 @@
    "style": "Ink comic edit",
    "status": "working",
    "stage": "rendering",
-   "progress": 90,
+   "progress": 95,
    "release": null,
    "requestedBy": [],
    "description": null,
@@ -373,7 +373,7 @@
    "note": "Heavy outlines and flat color, like the Maus and Gustav edits",
    "file": "cat_325d_ink_edit.mp4",
    "check": null,
-   "updated": "2026-12-26T04:42:49.782Z",
+   "updated": "2026-12-26T04:46:33.260Z",
    "log": [
     {
      "at": "2026-12-26T04:34:03.908Z",
@@ -386,6 +386,10 @@
     {
      "at": "2026-12-26T04:42:49.782Z",
      "text": "90% done"
+    },
+    {
+     "at": "2026-12-26T04:46:33.260Z",
+     "text": "95% done"
     }
    ]
   },
