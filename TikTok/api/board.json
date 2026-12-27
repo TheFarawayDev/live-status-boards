@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T12:32:52.093Z",
+ "updated": "2026-12-27T12:32:54.868Z",
  "checkedTikTok": "2026-12-27T11:38:19.787Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,91 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-subaru-wrx",
+   "title": "Subaru WRX STI",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-11",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@lucu_bangetrek0w1",
+    "@carlangas9516",
+    "@user4539865506791",
+    "@mapixyahha"
+   ],
+   "description": "Subaru WRX STI headbop, 300 hp and sideways 💨 Requested by @lucu_bangetrek0w1 @carlangas9516 @user4539865506791 @mapixyahha. Green screen at the end.",
+   "tags": [
+    "#subaru",
+    "#wrx",
+    "#wrxsti",
+    "#cartok",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T12:32:54.868Z",
+   "log": [
+    {
+     "at": "2026-12-27T11:38:03.756Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-27T11:38:23.966Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T11:38:23.966Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T11:38:23.966Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-27T11:48:09.659Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-27T11:48:09.659Z",
+     "text": "15% done"
+    },
+    {
+     "at": "2026-12-27T11:50:28.961Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-27T11:50:28.961Z",
+     "text": "45% done"
+    },
+    {
+     "at": "2026-12-27T12:08:58.318Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T12:08:58.318Z",
+     "text": "85% done"
+    },
+    {
+     "at": "2026-12-27T12:30:33.022Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-27T12:32:54.868Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-toyota-supra",
    "title": "Toyota Supra Mk4",
@@ -307,77 +392,6 @@
     {
      "at": "2026-12-27T12:23:44.353Z",
      "text": "80% done"
-    }
-   ]
-  },
-  {
-   "id": "req-subaru-wrx",
-   "title": "Subaru WRX",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@lucu_bangetrek0w1",
-    "@carlangas9516",
-    "@user4539865506791",
-    "@mapixyahha"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T12:30:33.022Z",
-   "log": [
-    {
-     "at": "2026-12-27T11:38:03.756Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-27T11:38:23.966Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-27T11:38:23.966Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-27T11:38:23.966Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-27T11:48:09.659Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-27T11:48:09.659Z",
-     "text": "15% done"
-    },
-    {
-     "at": "2026-12-27T11:50:28.961Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T11:50:28.961Z",
-     "text": "45% done"
-    },
-    {
-     "at": "2026-12-27T12:08:58.318Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T12:08:58.318Z",
-     "text": "85% done"
-    },
-    {
-     "at": "2026-12-27T12:30:33.022Z",
-     "text": "98% done"
     }
    ]
   },
