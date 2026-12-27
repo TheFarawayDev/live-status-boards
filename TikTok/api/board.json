@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T04:48:16.890Z",
+ "updated": "2026-12-27T04:48:19.348Z",
  "checkedTikTok": "2026-12-26T19:51:54.874Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,90 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-yellow-c6-corvette",
+   "title": "Corvette C6",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-08",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@nader_chaser0",
+    "@mina135668"
+   ],
+   "description": "Corvette C6 headbop, 400 hp of yellow 💛 Requested by @nader_chaser0 @mina135668. Green screen at the end.",
+   "tags": [
+    "#corvette",
+    "#c6",
+    "#chevrolet",
+    "#cartok",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T04:48:19.348Z",
+   "log": [
+    {
+     "at": "2026-12-27T04:24:58.893Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T04:24:58.893Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T04:24:58.893Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-27T04:27:17.553Z",
+     "text": "2% done"
+    },
+    {
+     "at": "2026-12-27T04:31:53.357Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-27T04:31:53.357Z",
+     "text": "20% done"
+    },
+    {
+     "at": "2026-12-27T04:34:11.455Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-27T04:34:11.455Z",
+     "text": "45% done"
+    },
+    {
+     "at": "2026-12-27T04:43:24.565Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T04:43:24.565Z",
+     "text": "85% done"
+    },
+    {
+     "at": "2026-12-27T04:46:37.406Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-27T04:48:19.348Z",
+     "text": "Moved to Waiting to post"
+    }
+   ],
+   "undated": false
+  },
   {
    "id": "req-ford-crown-victoria",
    "title": "Ford Crown Victoria",
@@ -426,80 +510,6 @@
     {
      "at": "2026-12-27T04:46:37.465Z",
      "text": "5% done"
-    }
-   ],
-   "undated": false
-  },
-  {
-   "id": "req-yellow-c6-corvette",
-   "title": "Yellow 2006 Corvette C6",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": {
-    "date": "2027-01-08",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@nader_chaser0",
-    "@mina135668"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T04:46:37.406Z",
-   "log": [
-    {
-     "at": "2026-12-27T04:24:58.893Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-27T04:24:58.893Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-27T04:24:58.893Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-27T04:27:17.553Z",
-     "text": "2% done"
-    },
-    {
-     "at": "2026-12-27T04:31:53.357Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-27T04:31:53.357Z",
-     "text": "20% done"
-    },
-    {
-     "at": "2026-12-27T04:34:11.455Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T04:34:11.455Z",
-     "text": "45% done"
-    },
-    {
-     "at": "2026-12-27T04:43:24.565Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T04:43:24.565Z",
-     "text": "85% done"
-    },
-    {
-     "at": "2026-12-27T04:46:37.406Z",
-     "text": "98% done"
     }
    ],
    "undated": false
