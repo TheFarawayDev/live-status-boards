@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T05:31:00.109Z",
+ "updated": "2026-12-27T05:32:15.901Z",
  "checkedTikTok": "2026-12-27T05:01:19.117Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,93 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-byd-atto-2",
+   "title": "BYD Atto 2",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-09",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@bydatto5"
+   ],
+   "description": "BYD Atto 2 headbop, running on battery ⚡ Requested by @bydatto5. Green screen at the end.",
+   "tags": [
+    "#byd",
+    "#atto2",
+    "#electriccar",
+    "#cartok",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T05:32:15.901Z",
+   "log": [
+    {
+     "at": "2026-12-27T04:50:09.326Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T04:50:09.326Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T04:50:09.326Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-27T05:00:38.961Z",
+     "text": "0% done"
+    },
+    {
+     "at": "2026-12-27T05:06:02.187Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-27T05:06:02.187Z",
+     "text": "25% done"
+    },
+    {
+     "at": "2026-12-27T05:08:20.141Z",
+     "text": "45% done"
+    },
+    {
+     "at": "2026-12-27T05:16:03.393Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-27T05:16:03.393Z",
+     "text": "50% done"
+    },
+    {
+     "at": "2026-12-27T05:22:09.090Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T05:22:09.090Z",
+     "text": "85% done"
+    },
+    {
+     "at": "2026-12-27T05:30:59.995Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-27T05:32:15.901Z",
+     "text": "Moved to Waiting to post"
+    }
+   ],
+   "undated": false
+  },
   {
    "id": "req-ford-f-150-raptor",
    "title": "Ford F-150 Raptor",
@@ -713,83 +800,6 @@
     {
      "at": "2026-12-27T05:22:09.135Z",
      "text": "55% done"
-    }
-   ],
-   "undated": false
-  },
-  {
-   "id": "req-byd-atto-2",
-   "title": "BYD Atto 2",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": {
-    "date": "2027-01-09",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@bydatto5"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T05:30:59.995Z",
-   "log": [
-    {
-     "at": "2026-12-27T04:50:09.326Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-27T04:50:09.326Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-27T04:50:09.326Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-27T05:00:38.961Z",
-     "text": "0% done"
-    },
-    {
-     "at": "2026-12-27T05:06:02.187Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-27T05:06:02.187Z",
-     "text": "25% done"
-    },
-    {
-     "at": "2026-12-27T05:08:20.141Z",
-     "text": "45% done"
-    },
-    {
-     "at": "2026-12-27T05:16:03.393Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T05:16:03.393Z",
-     "text": "50% done"
-    },
-    {
-     "at": "2026-12-27T05:22:09.090Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T05:22:09.090Z",
-     "text": "85% done"
-    },
-    {
-     "at": "2026-12-27T05:30:59.995Z",
-     "text": "98% done"
     }
    ],
    "undated": false
