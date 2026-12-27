@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T05:22:09.135Z",
+ "updated": "2026-12-27T05:23:11.702Z",
  "checkedTikTok": "2026-12-27T05:01:19.117Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,90 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-lada-niva-legend-3-door",
+   "title": "2015 Lada Niva Legend",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-09",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@zahar_ekz",
+    "@kova_film"
+   ],
+   "description": "Lada Niva Legend headbop, 83 hp and it goes anywhere ❄️ Requested by @vintovka_0380 @kova_film @zahar_ekz. Green screen at the end.",
+   "tags": [
+    "#lada",
+    "#niva",
+    "#4x4",
+    "#cartok",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T05:23:11.702Z",
+   "log": [
+    {
+     "at": "2026-12-26T19:51:52.367Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-27T04:50:09.258Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T04:50:09.258Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T04:50:09.258Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-27T04:58:19.632Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-27T04:58:19.632Z",
+     "text": "20% done"
+    },
+    {
+     "at": "2026-12-27T05:00:38.853Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-27T05:00:38.853Z",
+     "text": "45% done"
+    },
+    {
+     "at": "2026-12-27T05:16:03.293Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T05:16:03.293Z",
+     "text": "85% done"
+    },
+    {
+     "at": "2026-12-27T05:22:09.011Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-27T05:23:11.702Z",
+     "text": "Moved to Waiting to post"
+    }
+   ],
+   "undated": false
+  },
   {
    "id": "req-bmw-m5",
    "title": "BMW M5 Competition",
@@ -602,80 +686,6 @@
     {
      "at": "2026-12-27T05:22:09.090Z",
      "text": "85% done"
-    }
-   ],
-   "undated": false
-  },
-  {
-   "id": "req-lada-niva-legend-3-door",
-   "title": "Lada Niva Legend, 3-door",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": {
-    "date": "2027-01-09",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@zahar_ekz",
-    "@kova_film"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T05:22:09.011Z",
-   "log": [
-    {
-     "at": "2026-12-26T19:51:52.367Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-27T04:50:09.258Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-27T04:50:09.258Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-27T04:50:09.258Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-27T04:58:19.632Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-27T04:58:19.632Z",
-     "text": "20% done"
-    },
-    {
-     "at": "2026-12-27T05:00:38.853Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T05:00:38.853Z",
-     "text": "45% done"
-    },
-    {
-     "at": "2026-12-27T05:16:03.293Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T05:16:03.293Z",
-     "text": "85% done"
-    },
-    {
-     "at": "2026-12-27T05:22:09.011Z",
-     "text": "98% done"
     }
    ],
    "undated": false
