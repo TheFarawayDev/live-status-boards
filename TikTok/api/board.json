@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T15:52:14.541Z",
+ "updated": "2026-12-27T16:10:47.593Z",
  "checkedTikTok": "2026-12-27T11:38:19.787Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,43 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-su-57",
+   "title": "Su-57",
+   "kind": "aircraft",
+   "style": "Photo edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@marshmello_spotter",
+    "@artful076"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T16:10:47.593Z",
+   "log": [
+    {
+     "at": "2026-12-27T16:10:47.593Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T16:10:47.593Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T16:10:47.593Z",
+     "text": "5% done"
+    }
+   ]
+  },
   {
    "id": "four-cars-slide-edit",
    "title": "Supra, RX-7, LFA and 765LT",
@@ -7473,30 +7510,6 @@
    "file": null,
    "check": null,
    "updated": "2026-12-27T11:38:05.417Z",
-   "log": []
-  },
-  {
-   "id": "req-su-57",
-   "title": "Su-57",
-   "kind": "aircraft",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@marshmello_spotter",
-    "@artful076"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T11:38:05.795Z",
    "log": []
   },
   {
