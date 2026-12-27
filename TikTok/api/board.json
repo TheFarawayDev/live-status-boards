@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T05:28:41.990Z",
+ "updated": "2026-12-27T05:31:00.109Z",
  "checkedTikTok": "2026-12-27T05:01:19.117Z",
  "statuses": {
   "working": "Being made",
@@ -524,8 +524,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "rendering",
-   "progress": 65,
+   "stage": "checking",
+   "progress": 85,
    "release": {
     "date": "2027-01-10",
     "label": null,
@@ -540,7 +540,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-27T05:25:29.619Z",
+   "updated": "2026-12-27T05:31:00.109Z",
    "log": [
     {
      "at": "2026-12-27T05:01:13.185Z",
@@ -569,6 +569,14 @@
     {
      "at": "2026-12-27T05:25:29.619Z",
      "text": "65% done"
+    },
+    {
+     "at": "2026-12-27T05:31:00.109Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T05:31:00.109Z",
+     "text": "85% done"
     }
    ],
    "undated": false
@@ -580,7 +588,7 @@
    "style": "Headbop",
    "status": "working",
    "stage": "checking",
-   "progress": 85,
+   "progress": 90,
    "release": {
     "date": "2027-01-10",
     "label": null,
@@ -597,7 +605,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-27T05:25:29.504Z",
+   "updated": "2026-12-27T05:31:00.041Z",
    "log": [
     {
      "at": "2026-12-27T05:01:13.267Z",
@@ -638,6 +646,10 @@
     {
      "at": "2026-12-27T05:25:29.504Z",
      "text": "85% done"
+    },
+    {
+     "at": "2026-12-27T05:31:00.041Z",
+     "text": "90% done"
     }
    ],
    "undated": false
@@ -712,7 +724,7 @@
    "style": "Headbop",
    "status": "working",
    "stage": "checking",
-   "progress": 85,
+   "progress": 98,
    "release": {
     "date": "2027-01-09",
     "label": null,
@@ -729,7 +741,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-27T05:22:09.090Z",
+   "updated": "2026-12-27T05:30:59.995Z",
    "log": [
     {
      "at": "2026-12-27T04:50:09.326Z",
@@ -774,6 +786,10 @@
     {
      "at": "2026-12-27T05:22:09.090Z",
      "text": "85% done"
+    },
+    {
+     "at": "2026-12-27T05:30:59.995Z",
+     "text": "98% done"
     }
    ],
    "undated": false
@@ -1237,7 +1253,7 @@
    "style": "Black and white cut-out edit",
    "status": "working",
    "stage": "checking",
-   "progress": 92,
+   "progress": 98,
    "release": {
     "date": "2027-01-09",
     "label": null,
@@ -1255,7 +1271,7 @@
    "note": "2 people asked",
    "file": null,
    "check": null,
-   "updated": "2026-12-27T05:28:32.624Z",
+   "updated": "2026-12-27T05:30:59.947Z",
    "log": [
     {
      "at": "2026-12-27T04:24:59.006Z",
@@ -1304,6 +1320,10 @@
     {
      "at": "2026-12-27T05:28:32.624Z",
      "text": "92% done"
+    },
+    {
+     "at": "2026-12-27T05:30:59.947Z",
+     "text": "98% done"
     }
    ],
    "undated": false
