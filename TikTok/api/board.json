@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T06:05:38.154Z",
+ "updated": "2026-12-27T06:07:55.371Z",
  "checkedTikTok": "2026-12-27T05:01:19.117Z",
  "statuses": {
   "working": "Being made",
@@ -103,8 +103,8 @@
    "kind": "car",
    "style": "Colored ink edit",
    "status": "working",
-   "stage": "planned",
-   "progress": 8,
+   "stage": "building",
+   "progress": 12,
    "release": null,
    "requestedBy": [
     "@redminote15pro5g1"
@@ -117,7 +117,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-27T06:05:38.154Z",
+   "updated": "2026-12-27T06:07:55.371Z",
    "log": [
     {
      "at": "2026-12-27T06:00:53.981Z",
@@ -142,6 +142,14 @@
     {
      "at": "2026-12-27T06:05:38.154Z",
      "text": "8% done"
+    },
+    {
+     "at": "2026-12-27T06:07:55.371Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-27T06:07:55.371Z",
+     "text": "12% done"
     }
    ]
   },
