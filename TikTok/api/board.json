@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T04:34:11.532Z",
+ "updated": "2026-12-27T04:36:31.143Z",
  "checkedTikTok": "2026-12-26T19:51:54.874Z",
  "statuses": {
   "working": "Being made",
@@ -119,8 +119,8 @@
    "kind": "tank",
    "style": "Headbop",
    "status": "working",
-   "stage": "rendering",
-   "progress": 40,
+   "stage": "checking",
+   "progress": 85,
    "release": {
     "date": "2027-01-08",
     "label": null,
@@ -138,7 +138,7 @@
    "note": "2 people asked",
    "file": null,
    "check": null,
-   "updated": "2026-12-27T04:31:53.434Z",
+   "updated": "2026-12-27T04:36:31.143Z",
    "log": [
     {
      "at": "2026-12-27T04:24:58.951Z",
@@ -159,6 +159,14 @@
     {
      "at": "2026-12-27T04:31:53.434Z",
      "text": "40% done"
+    },
+    {
+     "at": "2026-12-27T04:36:31.143Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T04:36:31.143Z",
+     "text": "85% done"
     }
    ],
    "undated": false
