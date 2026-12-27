@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T04:31:53.434Z",
+ "updated": "2026-12-27T04:34:11.532Z",
  "checkedTikTok": "2026-12-26T19:51:54.874Z",
  "statuses": {
   "working": "Being made",
@@ -28,7 +28,7 @@
    "style": "3D hologram edit",
    "status": "working",
    "stage": "building",
-   "progress": 5,
+   "progress": 15,
    "release": {
     "date": "2027-01-09",
     "label": null,
@@ -46,7 +46,7 @@
    "note": "2 people asked",
    "file": null,
    "check": null,
-   "updated": "2026-12-27T04:27:17.722Z",
+   "updated": "2026-12-27T04:34:11.532Z",
    "log": [
     {
      "at": "2026-12-27T04:24:59.036Z",
@@ -63,6 +63,10 @@
     {
      "at": "2026-12-27T04:27:17.722Z",
      "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-27T04:34:11.532Z",
+     "text": "15% done"
     }
    ],
    "undated": false
@@ -211,8 +215,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "building",
-   "progress": 20,
+   "stage": "rendering",
+   "progress": 45,
    "release": {
     "date": "2027-01-08",
     "label": null,
@@ -230,7 +234,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-27T04:31:53.357Z",
+   "updated": "2026-12-27T04:34:11.455Z",
    "log": [
     {
      "at": "2026-12-27T04:24:58.893Z",
@@ -255,6 +259,14 @@
     {
      "at": "2026-12-27T04:31:53.357Z",
      "text": "20% done"
+    },
+    {
+     "at": "2026-12-27T04:34:11.455Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-27T04:34:11.455Z",
+     "text": "45% done"
     }
    ],
    "undated": false
@@ -307,8 +319,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "building",
-   "progress": 15,
+   "stage": "rendering",
+   "progress": 40,
    "release": {
     "date": "2027-01-08",
     "label": null,
@@ -326,7 +338,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-27T04:29:35.386Z",
+   "updated": "2026-12-27T04:34:11.366Z",
    "log": [
     {
      "at": "2026-12-27T04:24:58.819Z",
@@ -347,6 +359,14 @@
     {
      "at": "2026-12-27T04:29:35.386Z",
      "text": "15% done"
+    },
+    {
+     "at": "2026-12-27T04:34:11.366Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-27T04:34:11.366Z",
+     "text": "40% done"
     }
    ],
    "undated": false
