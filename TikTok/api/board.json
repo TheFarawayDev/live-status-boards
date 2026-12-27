@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T12:51:25.515Z",
+ "updated": "2026-12-27T12:51:27.929Z",
  "checkedTikTok": "2026-12-27T11:38:19.787Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,90 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-skoda-octavia-a7",
+   "title": "Skoda Octavia A7",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-11",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@user9265751446191",
+    "@jollicoon1",
+    "@unonom"
+   ],
+   "description": "Skoda Octavia A7 headbop, castle road at midnight 🏰 Requested by @user9265751446191 @jollicoon1 @unonom. Green screen at the end.",
+   "tags": [
+    "#skoda",
+    "#octavia",
+    "#skodaoctavia",
+    "#cartok",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "2 people asked",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T12:51:27.929Z",
+   "log": [
+    {
+     "at": "2026-12-27T11:38:27.787Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T11:38:27.787Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T11:38:27.787Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-27T11:52:46.801Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-27T11:52:46.801Z",
+     "text": "10% done"
+    },
+    {
+     "at": "2026-12-27T12:06:40.465Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-27T12:06:40.465Z",
+     "text": "40% done"
+    },
+    {
+     "at": "2026-12-27T12:23:44.353Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T12:23:44.353Z",
+     "text": "80% done"
+    },
+    {
+     "at": "2026-12-27T12:37:30.945Z",
+     "text": "90% done"
+    },
+    {
+     "at": "2026-12-27T12:44:22.515Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-27T12:51:27.929Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-su-152",
    "title": "SU-152",
@@ -421,76 +505,6 @@
     {
      "at": "2026-12-27T12:42:04.476Z",
      "text": "85% done"
-    }
-   ]
-  },
-  {
-   "id": "req-skoda-octavia-a7",
-   "title": "Skoda Octavia A7",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@user9265751446191",
-    "@jollicoon1",
-    "@unonom"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "2 people asked",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T12:44:22.515Z",
-   "log": [
-    {
-     "at": "2026-12-27T11:38:27.787Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-27T11:38:27.787Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-27T11:38:27.787Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-27T11:52:46.801Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-27T11:52:46.801Z",
-     "text": "10% done"
-    },
-    {
-     "at": "2026-12-27T12:06:40.465Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T12:06:40.465Z",
-     "text": "40% done"
-    },
-    {
-     "at": "2026-12-27T12:23:44.353Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T12:23:44.353Z",
-     "text": "80% done"
-    },
-    {
-     "at": "2026-12-27T12:37:30.945Z",
-     "text": "90% done"
-    },
-    {
-     "at": "2026-12-27T12:44:22.515Z",
-     "text": "98% done"
     }
    ]
   },
