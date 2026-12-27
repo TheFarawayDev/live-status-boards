@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T15:21:54.903Z",
+ "updated": "2026-12-27T15:24:12.630Z",
  "checkedTikTok": "2026-12-27T11:38:19.787Z",
  "statuses": {
   "working": "Being made",
@@ -28,7 +28,7 @@
    "style": "Slide-in edit",
    "status": "working",
    "stage": "building",
-   "progress": 45,
+   "progress": 60,
    "release": {
     "date": "2027-01-12",
     "label": null,
@@ -51,12 +51,8 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-27T15:21:54.903Z",
+   "updated": "2026-12-27T15:24:12.630Z",
    "log": [
-    {
-     "at": "2026-12-27T14:19:33.475Z",
-     "text": "8% done"
-    },
     {
      "at": "2026-12-27T14:21:50.871Z",
      "text": "12% done"
@@ -132,6 +128,10 @@
     {
      "at": "2026-12-27T15:21:54.903Z",
      "text": "45% done"
+    },
+    {
+     "at": "2026-12-27T15:24:12.630Z",
+     "text": "60% done"
     }
    ]
   },
@@ -142,7 +142,7 @@
    "style": "Ink comic edit",
    "status": "working",
    "stage": "rendering",
-   "progress": 50,
+   "progress": 60,
    "release": {
     "date": "2027-01-11",
     "label": null,
@@ -165,12 +165,8 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-27T15:06:53.880Z",
+   "updated": "2026-12-27T15:24:12.547Z",
    "log": [
-    {
-     "at": "2026-12-27T11:43:34.232Z",
-     "text": "50% done"
-    },
     {
      "at": "2026-12-27T11:45:51.829Z",
      "text": "60% done"
@@ -246,6 +242,10 @@
     {
      "at": "2026-12-27T15:06:53.880Z",
      "text": "50% done"
+    },
+    {
+     "at": "2026-12-27T15:24:12.547Z",
+     "text": "60% done"
     }
    ]
   },
