@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T12:51:27.929Z",
+ "updated": "2026-12-27T12:51:30.393Z",
  "checkedTikTok": "2026-12-27T11:38:19.787Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,90 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-toyota-hilux",
+   "title": "Toyota Hilux",
+   "kind": "truck",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-11",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@skvazims",
+    "@oudom.ann2",
+    "@hetao.x.fuzai"
+   ],
+   "description": "Toyota Hilux headbop, it just won't quit 🦒 Requested by @skvazims @oudom.ann2 @hetao.x.fuzai. Green screen at the end.",
+   "tags": [
+    "#toyota",
+    "#hilux",
+    "#4x4",
+    "#cartok",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T12:51:30.393Z",
+   "log": [
+    {
+     "at": "2026-12-26T19:51:52.706Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-27T11:38:29.650Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T11:38:29.650Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T11:38:29.650Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-27T11:52:46.970Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-27T11:52:46.970Z",
+     "text": "15% done"
+    },
+    {
+     "at": "2026-12-27T11:55:04.829Z",
+     "text": "45% done"
+    },
+    {
+     "at": "2026-12-27T12:23:44.482Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-27T12:23:44.482Z",
+     "text": "50% done"
+    },
+    {
+     "at": "2026-12-27T12:42:04.476Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T12:42:04.476Z",
+     "text": "85% done"
+    },
+    {
+     "at": "2026-12-27T12:51:30.393Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-skoda-octavia-a7",
    "title": "Skoda Octavia A7",
@@ -435,76 +519,6 @@
     {
      "at": "2026-12-27T12:19:11.053Z",
      "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "req-toyota-hilux",
-   "title": "Toyota Hilux",
-   "kind": "truck",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 85,
-   "release": null,
-   "requestedBy": [
-    "@skvazims",
-    "@oudom.ann2",
-    "@hetao.x.fuzai"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T12:42:04.476Z",
-   "log": [
-    {
-     "at": "2026-12-26T19:51:52.706Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-27T11:38:29.650Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-27T11:38:29.650Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-27T11:38:29.650Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-27T11:52:46.970Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-27T11:52:46.970Z",
-     "text": "15% done"
-    },
-    {
-     "at": "2026-12-27T11:55:04.829Z",
-     "text": "45% done"
-    },
-    {
-     "at": "2026-12-27T12:23:44.482Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T12:23:44.482Z",
-     "text": "50% done"
-    },
-    {
-     "at": "2026-12-27T12:42:04.476Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T12:42:04.476Z",
-     "text": "85% done"
     }
    ]
   },
