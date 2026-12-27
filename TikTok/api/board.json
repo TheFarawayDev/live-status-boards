@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T11:38:23.966Z",
+ "updated": "2026-12-27T11:38:25.812Z",
  "checkedTikTok": "2026-12-27T11:38:19.787Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,48 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-lada-granta-vaz-2190",
+   "title": "Lada Granta VAZ-2190",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@kamilow_105",
+    "@saporo9550",
+    "@almasovski_swift"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T11:38:25.812Z",
+   "log": [
+    {
+     "at": "2026-12-26T19:51:53.164Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-27T11:38:25.812Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T11:38:25.812Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T11:38:25.812Z",
+     "text": "5% done"
+    }
+   ]
+  },
   {
    "id": "req-subaru-wrx",
    "title": "Subaru WRX",
@@ -6645,36 +6687,6 @@
    "check": null,
    "updated": "2026-12-27T11:38:05.568Z",
    "log": []
-  },
-  {
-   "id": "req-lada-granta-vaz-2190",
-   "title": "Lada Granta VAZ-2190",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@kamilow_105",
-    "@saporo9550",
-    "@almasovski_swift"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T11:38:05.176Z",
-   "log": [
-    {
-     "at": "2026-12-26T19:51:53.164Z",
-     "text": "Added to the board"
-    }
-   ]
   },
   {
    "id": "req-2002-ram-2500-single-cab",
