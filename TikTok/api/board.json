@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T11:38:25.812Z",
+ "updated": "2026-12-27T11:38:27.787Z",
  "checkedTikTok": "2026-12-27T11:38:19.787Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,44 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-skoda-octavia-a7",
+   "title": "Skoda Octavia A7",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@user9265751446191",
+    "@jollicoon1",
+    "@unonom"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "2 people asked",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T11:38:27.787Z",
+   "log": [
+    {
+     "at": "2026-12-27T11:38:27.787Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T11:38:27.787Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T11:38:27.787Z",
+     "text": "5% done"
+    }
+   ]
+  },
   {
    "id": "req-lada-granta-vaz-2190",
    "title": "Lada Granta VAZ-2190",
@@ -6636,31 +6674,6 @@
    "file": null,
    "check": null,
    "updated": "2026-12-27T11:38:05.330Z",
-   "log": []
-  },
-  {
-   "id": "req-skoda-octavia-a7",
-   "title": "Skoda Octavia A7",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@user9265751446191",
-    "@jollicoon1",
-    "@unonom"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "2 people asked",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T11:38:05.273Z",
    "log": []
   },
   {
