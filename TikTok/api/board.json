@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T05:28:32.624Z",
+ "updated": "2026-12-27T05:28:41.990Z",
  "checkedTikTok": "2026-12-27T05:01:19.117Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,82 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-ford-f-150-raptor",
+   "title": "Ford F-150 Raptor",
+   "kind": "truck",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-08",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@gbuk_tn_md11",
+    "@rai_kkk.5"
+   ],
+   "description": "Ford F-150 Raptor headbop, 450 hp and built to jump 🏜️ Requested by @gbuk_tn_md11 @rai_kkk.5. Green screen at the end.",
+   "tags": [
+    "#ford",
+    "#raptor",
+    "#f150raptor",
+    "#cartok",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T05:28:41.990Z",
+   "log": [
+    {
+     "at": "2026-12-27T04:24:58.861Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T04:24:58.861Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T04:24:58.861Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-27T04:46:37.351Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-27T04:46:37.351Z",
+     "text": "35% done"
+    },
+    {
+     "at": "2026-12-27T04:52:27.193Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-27T04:52:27.193Z",
+     "text": "50% done"
+    },
+    {
+     "at": "2026-12-27T05:25:29.235Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T05:25:29.235Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-27T05:28:41.990Z",
+     "text": "Moved to Waiting to post"
+    }
+   ],
+   "undated": false
+  },
   {
    "id": "req-lada-niva-legend-3-door",
    "title": "2015 Lada Niva Legend",
@@ -1307,72 +1383,6 @@
     {
      "at": "2026-12-27T05:28:32.555Z",
      "text": "92% done"
-    }
-   ],
-   "undated": false
-  },
-  {
-   "id": "req-ford-f-150-raptor",
-   "title": "Ford F-150 Raptor",
-   "kind": "truck",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": {
-    "date": "2027-01-08",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@gbuk_tn_md11",
-    "@rai_kkk.5"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T05:25:29.235Z",
-   "log": [
-    {
-     "at": "2026-12-27T04:24:58.861Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-27T04:24:58.861Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-27T04:24:58.861Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-27T04:46:37.351Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-27T04:46:37.351Z",
-     "text": "35% done"
-    },
-    {
-     "at": "2026-12-27T04:52:27.193Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T04:52:27.193Z",
-     "text": "50% done"
-    },
-    {
-     "at": "2026-12-27T05:25:29.235Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T05:25:29.235Z",
-     "text": "98% done"
     }
    ],
    "undated": false
