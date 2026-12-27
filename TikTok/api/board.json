@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T11:26:23.976Z",
+ "updated": "2026-12-27T11:26:26.208Z",
  "checkedTikTok": "2026-12-27T05:01:19.117Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,42 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-mbt-70",
+   "title": "MBT-70",
+   "kind": "tank",
+   "style": "Ink comic edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@zoomdeeee_"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T11:26:26.208Z",
+   "log": [
+    {
+     "at": "2026-12-27T11:26:26.208Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T11:26:26.208Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T11:26:26.208Z",
+     "text": "5% done"
+    }
+   ]
+  },
   {
    "id": "req-su-152",
    "title": "SU-152",
@@ -7649,29 +7685,6 @@
    "release": null,
    "requestedBy": [
     "@ttsodg"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T15:50:22.000Z",
-   "log": []
-  },
-  {
-   "id": "req-mbt-70",
-   "title": "MBT-70",
-   "kind": "tank",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@zoomdeeee_"
    ],
    "description": null,
    "tags": [],
