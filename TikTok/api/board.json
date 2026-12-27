@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T05:32:15.901Z",
+ "updated": "2026-12-27T05:32:18.301Z",
  "checkedTikTok": "2026-12-27T05:01:19.117Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,98 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-puma",
+   "title": "Puma IFV",
+   "kind": "tank",
+   "style": "Black and white cut-out edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-09",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@hsv_models",
+    "@l_am_tungtung2"
+   ],
+   "description": "Schützenpanzer Puma edit 🐾 30 mm, 1,088 PS. Requested by @hsv_models @l_am_tungtung2. Photos edited: Ralf Schulte/Katzennase CC BY-SA 2.0, Boevaya mashina CC BY-SA 4.0, Capt. X. Garfinkel US Army Reserve.",
+   "tags": [
+    "#puma",
+    "#schützenpanzer",
+    "#bundeswehr",
+    "#tanktok",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "2 people asked",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T05:32:18.301Z",
+   "log": [
+    {
+     "at": "2026-12-27T04:24:59.006Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T04:24:59.006Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T04:24:59.006Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-27T04:38:48.808Z",
+     "text": "12% done"
+    },
+    {
+     "at": "2026-12-27T04:41:06.564Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-27T04:41:06.564Z",
+     "text": "10% done"
+    },
+    {
+     "at": "2026-12-27T04:46:37.520Z",
+     "text": "40% done"
+    },
+    {
+     "at": "2026-12-27T04:52:27.309Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-27T04:52:27.309Z",
+     "text": "65% done"
+    },
+    {
+     "at": "2026-12-27T05:25:29.416Z",
+     "text": "80% done"
+    },
+    {
+     "at": "2026-12-27T05:28:32.624Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T05:28:32.624Z",
+     "text": "92% done"
+    },
+    {
+     "at": "2026-12-27T05:30:59.947Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-27T05:32:18.301Z",
+     "text": "Moved to Waiting to post"
+    }
+   ],
+   "undated": false
+  },
   {
    "id": "req-byd-atto-2",
    "title": "BYD Atto 2",
@@ -1252,88 +1344,6 @@
     {
      "at": "2026-12-27T04:44:19.730Z",
      "text": "Moved to Waiting to post"
-    }
-   ],
-   "undated": false
-  },
-  {
-   "id": "req-puma",
-   "title": "Puma IFV",
-   "kind": "tank",
-   "style": "Black and white cut-out edit",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": {
-    "date": "2027-01-09",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@hsv_models",
-    "@l_am_tungtung2"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "2 people asked",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T05:30:59.947Z",
-   "log": [
-    {
-     "at": "2026-12-27T04:24:59.006Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-27T04:24:59.006Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-27T04:24:59.006Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-27T04:38:48.808Z",
-     "text": "12% done"
-    },
-    {
-     "at": "2026-12-27T04:41:06.564Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-27T04:41:06.564Z",
-     "text": "10% done"
-    },
-    {
-     "at": "2026-12-27T04:46:37.520Z",
-     "text": "40% done"
-    },
-    {
-     "at": "2026-12-27T04:52:27.309Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T04:52:27.309Z",
-     "text": "65% done"
-    },
-    {
-     "at": "2026-12-27T05:25:29.416Z",
-     "text": "80% done"
-    },
-    {
-     "at": "2026-12-27T05:28:32.624Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T05:28:32.624Z",
-     "text": "92% done"
-    },
-    {
-     "at": "2026-12-27T05:30:59.947Z",
-     "text": "98% done"
     }
    ],
    "undated": false
