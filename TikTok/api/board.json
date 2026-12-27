@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T04:49:45.326Z",
+ "updated": "2026-12-27T04:50:09.476Z",
  "checkedTikTok": "2026-12-27T04:49:45.326Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,180 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-opel-zafira",
+   "title": "Opel Zafira",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": {
+    "date": "2027-01-08",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T04:50:09.476Z",
+   "log": [
+    {
+     "at": "2026-12-26T19:51:52.426Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-27T04:50:09.476Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T04:50:09.476Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T04:50:09.476Z",
+     "text": "5% done"
+    }
+   ],
+   "undated": false
+  },
+  {
+   "id": "req-bmw-m5",
+   "title": "BMW M5",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": {
+    "date": "2027-01-08",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@corsa_edit_007"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T04:50:09.406Z",
+   "log": [
+    {
+     "at": "2026-12-26T19:51:52.397Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-27T04:50:09.406Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T04:50:09.406Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T04:50:09.406Z",
+     "text": "5% done"
+    }
+   ],
+   "undated": false
+  },
+  {
+   "id": "req-byd-atto-2",
+   "title": "BYD Atto 2",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": {
+    "date": "2027-01-08",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@bydatto5"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T04:50:09.326Z",
+   "log": [
+    {
+     "at": "2026-12-27T04:50:09.326Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T04:50:09.326Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T04:50:09.326Z",
+     "text": "5% done"
+    }
+   ],
+   "undated": false
+  },
+  {
+   "id": "req-lada-niva-legend-3-door",
+   "title": "Lada Niva Legend, 3-door",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": {
+    "date": "2027-01-08",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@zahar_ekz"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T04:50:09.258Z",
+   "log": [
+    {
+     "at": "2026-12-26T19:51:52.367Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-27T04:50:09.258Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T04:50:09.258Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T04:50:09.258Z",
+     "text": "5% done"
+    }
+   ],
+   "undated": false
+  },
   {
    "id": "kv2-headbop",
    "title": "KV-2",
@@ -8297,29 +8471,6 @@
    "log": []
   },
   {
-   "id": "req-byd-atto-2",
-   "title": "BYD Atto 2",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@bydatto5"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T15:50:22.000Z",
-   "log": []
-  },
-  {
    "id": "req-2026-omoda-c5",
    "title": "2026 Omoda C5",
    "kind": "car",
@@ -8341,88 +8492,6 @@
    "check": null,
    "updated": "2026-12-26T15:50:22.000Z",
    "log": []
-  },
-  {
-   "id": "req-lada-niva-legend-3-door",
-   "title": "Lada Niva Legend, 3-door",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@zahar_ekz"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T19:51:52.367Z",
-   "log": [
-    {
-     "at": "2026-12-26T19:51:52.367Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-bmw-m5",
-   "title": "BMW M5",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@corsa_edit_007"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T19:51:52.397Z",
-   "log": [
-    {
-     "at": "2026-12-26T19:51:52.397Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-opel-zafira",
-   "title": "Opel Zafira",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T19:51:52.426Z",
-   "log": [
-    {
-     "at": "2026-12-26T19:51:52.426Z",
-     "text": "Added to the board"
-    }
-   ]
   },
   {
    "id": "req-mercedes-w124",
