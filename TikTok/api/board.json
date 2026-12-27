@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T16:24:26.763Z",
+ "updated": "2026-12-27T16:26:44.337Z",
  "checkedTikTok": "2026-12-27T11:38:19.787Z",
  "statuses": {
   "working": "Being made",
@@ -27,8 +27,8 @@
    "kind": "aircraft",
    "style": "Photo edit",
    "status": "working",
-   "stage": "planned",
-   "progress": 5,
+   "stage": "building",
+   "progress": 15,
    "release": null,
    "requestedBy": [
     "@marshmello_spotter",
@@ -42,7 +42,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-27T16:13:05.334Z",
+   "updated": "2026-12-27T16:26:44.337Z",
    "log": [
     {
      "at": "2026-12-27T16:10:47.593Z",
@@ -55,6 +55,14 @@
     {
      "at": "2026-12-27T16:10:47.593Z",
      "text": "5% done"
+    },
+    {
+     "at": "2026-12-27T16:26:44.337Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-27T16:26:44.337Z",
+     "text": "15% done"
     }
    ]
   },
