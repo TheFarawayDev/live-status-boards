@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T15:06:53.880Z",
+ "updated": "2026-12-27T15:12:49.032Z",
  "checkedTikTok": "2026-12-27T11:38:19.787Z",
  "statuses": {
   "working": "Being made",
@@ -26,9 +26,9 @@
    "title": "Supra, RX-7, LFA and 765LT",
    "kind": "car",
    "style": "Slide-in edit",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
    "release": {
     "date": "2027-01-12",
     "label": null,
@@ -37,7 +37,7 @@
    "requestedBy": [
     "@_gost228_,@hollybwrry,@fearsome_.tornado,@a13xc1aimz"
    ],
-   "description": "Which one are you taking? Supra, RX-7, 765LT or LFA 🔑 Requested by @_gost228_ @hollybwrry @fearsome_.tornado @a13xc1aimz. Photos: egeardaphotos, Hensan Aranha, Raimundo Campbell (Pexels).",
+   "description": "Which one are you taking? Supra, RX-7, 765LT or LFA Requested by @_gost228_ @hollybwrry @fearsome_.tornado @a13xc1aimz. Photos: egeardaphotos, Hensan Aranha, Raimundo Campbell (Pexels).",
    "tags": [
     "#supra",
     "#rx7",
@@ -51,20 +51,8 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-27T14:55:21.889Z",
+   "updated": "2026-12-27T15:12:49.032Z",
    "log": [
-    {
-     "at": "2026-12-27T11:26:23.922Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-27T11:26:23.922Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-27T11:26:23.922Z",
-     "text": "Stage: planned"
-    },
     {
      "at": "2026-12-27T11:26:23.922Z",
      "text": "5% done"
@@ -132,6 +120,18 @@
     {
      "at": "2026-12-27T14:55:21.889Z",
      "text": "Moved to Waiting to post"
+    },
+    {
+     "at": "2026-12-27T15:12:49.032Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T15:12:49.032Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T15:12:49.032Z",
+     "text": "5% done"
     }
    ]
   },
@@ -151,7 +151,7 @@
    "requestedBy": [
     "@zoomdeeee_"
    ],
-   "description": "MBT-70, the tank that could kneel. 28 inches off the ground to 4 🏜️ Requested by @zoomdeeee_. ⚠️ Flash warning.",
+   "description": "MBT-70, the tank that could kneel. 28 inches off the ground to 4 Requested by @zoomdeeee_. Flash warning.",
    "tags": [
     "#mbt70",
     "#tank",
@@ -267,7 +267,7 @@
     "@oudom.ann2",
     "@hetao.x.fuzai"
    ],
-   "description": "Toyota Hilux headbop, it just won't quit 🦒 Requested by @skvazims @oudom.ann2 @hetao.x.fuzai. Green screen at the end.",
+   "description": "Toyota Hilux headbop, it just won't quit Requested by @skvazims @oudom.ann2 @hetao.x.fuzai. Green screen at the end.",
    "tags": [
     "#toyota",
     "#hilux",
@@ -351,7 +351,7 @@
     "@jollicoon1",
     "@unonom"
    ],
-   "description": "Skoda Octavia A7 headbop, castle road at midnight 🏰 Requested by @user9265751446191 @jollicoon1 @unonom. Green screen at the end.",
+   "description": "Skoda Octavia A7 headbop, castle road at midnight Requested by @user9265751446191 @jollicoon1 @unonom. Green screen at the end.",
    "tags": [
     "#skoda",
     "#octavia",
@@ -434,7 +434,7 @@
     "@sans_rus1",
     "@antirantomerlord"
    ],
-   "description": "SU-152, the Beast Killer. 152 mm and 45.5 tons ❄️ Requested by @sans_rus1 @antirantomerlord. ⚠️ Flash warning.",
+   "description": "SU-152, the Beast Killer. 152 mm and 45.5 tons Requested by @sans_rus1 @antirantomerlord. Flash warning.",
    "tags": [
     "#su152",
     "#tank",
@@ -519,7 +519,7 @@
     "@user4539865506791",
     "@mapixyahha"
    ],
-   "description": "Subaru WRX STI headbop, 300 hp and sideways 💨 Requested by @lucu_bangetrek0w1 @carlangas9516 @user4539865506791 @mapixyahha. Green screen at the end.",
+   "description": "Subaru WRX STI headbop, 300 hp and sideways Requested by @lucu_bangetrek0w1 @carlangas9516 @user4539865506791 @mapixyahha. Green screen at the end.",
    "tags": [
     "#subaru",
     "#wrx",
@@ -604,7 +604,7 @@
     "@yazin14aa988",
     "@strah084"
    ],
-   "description": "Toyota Supra Mk4 headbop, 2JZ and 320 hp 🇯🇵 Requested by @_gost228_ @user3738921063 @yazin14aa988 @strah084. Green screen at the end.",
+   "description": "Toyota Supra Mk4 headbop, 2JZ and 320 hp Requested by @_gost228_ @user3738921063 @yazin14aa988 @strah084. Green screen at the end.",
    "tags": [
     "#toyota",
     "#supra",
@@ -684,7 +684,7 @@
     "@saporo9550",
     "@almasovski_swift"
    ],
-   "description": "Lada Granta headbop, 87 hp and still jumping 🌻 Requested by @kamilow_105 @saporo9550 @almasovski_swift. Green screen at the end.",
+   "description": "Lada Granta headbop, 87 hp and still jumping Requested by @kamilow_105 @saporo9550 @almasovski_swift. Green screen at the end.",
    "tags": [
     "#lada",
     "#granta",
@@ -766,7 +766,7 @@
    "requestedBy": [
     "@redminote15pro5g1"
    ],
-   "description": "BMW Z3 on the coast road, roof down into the sunset 🌅 Made for @redminote15pro5g1 and his dad.",
+   "description": "BMW Z3 on the coast road, roof down into the sunset Made for @redminote15pro5g1 and his dad.",
    "tags": [
     "#bmw",
     "#z3",
@@ -880,7 +880,7 @@
    "requestedBy": [
     "@lucassmi7"
    ],
-   "description": "2026 Tesla Model S headbop in red ⚡ Requested by @lucassmi7, nine times. Green screen at the end.",
+   "description": "2026 Tesla Model S headbop in red Requested by @lucassmi7, nine times. Green screen at the end.",
    "tags": [
     "#tesla",
     "#models",
@@ -962,7 +962,7 @@
    "requestedBy": [
     "@redminote15pro5g1"
    ],
-   "description": "BMW Z3 headbop, roof down at golden hour 🌅 Made for @redminote15pro5g1 and his dad. Green screen at the end.",
+   "description": "BMW Z3 headbop, roof down at golden hour Made for @redminote15pro5g1 and his dad. Green screen at the end.",
    "tags": [
     "#bmw",
     "#z3",
@@ -1053,7 +1053,7 @@
     "label": null
    },
    "requestedBy": [],
-   "description": "Opel Zafira headbop, the family car of champions ⚽ Requested by @miguelpeloso93. Green screen at the end.",
+   "description": "Opel Zafira headbop, the family car of champions Requested by @miguelpeloso93. Green screen at the end.",
    "tags": [
     "#opel",
     "#zafira",
@@ -1138,7 +1138,7 @@
     "expected": true
    },
    "requestedBy": [],
-   "description": "Nissan Tiida headbop, small car big jumps 💙 Requested by @mecharenalover1. Green screen at the end.",
+   "description": "Nissan Tiida headbop, small car big jumps Requested by @mecharenalover1. Green screen at the end.",
    "tags": [
     "#nissan",
     "#tiida",
@@ -1217,7 +1217,7 @@
    "requestedBy": [
     "@venikamin"
    ],
-   "description": "2005 Toyota Previa headbop, family road trip mode 🏕️ Requested by @venikamin. Green screen at the end.",
+   "description": "2005 Toyota Previa headbop, family road trip mode Requested by @venikamin. Green screen at the end.",
    "tags": [
     "#toyota",
     "#previa",
@@ -1306,7 +1306,7 @@
     "@user2569661266590",
     "@qun.warzone"
    ],
-   "description": "BMW E60 535i headbop, crossing the Bosphorus 🌉 Requested by @scxvesxs @user2569661266590. Green screen at the end.",
+   "description": "BMW E60 535i headbop, crossing the Bosphorus Requested by @scxvesxs @user2569661266590. Green screen at the end.",
    "tags": [
     "#bmw",
     "#e60",
@@ -1398,7 +1398,7 @@
     "@hsv_models",
     "@l_am_tungtung2"
    ],
-   "description": "Schützenpanzer Puma edit 🐾 30 mm, 1,088 PS. Requested by @hsv_models @l_am_tungtung2. Photos edited: Ralf Schulte/Katzennase CC BY-SA 2.0, Boevaya mashina CC BY-SA 4.0, Capt. X. Garfinkel US Army Reserve.",
+   "description": "Schützenpanzer Puma edit 30 mm, 1,088 PS. Requested by @hsv_models @l_am_tungtung2. Photos edited: Ralf Schulte/Katzennase CC BY-SA 2.0, Boevaya mashina CC BY-SA 4.0, Capt. X. Garfinkel US Army Reserve.",
    "tags": [
     "#puma",
     "#schützenpanzer",
@@ -1489,7 +1489,7 @@
    "requestedBy": [
     "@bydatto5"
    ],
-   "description": "BYD Atto 2 headbop, running on battery ⚡ Requested by @bydatto5. Green screen at the end.",
+   "description": "BYD Atto 2 headbop, running on battery Requested by @bydatto5. Green screen at the end.",
    "tags": [
     "#byd",
     "#atto2",
@@ -1577,7 +1577,7 @@
     "@gbuk_tn_md11",
     "@rai_kkk.5"
    ],
-   "description": "Ford F-150 Raptor headbop, 450 hp and built to jump 🏜️ Requested by @gbuk_tn_md11 @rai_kkk.5. Green screen at the end.",
+   "description": "Ford F-150 Raptor headbop, 450 hp and built to jump Requested by @gbuk_tn_md11 @rai_kkk.5. Green screen at the end.",
    "tags": [
     "#ford",
     "#raptor",
@@ -1653,7 +1653,7 @@
     "@zahar_ekz",
     "@kova_film"
    ],
-   "description": "Lada Niva Legend headbop, 83 hp and it goes anywhere ❄️ Requested by @vintovka_0380 @kova_film @zahar_ekz. Green screen at the end.",
+   "description": "Lada Niva Legend headbop, 83 hp and it goes anywhere Requested by @vintovka_0380 @kova_film @zahar_ekz. Green screen at the end.",
    "tags": [
     "#lada",
     "#niva",
@@ -1736,7 +1736,7 @@
    "requestedBy": [
     "@corsa_edit_007"
    ],
-   "description": "BMW M5 Competition headbop, 617 hp on the ring road 💙 Requested by @corsa_edit_007. Green screen at the end.",
+   "description": "BMW M5 Competition headbop, 617 hp on the ring road Requested by @corsa_edit_007. Green screen at the end.",
    "tags": [
     "#bmw",
     "#m5",
@@ -1830,7 +1830,7 @@
    "requestedBy": [
     "@gkaykl3"
    ],
-   "description": "Renault Fluence headbop, balloons over Cappadocia 🎈 Requested by @gkaykl3. Green screen at the end.",
+   "description": "Renault Fluence headbop, balloons over Cappadocia Requested by @gkaykl3. Green screen at the end.",
    "tags": [
     "#renault",
     "#fluence",
@@ -1910,7 +1910,7 @@
     "label": null
    },
    "requestedBy": [],
-   "description": "Mercedes V-Class V 250 headbop, first class through Istanbul 🇹🇷 Made for a follower. Green screen at the end.",
+   "description": "Mercedes V-Class V 250 headbop, first class through Istanbul Made for a follower. Green screen at the end.",
    "tags": [
     "#mercedes",
     "#vclass",
@@ -1986,7 +1986,7 @@
     "@user9966538635761",
     "@kyokuhin_rafshan"
    ],
-   "description": "Toyota Mark II JZX100 spec screen, 1JZ turbo and 276 hp 🇯🇵 Requested by @user9966538635761 @kyokuhin_rafshan. Flash warning",
+   "description": "Toyota Mark II JZX100 spec screen, 1JZ turbo and 276 hp Requested by @user9966538635761 @kyokuhin_rafshan. Flash warning",
    "tags": [
     "#toyota",
     "#markii",
@@ -2290,7 +2290,7 @@
     "@nader_chaser0",
     "@mina135668"
    ],
-   "description": "Corvette C6 headbop, 400 hp of yellow 💛 Requested by @nader_chaser0 @mina135668. Green screen at the end.",
+   "description": "Corvette C6 headbop, 400 hp of yellow Requested by @nader_chaser0 @mina135668. Green screen at the end.",
    "tags": [
     "#corvette",
     "#c6",
@@ -2374,7 +2374,7 @@
     "@logan.doodinsmert",
     "@sorryforthewin"
    ],
-   "description": "Ford Crown Victoria headbop, retired but still on patrol 🍩 Requested by @logan.doodinsmert @sorryforthewin. Green screen at the end.",
+   "description": "Ford Crown Victoria headbop, retired but still on patrol Requested by @logan.doodinsmert @sorryforthewin. Green screen at the end.",
    "tags": [
     "#ford",
     "#crownvic",
@@ -2454,7 +2454,7 @@
     "@ssanki12",
     "@nabhani.bhani"
    ],
-   "description": "C1 Ariete headbop, straight from Italy 🇮🇹 Requested by @ssanki12 @nabhani.bhani. Green screen at the end.",
+   "description": "C1 Ariete headbop, straight from Italy Requested by @ssanki12 @nabhani.bhani. Green screen at the end.",
    "tags": [
     "#ariete",
     "#tank",
@@ -2616,7 +2616,7 @@
    "requestedBy": [
     "@yx5h.h"
    ],
-   "description": "BMW M340i, empty lane and a full tank 🌆 Requested by @yx5h.h. Flash warning",
+   "description": "BMW M340i, empty lane and a full tank Requested by @yx5h.h. Flash warning",
    "tags": [
     "#bmw",
     "#m340i",
@@ -2700,7 +2700,7 @@
     "@juansoto4007",
     "@linoart27.7"
    ],
-   "description": "Jeep Grand Cherokee WJ V8 headbop, 200K miles and still going 🌵 Requested by @juansoto4007 @linoart27.7. Green screen at the end.",
+   "description": "Jeep Grand Cherokee WJ V8 headbop, 200K miles and still going Requested by @juansoto4007 @linoart27.7. Green screen at the end.",
    "tags": [
     "#jeep",
     "#grandcherokee",
@@ -2788,7 +2788,7 @@
     "@tavartkill",
     "@user7958561973876"
    ],
-   "description": "BMW E39 530i headbop, angel eyes on 👀 Requested by @tavartkill @user7958561973876. Green screen at the end.",
+   "description": "BMW E39 530i headbop, angel eyes on Requested by @tavartkill @user7958561973876. Green screen at the end.",
    "tags": [
     "#bmw",
     "#e39",
@@ -2902,7 +2902,7 @@
     "@user9057141204260",
     "@pmkk_dkhs"
    ],
-   "description": "BMPT Terminator headbop, two cannons and four missiles 🔥 Requested by @artw_55 @user9057141204260 @pmkk_dkhs. Green screen at the end.",
+   "description": "BMPT Terminator headbop, two cannons and four missiles Requested by @artw_55 @user9057141204260 @pmkk_dkhs. Green screen at the end.",
    "tags": [
     "#bmpt",
     "#terminator",
@@ -2986,7 +2986,7 @@
     "@code3georgia",
     "@r.r.red_"
    ],
-   "description": "Georgia State Patrol Charger headbop, blue lights on 🚨 Requested by @code3georgia @r.r.red_. Green screen at the end.",
+   "description": "Georgia State Patrol Charger headbop, blue lights on Requested by @code3georgia @r.r.red_. Green screen at the end.",
    "tags": [
     "#gsp",
     "#charger",
@@ -3062,7 +3062,7 @@
     "@andre.malek7",
     "@saudiaedits"
    ],
-   "description": "Mercedes S63 AMG headbop, V8 biturbo in a suit 🖤 Requested by @andre.malek7 @saudiaedits. Green screen at the end.",
+   "description": "Mercedes S63 AMG headbop, V8 biturbo in a suit Requested by @andre.malek7 @saudiaedits. Green screen at the end.",
    "tags": [
     "#mercedes",
     "#s63",
@@ -3145,7 +3145,7 @@
    "requestedBy": [
     "@white.spy92"
    ],
-   "description": "Nissan Patrol Y61 headbop, 4.8 straight-six and no road needed 🏔️ Requested by @white.spy92, eight times. Green screen at the end.",
+   "description": "Nissan Patrol Y61 headbop, 4.8 straight-six and no road needed Requested by @white.spy92, eight times. Green screen at the end.",
    "tags": [
     "#nissan",
     "#patrol",
@@ -3341,7 +3341,7 @@
     "@iamkj78",
     "@yahir1811981"
    ],
-   "description": "Ram TRX, 702 hp and nothing but sand 🏜️ Requested by @leonardo.hernande6963 @iamkj78. Flash warning",
+   "description": "Ram TRX, 702 hp and nothing but sand Requested by @leonardo.hernande6963 @iamkj78. Flash warning",
    "tags": [
     "#ram",
     "#trx",
@@ -3532,7 +3532,7 @@
     "@nullthagoocat",
     "@spiderman_kay123"
    ],
-   "description": "TIV 2 headbop, flaps down and spikes in 🌪️ Requested by @kaboomn1993r @lorenzserrano2 @fizi_editsz @nullthagoocat @spiderman_kay123. Green screen at the end.",
+   "description": "TIV 2 headbop, flaps down and spikes in Requested by @kaboomn1993r @lorenzserrano2 @fizi_editsz @nullthagoocat @spiderman_kay123. Green screen at the end.",
    "tags": [
     "#tiv2",
     "#stormchaser",
@@ -3624,7 +3624,7 @@
     "@fepasaoficialstp",
     "@.math_games"
    ],
-   "description": "EE-T1 Osório headbop, Brazil's tank that almost made it 🇧🇷 Requested by @dixon.48 @studizhjcjv @uai_edits1 @kaster922 @fepasaoficialstp. Green screen at the end.",
+   "description": "EE-T1 Osório headbop, Brazil's tank that almost made it Requested by @dixon.48 @studizhjcjv @uai_edits1 @kaster922 @fepasaoficialstp. Green screen at the end.",
    "tags": [
     "#osorio",
     "#tank",
@@ -3708,7 +3708,7 @@
     "@orderempire13",
     "@orderempire20"
    ],
-   "description": "Audi A6 C6 headbop, 3.0 TFSI on the autobahn 🇩🇪 Requested by @orderempire13 @orderempire20. Green screen at the end.",
+   "description": "Audi A6 C6 headbop, 3.0 TFSI on the autobahn Requested by @orderempire13 @orderempire20. Green screen at the end.",
    "tags": [
     "#audi",
     "#audia6",
@@ -3795,7 +3795,7 @@
     "@lorenzserrano2",
     "@aimelstroy0"
    ],
-   "description": "Dominator 3 headbop, everyone else drives away from it 🌪️ Requested by @the_dominatorlover @commmunist1984 @spiderman_kay123 @lorenzserrano2. Green screen at the end.",
+   "description": "Dominator 3 headbop, everyone else drives away from it Requested by @the_dominatorlover @commmunist1984 @spiderman_kay123 @lorenzserrano2. Green screen at the end.",
    "tags": [
     "#dominator3",
     "#stormchaser",
@@ -3884,7 +3884,7 @@
     "@vapex114",
     "@dmitry_medvedev_tfr"
    ],
-   "description": "Altay headbop, Turkey's own main battle tank 🇹🇷 Requested by @kayserilieditor @vapex114 @dmitry_medvedev_tfr. Green screen at the end.",
+   "description": "Altay headbop, Turkey's own main battle tank Requested by @kayserilieditor @vapex114 @dmitry_medvedev_tfr. Green screen at the end.",
    "tags": [
     "#altay",
     "#tank",
@@ -3965,7 +3965,7 @@
     "@sarahefk0i6",
     "@dj_jbx_official"
    ],
-   "description": "Cadillac Escalade-V headbop, luxury with a supercharged V8 🖤 Requested by @dragon_slayerrr @sarahefk0i6 @dj_jbx_official. Green screen at the end.",
+   "description": "Cadillac Escalade-V headbop, luxury with a supercharged V8 Requested by @dragon_slayerrr @sarahefk0i6 @dj_jbx_official. Green screen at the end.",
    "tags": [
     "#cadillac",
     "#escalade",
@@ -4036,7 +4036,7 @@
    "requestedBy": [
     "@deongabriel8"
    ],
-   "description": "F-22 Raptor headbop, you won't see it coming 🦅 Requested by @deongabriel8. Green screen at the end.",
+   "description": "F-22 Raptor headbop, you won't see it coming Requested by @deongabriel8. Green screen at the end.",
    "tags": [
     "#f22",
     "#f22raptor",
@@ -4129,7 +4129,7 @@
     "@jaymarksantos80",
     "@miniprntr"
    ],
-   "description": "T-90A headbop, the red eyes are on 👀 Most requested tank so far. Green screen at the end.",
+   "description": "T-90A headbop, the red eyes are on Most requested tank so far. Green screen at the end.",
    "tags": [
     "#t90",
     "#tank",
@@ -4210,7 +4210,7 @@
     "@verkuz25",
     "@dogdechallengerdemon"
    ],
-   "description": "Dodge Challenger SRT Demon headbop, 808 hp and straight to the strip 😈 Requested by @dogdechallengerdemon @nasyyaan @verkuz25. Green screen at the end.",
+   "description": "Dodge Challenger SRT Demon headbop, 808 hp and straight to the strip Requested by @dogdechallengerdemon @nasyyaan @verkuz25. Green screen at the end.",
    "tags": [
     "#dodge",
     "#challenger",
@@ -4291,7 +4291,7 @@
     "@altu_02",
     "@_8202122"
    ],
-   "description": "Toyota Land Cruiser 200 headbop, built to go anywhere 🏜️ Requested by @kind_sapper @altu_02 @_8202122. Green screen at the end.",
+   "description": "Toyota Land Cruiser 200 headbop, built to go anywhere Requested by @kind_sapper @altu_02 @_8202122. Green screen at the end.",
    "tags": [
     "#toyota",
     "#landcruiser",
@@ -4663,7 +4663,7 @@
     "expected": true
    },
    "requestedBy": [],
-   "description": "M1A2 Abrams. 120 mm of bad news. ⚠️ Flash warning. Footage: U.S. Army / DVIDS",
+   "description": "M1A2 Abrams. 120 mm of bad news. Flash warning. Footage: U.S. Army / DVIDS",
    "tags": [
     "#abrams",
     "#m1a2",
@@ -6307,7 +6307,7 @@
     "expected": true
    },
    "requestedBy": [],
-   "description": "2018 Grand Cherokee Laredo 4x4 🏔️ Silver on black. Best angle: front, side or rear?",
+   "description": "2018 Grand Cherokee Laredo 4x4 Silver on black. Best angle: front, side or rear?",
    "tags": [
     "#jeep",
     "#grandcherokee",
@@ -6339,7 +6339,7 @@
     "expected": true
    },
    "requestedBy": [],
-   "description": "Which one are you taking? ✈️🔥 F-22, F-35, Typhoon, Rafale, Gripen or Su-27? Photos (CC BY): HooLengSiong, Dave_S., sagesolar, Steve Snodgrass, bikashdas, Ronnie Macdonald, Clemens Vasters, ESO, Nils Tamlag, francisco.j.gonzalez, Rennett Stowe, sergei.gussev. Also U.S. Air Force/DoD",
+   "description": "Which one are you taking? F-22, F-35, Typhoon, Rafale, Gripen or Su-27? Photos (CC BY): HooLengSiong, Dave_S., sagesolar, Steve Snodgrass, bikashdas, Ronnie Macdonald, Clemens Vasters, ESO, Nils Tamlag, francisco.j.gonzalez, Rennett Stowe, sergei.gussev. Also U.S. Air Force/DoD",
    "tags": [
     "#fighterjet",
     "#aviation",
@@ -6371,7 +6371,7 @@
     "expected": true
    },
    "requestedBy": [],
-   "description": "12.8 cm ➡️ 80 cm. The biggest gun ever used in combat. ⚠️ Flash warning",
+   "description": "12.8 cm 80 cm. The biggest gun ever used in combat. Flash warning",
    "tags": [
     "#gustav",
     "#railwaygun",
@@ -6403,7 +6403,7 @@
     "expected": true
    },
    "requestedBy": [],
-   "description": "Panzer VI ➡️ Panzer VIII. 188 tons and only 2 built. ⚠️ Flash warning",
+   "description": "Panzer VI Panzer VIII. 188 tons and only 2 built. Flash warning",
    "tags": [
     "#maus",
     "#tank",
@@ -6435,7 +6435,7 @@
     "expected": true
    },
    "requestedBy": [],
-   "description": "Leopard 2. Germany's main battle tank. ⚠️ Flash warning. Footage: U.S. Army / DVIDS",
+   "description": "Leopard 2. Germany's main battle tank. Flash warning. Footage: U.S. Army / DVIDS",
    "tags": [
     "#leopard2",
     "#tank",
