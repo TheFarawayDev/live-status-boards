@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T16:57:14.900Z",
+ "updated": "2026-12-27T17:01:13.100Z",
  "checkedTikTok": "2026-12-27T11:38:19.787Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,46 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-bmw-m4",
+   "title": "BMW M4",
+   "kind": "car",
+   "style": "Framed edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@jexr25"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T17:01:13.100Z",
+   "log": [
+    {
+     "at": "2026-12-27T11:38:04.198Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-27T17:01:13.100Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T17:01:13.100Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T17:01:13.100Z",
+     "text": "5% done"
+    }
+   ]
+  },
   {
    "id": "req-su-57",
    "title": "Su-57",
@@ -12401,34 +12441,6 @@
    "log": [
     {
      "at": "2026-12-27T11:38:04.154Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-bmw-m4",
-   "title": "BMW M4",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@jexr25"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T11:38:04.198Z",
-   "log": [
-    {
-     "at": "2026-12-27T11:38:04.198Z",
      "text": "Added to the board"
     }
    ]
