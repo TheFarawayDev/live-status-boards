@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T12:30:33.022Z",
+ "updated": "2026-12-27T12:32:52.093Z",
  "checkedTikTok": "2026-12-27T11:38:19.787Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,87 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-toyota-supra",
+   "title": "Toyota Supra Mk4",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-11",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@_gost228_",
+    "@user3738921063",
+    "@yazin14aa988",
+    "@strah084"
+   ],
+   "description": "Toyota Supra Mk4 headbop, 2JZ and 320 hp 🇯🇵 Requested by @_gost228_ @user3738921063 @yazin14aa988 @strah084. Green screen at the end.",
+   "tags": [
+    "#toyota",
+    "#supra",
+    "#mk4supra",
+    "#cartok",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T12:32:52.093Z",
+   "log": [
+    {
+     "at": "2026-12-27T11:38:22.001Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T11:38:22.001Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T11:38:22.001Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-27T11:43:34.272Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-27T11:43:34.272Z",
+     "text": "15% done"
+    },
+    {
+     "at": "2026-12-27T11:50:28.845Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-27T11:50:28.845Z",
+     "text": "40% done"
+    },
+    {
+     "at": "2026-12-27T12:02:01.390Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T12:02:01.390Z",
+     "text": "85% done"
+    },
+    {
+     "at": "2026-12-27T12:23:44.205Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-27T12:32:52.093Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-lada-granta-vaz-2190",
    "title": "Lada Granta",
@@ -296,73 +377,6 @@
     },
     {
      "at": "2026-12-27T12:30:33.022Z",
-     "text": "98% done"
-    }
-   ]
-  },
-  {
-   "id": "req-toyota-supra",
-   "title": "Toyota Supra",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@_gost228_",
-    "@user3738921063",
-    "@yazin14aa988",
-    "@strah084"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T12:23:44.205Z",
-   "log": [
-    {
-     "at": "2026-12-27T11:38:22.001Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-27T11:38:22.001Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-27T11:38:22.001Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-27T11:43:34.272Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-27T11:43:34.272Z",
-     "text": "15% done"
-    },
-    {
-     "at": "2026-12-27T11:50:28.845Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T11:50:28.845Z",
-     "text": "40% done"
-    },
-    {
-     "at": "2026-12-27T12:02:01.390Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T12:02:01.390Z",
-     "text": "85% done"
-    },
-    {
-     "at": "2026-12-27T12:23:44.205Z",
      "text": "98% done"
     }
    ]
