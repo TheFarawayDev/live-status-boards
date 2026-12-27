@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T17:30:52.288Z",
+ "updated": "2026-12-27T17:31:24.564Z",
  "checkedTikTok": "2026-12-27T11:38:19.787Z",
  "statuses": {
   "working": "Being made",
@@ -26,22 +26,32 @@
    "title": "BMW M4",
    "kind": "car",
    "style": "Framed edit",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-12",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@jexr25"
    ],
-   "description": null,
-   "tags": [],
+   "description": "BMW M4 Competition, matte black. Requested by @jexr25. Flash warning. Footage: CALI_ MEDIA _ (Pexels), Mixkit. Photos: Jagjeet Dhuna, Luka Fernandes, Low Is, Alan Cordero, Ali Senan Koroglu (Pexels).",
+   "tags": [
+    "#bmw",
+    "#m4",
+    "#bmwm4",
+    "#cartok",
+    "#alightmotion"
+   ],
    "cover": null,
    "url": null,
    "views": null,
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-27T17:30:52.288Z",
+   "updated": "2026-12-27T17:31:24.564Z",
    "log": [
     {
      "at": "2026-12-27T11:38:04.198Z",
@@ -98,6 +108,10 @@
     {
      "at": "2026-12-27T17:30:52.288Z",
      "text": "98% done"
+    },
+    {
+     "at": "2026-12-27T17:31:24.564Z",
+     "text": "Moved to Waiting to post"
     }
    ]
   },
