@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T12:19:11.053Z",
+ "updated": "2026-12-27T12:23:44.482Z",
  "checkedTikTok": "2026-12-27T11:38:19.787Z",
  "statuses": {
   "working": "Being made",
@@ -111,8 +111,8 @@
    "kind": "truck",
    "style": "Headbop",
    "status": "working",
-   "stage": "building",
-   "progress": 45,
+   "stage": "rendering",
+   "progress": 50,
    "release": null,
    "requestedBy": [
     "@skvazims",
@@ -127,7 +127,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-27T11:55:04.829Z",
+   "updated": "2026-12-27T12:23:44.482Z",
    "log": [
     {
      "at": "2026-12-26T19:51:52.706Z",
@@ -156,6 +156,14 @@
     {
      "at": "2026-12-27T11:55:04.829Z",
      "text": "45% done"
+    },
+    {
+     "at": "2026-12-27T12:23:44.482Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-27T12:23:44.482Z",
+     "text": "50% done"
     }
    ]
   },
@@ -165,8 +173,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "rendering",
-   "progress": 40,
+   "stage": "checking",
+   "progress": 80,
    "release": null,
    "requestedBy": [
     "@user9265751446191",
@@ -181,7 +189,7 @@
    "note": "2 people asked",
    "file": null,
    "check": null,
-   "updated": "2026-12-27T12:06:40.465Z",
+   "updated": "2026-12-27T12:23:44.353Z",
    "log": [
     {
      "at": "2026-12-27T11:38:27.787Z",
@@ -210,6 +218,14 @@
     {
      "at": "2026-12-27T12:06:40.465Z",
      "text": "40% done"
+    },
+    {
+     "at": "2026-12-27T12:23:44.353Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T12:23:44.353Z",
+     "text": "80% done"
     }
    ]
   },
@@ -287,7 +303,7 @@
    "style": "Headbop",
    "status": "working",
    "stage": "checking",
-   "progress": 85,
+   "progress": 98,
    "release": null,
    "requestedBy": [
     "@_gost228_",
@@ -303,7 +319,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-27T12:02:01.390Z",
+   "updated": "2026-12-27T12:23:44.205Z",
    "log": [
     {
      "at": "2026-12-27T11:38:22.001Z",
@@ -340,6 +356,10 @@
     {
      "at": "2026-12-27T12:02:01.390Z",
      "text": "85% done"
+    },
+    {
+     "at": "2026-12-27T12:23:44.205Z",
+     "text": "98% done"
     }
    ]
   },
