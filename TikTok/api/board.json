@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T07:16:12.838Z",
+ "updated": "2026-12-27T11:26:23.976Z",
  "checkedTikTok": "2026-12-27T05:01:19.117Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,82 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-su-152",
+   "title": "SU-152",
+   "kind": "tank",
+   "style": "Ink comic edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@sans_rus1"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T11:26:23.976Z",
+   "log": [
+    {
+     "at": "2026-12-27T11:26:23.976Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T11:26:23.976Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T11:26:23.976Z",
+     "text": "5% done"
+    }
+   ]
+  },
+  {
+   "id": "four-cars-slide-edit",
+   "title": "Supra, RX-7, LFA and 765LT",
+   "kind": "car",
+   "style": "Slide-in edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@_gost228_,@hollybwrry,@fearsome_.tornado,@a13xc1aimz"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T11:26:23.922Z",
+   "log": [
+    {
+     "at": "2026-12-27T11:26:23.922Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-27T11:26:23.922Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T11:26:23.922Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T11:26:23.922Z",
+     "text": "5% done"
+    }
+   ]
+  },
   {
    "id": "bmw-z3-ink-edit",
    "title": "BMW Z3 on the coast road",
@@ -7537,29 +7613,6 @@
    "file": null,
    "check": null,
    "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "req-su-152",
-   "title": "SU-152",
-   "kind": "tank",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@sans_rus1"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T15:50:22.000Z",
    "log": []
   },
   {
