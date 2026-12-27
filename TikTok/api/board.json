@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T16:15:23.055Z",
+ "updated": "2026-12-27T16:24:26.763Z",
  "checkedTikTok": "2026-12-27T11:38:19.787Z",
  "statuses": {
   "working": "Being made",
@@ -178,8 +178,8 @@
    "kind": "tank",
    "style": "Ink comic edit",
    "status": "working",
-   "stage": "rendering",
-   "progress": 90,
+   "stage": "checking",
+   "progress": 95,
    "release": {
     "date": "2027-01-11",
     "label": null,
@@ -202,16 +202,8 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-27T16:15:23.055Z",
+   "updated": "2026-12-27T16:24:26.763Z",
    "log": [
-    {
-     "at": "2026-12-27T11:48:09.546Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T11:48:09.546Z",
-     "text": "65% done"
-    },
     {
      "at": "2026-12-27T12:13:33.665Z",
      "text": "70% done"
@@ -283,6 +275,14 @@
     {
      "at": "2026-12-27T16:15:23.055Z",
      "text": "90% done"
+    },
+    {
+     "at": "2026-12-27T16:24:26.763Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T16:24:26.763Z",
+     "text": "95% done"
     }
    ]
   },
