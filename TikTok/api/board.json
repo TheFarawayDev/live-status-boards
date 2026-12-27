@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T14:26:25.906Z",
+ "updated": "2026-12-27T14:27:10.665Z",
  "checkedTikTok": "2026-12-27T11:38:19.787Z",
  "statuses": {
   "working": "Being made",
@@ -26,9 +26,9 @@
    "title": "MBT-70",
    "kind": "tank",
    "style": "Ink comic edit",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
    "release": {
     "date": "2027-01-11",
     "label": null,
@@ -51,7 +51,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-27T13:03:23.143Z",
+   "updated": "2026-12-27T14:27:10.665Z",
    "log": [
     {
      "at": "2026-12-27T11:26:26.208Z",
@@ -116,6 +116,18 @@
     {
      "at": "2026-12-27T13:03:23.143Z",
      "text": "Moved to Waiting to post"
+    },
+    {
+     "at": "2026-12-27T14:27:10.665Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T14:27:10.665Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T14:27:10.665Z",
+     "text": "5% done"
     }
    ]
   },
