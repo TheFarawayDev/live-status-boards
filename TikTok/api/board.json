@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T15:51:32.448Z",
+ "updated": "2026-12-27T15:52:14.541Z",
  "checkedTikTok": "2026-12-27T11:38:19.787Z",
  "statuses": {
   "working": "Being made",
@@ -26,9 +26,9 @@
    "title": "Supra, RX-7, LFA and 765LT",
    "kind": "car",
    "style": "Slide-in edit",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
+   "status": "ready",
+   "stage": null,
+   "progress": null,
    "release": {
     "date": "2027-01-12",
     "label": null,
@@ -37,7 +37,7 @@
    "requestedBy": [
     "@_gost228_,@hollybwrry,@fearsome_.tornado,@a13xc1aimz"
    ],
-   "description": "Which one are you taking? Supra, RX-7, 765LT or LFA Requested by @_gost228_ @hollybwrry @fearsome_.tornado @a13xc1aimz. Photos: egeardaphotos, Hensan Aranha, Raimundo Campbell (Pexels).",
+   "description": "Which one are you taking? Supra, RX-7, 765LT or LFA. Requested by @_gost228_ @hollybwrry @fearsome_.tornado @a13xc1aimz. Photos: egeardaphotos, Hensan Aranha, Raimundo Campbell (Pexels).",
    "tags": [
     "#supra",
     "#rx7",
@@ -51,12 +51,8 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-27T15:51:32.448Z",
+   "updated": "2026-12-27T15:52:14.541Z",
    "log": [
-    {
-     "at": "2026-12-27T14:38:35.459Z",
-     "text": "80% done"
-    },
     {
      "at": "2026-12-27T14:40:53.337Z",
      "text": "Stage: rendering"
@@ -132,6 +128,10 @@
     {
      "at": "2026-12-27T15:51:32.448Z",
      "text": "98% done"
+    },
+    {
+     "at": "2026-12-27T15:52:14.541Z",
+     "text": "Moved to Waiting to post"
     }
    ]
   },
