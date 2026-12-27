@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T16:31:22.476Z",
+ "updated": "2026-12-27T16:31:49.468Z",
  "checkedTikTok": "2026-12-27T11:38:19.787Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,120 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-mbt-70",
+   "title": "MBT-70",
+   "kind": "tank",
+   "style": "Ink comic edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-11",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@zoomdeeee_"
+   ],
+   "description": "MBT-70, the tank they canceled in 1971. Requested by @zoomdeeee_. Flash warning.",
+   "tags": [
+    "#mbt70",
+    "#tank",
+    "#coldwar",
+    "#tanktok",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T16:31:49.468Z",
+   "log": [
+    {
+     "at": "2026-12-27T12:58:24.899Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T12:58:24.899Z",
+     "text": "92% done"
+    },
+    {
+     "at": "2026-12-27T13:00:42.301Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-27T13:03:23.143Z",
+     "text": "Moved to Waiting to post"
+    },
+    {
+     "at": "2026-12-27T14:27:10.665Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T14:27:10.665Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T14:27:10.665Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-27T14:36:18.020Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-27T14:36:18.020Z",
+     "text": "15% done"
+    },
+    {
+     "at": "2026-12-27T14:43:11.000Z",
+     "text": "28% done"
+    },
+    {
+     "at": "2026-12-27T14:50:00.823Z",
+     "text": "40% done"
+    },
+    {
+     "at": "2026-12-27T15:00:05.914Z",
+     "text": "42% done"
+    },
+    {
+     "at": "2026-12-27T15:06:53.880Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-27T15:06:53.880Z",
+     "text": "50% done"
+    },
+    {
+     "at": "2026-12-27T15:24:12.547Z",
+     "text": "60% done"
+    },
+    {
+     "at": "2026-12-27T16:15:23.055Z",
+     "text": "90% done"
+    },
+    {
+     "at": "2026-12-27T16:24:26.763Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T16:24:26.763Z",
+     "text": "95% done"
+    },
+    {
+     "at": "2026-12-27T16:31:22.476Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-27T16:31:49.468Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-su-57",
    "title": "Su-57",
@@ -177,120 +291,6 @@
     {
      "at": "2026-12-27T15:52:14.541Z",
      "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "req-mbt-70",
-   "title": "MBT-70",
-   "kind": "tank",
-   "style": "Ink comic edit",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": {
-    "date": "2027-01-11",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@zoomdeeee_"
-   ],
-   "description": "MBT-70, the tank that could kneel. 28 inches off the ground to 4 Requested by @zoomdeeee_. Flash warning.",
-   "tags": [
-    "#mbt70",
-    "#tank",
-    "#coldwar",
-    "#tanktok",
-    "#alightmotion"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T16:31:22.476Z",
-   "log": [
-    {
-     "at": "2026-12-27T12:53:48.224Z",
-     "text": "78% done"
-    },
-    {
-     "at": "2026-12-27T12:58:24.899Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T12:58:24.899Z",
-     "text": "92% done"
-    },
-    {
-     "at": "2026-12-27T13:00:42.301Z",
-     "text": "98% done"
-    },
-    {
-     "at": "2026-12-27T13:03:23.143Z",
-     "text": "Moved to Waiting to post"
-    },
-    {
-     "at": "2026-12-27T14:27:10.665Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-27T14:27:10.665Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-27T14:27:10.665Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-27T14:36:18.020Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-27T14:36:18.020Z",
-     "text": "15% done"
-    },
-    {
-     "at": "2026-12-27T14:43:11.000Z",
-     "text": "28% done"
-    },
-    {
-     "at": "2026-12-27T14:50:00.823Z",
-     "text": "40% done"
-    },
-    {
-     "at": "2026-12-27T15:00:05.914Z",
-     "text": "42% done"
-    },
-    {
-     "at": "2026-12-27T15:06:53.880Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T15:06:53.880Z",
-     "text": "50% done"
-    },
-    {
-     "at": "2026-12-27T15:24:12.547Z",
-     "text": "60% done"
-    },
-    {
-     "at": "2026-12-27T16:15:23.055Z",
-     "text": "90% done"
-    },
-    {
-     "at": "2026-12-27T16:24:26.763Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T16:24:26.763Z",
-     "text": "95% done"
-    },
-    {
-     "at": "2026-12-27T16:31:22.476Z",
-     "text": "98% done"
     }
    ]
   },
