@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T07:15:46.206Z",
+ "updated": "2026-12-27T07:16:07.846Z",
  "checkedTikTok": "2026-12-27T05:01:19.117Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,120 @@
   "done"
  ],
  "items": [
+  {
+   "id": "bmw-z3-ink-edit",
+   "title": "BMW Z3 on the coast road",
+   "kind": "car",
+   "style": "Colored ink edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-10",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@redminote15pro5g1"
+   ],
+   "description": "BMW Z3 on the coast road, one last stop for the sunset 🌅 For @redminote15pro5g1 and his dad.",
+   "tags": [
+    "#bmw",
+    "#z3",
+    "#bmwz3",
+    "#cartok",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T07:16:07.846Z",
+   "log": [
+    {
+     "at": "2026-12-27T06:21:45.296Z",
+     "text": "45% done"
+    },
+    {
+     "at": "2026-12-27T06:24:02.646Z",
+     "text": "58% done"
+    },
+    {
+     "at": "2026-12-27T06:26:20.057Z",
+     "text": "72% done"
+    },
+    {
+     "at": "2026-12-27T06:30:52.908Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-27T06:30:52.908Z",
+     "text": "77% done"
+    },
+    {
+     "at": "2026-12-27T06:33:11.273Z",
+     "text": "79% done"
+    },
+    {
+     "at": "2026-12-27T06:36:53.627Z",
+     "text": "80% done"
+    },
+    {
+     "at": "2026-12-27T06:39:11.183Z",
+     "text": "81% done"
+    },
+    {
+     "at": "2026-12-27T06:41:28.676Z",
+     "text": "83% done"
+    },
+    {
+     "at": "2026-12-27T06:43:46.393Z",
+     "text": "85% done"
+    },
+    {
+     "at": "2026-12-27T06:48:19.900Z",
+     "text": "81% done"
+    },
+    {
+     "at": "2026-12-27T06:50:38.001Z",
+     "text": "84% done"
+    },
+    {
+     "at": "2026-12-27T06:55:14.641Z",
+     "text": "87% done"
+    },
+    {
+     "at": "2026-12-27T06:59:47.791Z",
+     "text": "89% done"
+    },
+    {
+     "at": "2026-12-27T07:02:05.814Z",
+     "text": "92% done"
+    },
+    {
+     "at": "2026-12-27T07:06:38.998Z",
+     "text": "93% done"
+    },
+    {
+     "at": "2026-12-27T07:08:56.584Z",
+     "text": "95% done"
+    },
+    {
+     "at": "2026-12-27T07:15:46.206Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T07:15:46.206Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-27T07:16:07.846Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-2026-tesla-model-s-red",
    "title": "2026 Tesla Model S, red",
@@ -194,110 +308,6 @@
     {
      "at": "2026-12-27T06:34:33.413Z",
      "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "bmw-z3-ink-edit",
-   "title": "BMW Z3 on the coast road",
-   "kind": "car",
-   "style": "Colored ink edit",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@redminote15pro5g1"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T07:15:46.206Z",
-   "log": [
-    {
-     "at": "2026-12-27T06:14:52.168Z",
-     "text": "20% done"
-    },
-    {
-     "at": "2026-12-27T06:21:45.296Z",
-     "text": "45% done"
-    },
-    {
-     "at": "2026-12-27T06:24:02.646Z",
-     "text": "58% done"
-    },
-    {
-     "at": "2026-12-27T06:26:20.057Z",
-     "text": "72% done"
-    },
-    {
-     "at": "2026-12-27T06:30:52.908Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T06:30:52.908Z",
-     "text": "77% done"
-    },
-    {
-     "at": "2026-12-27T06:33:11.273Z",
-     "text": "79% done"
-    },
-    {
-     "at": "2026-12-27T06:36:53.627Z",
-     "text": "80% done"
-    },
-    {
-     "at": "2026-12-27T06:39:11.183Z",
-     "text": "81% done"
-    },
-    {
-     "at": "2026-12-27T06:41:28.676Z",
-     "text": "83% done"
-    },
-    {
-     "at": "2026-12-27T06:43:46.393Z",
-     "text": "85% done"
-    },
-    {
-     "at": "2026-12-27T06:48:19.900Z",
-     "text": "81% done"
-    },
-    {
-     "at": "2026-12-27T06:50:38.001Z",
-     "text": "84% done"
-    },
-    {
-     "at": "2026-12-27T06:55:14.641Z",
-     "text": "87% done"
-    },
-    {
-     "at": "2026-12-27T06:59:47.791Z",
-     "text": "89% done"
-    },
-    {
-     "at": "2026-12-27T07:02:05.814Z",
-     "text": "92% done"
-    },
-    {
-     "at": "2026-12-27T07:06:38.998Z",
-     "text": "93% done"
-    },
-    {
-     "at": "2026-12-27T07:08:56.584Z",
-     "text": "95% done"
-    },
-    {
-     "at": "2026-12-27T07:15:46.206Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T07:15:46.206Z",
-     "text": "98% done"
     }
    ]
   },
