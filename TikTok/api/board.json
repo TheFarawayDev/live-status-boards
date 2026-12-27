@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T06:33:11.273Z",
+ "updated": "2026-12-27T06:34:33.413Z",
  "checkedTikTok": "2026-12-27T05:01:19.117Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,100 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-bmw-z3",
+   "title": "BMW Z3",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-10",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@redminote15pro5g1"
+   ],
+   "description": "BMW Z3 headbop, roof down at golden hour 🌅 Made for @redminote15pro5g1 and his dad. Green screen at the end.",
+   "tags": [
+    "#bmw",
+    "#z3",
+    "#bmwz3",
+    "#cartok",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T06:34:33.413Z",
+   "log": [
+    {
+     "at": "2026-12-27T06:00:54.026Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T06:00:54.026Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T06:00:54.026Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-27T06:10:12.703Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-27T06:10:12.703Z",
+     "text": "25% done"
+    },
+    {
+     "at": "2026-12-27T06:12:34.050Z",
+     "text": "45% done"
+    },
+    {
+     "at": "2026-12-27T06:14:52.037Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-27T06:14:52.037Z",
+     "text": "55% done"
+    },
+    {
+     "at": "2026-12-27T06:17:09.717Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T06:17:09.717Z",
+     "text": "80% done"
+    },
+    {
+     "at": "2026-12-27T06:19:27.554Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-27T06:19:27.554Z",
+     "text": "88% done"
+    },
+    {
+     "at": "2026-12-27T06:24:02.618Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T06:24:02.618Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-27T06:34:33.413Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-2026-tesla-model-s-red",
    "title": "2026 Tesla Model S, red",
@@ -85,86 +179,6 @@
     },
     {
      "at": "2026-12-27T06:17:09.749Z",
-     "text": "98% done"
-    }
-   ]
-  },
-  {
-   "id": "req-bmw-z3",
-   "title": "BMW Z3",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@redminote15pro5g1"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T06:24:02.618Z",
-   "log": [
-    {
-     "at": "2026-12-27T06:00:54.026Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-27T06:00:54.026Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-27T06:00:54.026Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-27T06:10:12.703Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-27T06:10:12.703Z",
-     "text": "25% done"
-    },
-    {
-     "at": "2026-12-27T06:12:34.050Z",
-     "text": "45% done"
-    },
-    {
-     "at": "2026-12-27T06:14:52.037Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T06:14:52.037Z",
-     "text": "55% done"
-    },
-    {
-     "at": "2026-12-27T06:17:09.717Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T06:17:09.717Z",
-     "text": "80% done"
-    },
-    {
-     "at": "2026-12-27T06:19:27.554Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T06:19:27.554Z",
-     "text": "88% done"
-    },
-    {
-     "at": "2026-12-27T06:24:02.618Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T06:24:02.618Z",
      "text": "98% done"
     }
    ]
