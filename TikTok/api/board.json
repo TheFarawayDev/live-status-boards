@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-26T21:35:11.200Z",
+ "updated": "2026-12-27T04:24:59.036Z",
  "checkedTikTok": "2026-12-26T19:51:54.874Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,300 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-toyota-mark-ii",
+   "title": "Toyota Mark II",
+   "kind": "car",
+   "style": "3D hologram edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": {
+    "date": "2027-01-09",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@user9966538635761",
+    "@kyokuhin_rafshan"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "2 people asked",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T04:24:59.036Z",
+   "log": [
+    {
+     "at": "2026-12-27T04:24:59.036Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T04:24:59.036Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T04:24:59.036Z",
+     "text": "5% done"
+    }
+   ],
+   "undated": false
+  },
+  {
+   "id": "req-puma",
+   "title": "Puma IFV",
+   "kind": "tank",
+   "style": "Black and white cut-out edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": {
+    "date": "2027-01-08",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@hsv_models",
+    "@l_am_tungtung2"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "2 people asked",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T04:24:59.006Z",
+   "log": [
+    {
+     "at": "2026-12-27T04:24:59.006Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T04:24:59.006Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T04:24:59.006Z",
+     "text": "5% done"
+    }
+   ],
+   "undated": false
+  },
+  {
+   "id": "req-c1-ariete-headbop",
+   "title": "C1 Ariete",
+   "kind": "tank",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": {
+    "date": "2027-01-08",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@ssanki12",
+    "@nabhani.bhani"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "2 people asked",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T04:24:58.978Z",
+   "log": [
+    {
+     "at": "2026-12-27T04:24:58.951Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T04:24:58.951Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T04:24:58.951Z",
+     "text": "5% done"
+    }
+   ],
+   "undated": false
+  },
+  {
+   "id": "req-bmw-e60",
+   "title": "BMW E60",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": {
+    "date": "2027-01-08",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@scxvesxs",
+    "@user2569661266590"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "2 people asked",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T04:24:58.922Z",
+   "log": [
+    {
+     "at": "2026-12-27T04:24:58.922Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T04:24:58.922Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T04:24:58.922Z",
+     "text": "5% done"
+    }
+   ],
+   "undated": false
+  },
+  {
+   "id": "req-yellow-c6-corvette",
+   "title": "Yellow 2006 Corvette C6",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": {
+    "date": "2027-01-08",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@nader_chaser0",
+    "@mina135668"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T04:24:58.893Z",
+   "log": [
+    {
+     "at": "2026-12-27T04:24:58.893Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T04:24:58.893Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T04:24:58.893Z",
+     "text": "5% done"
+    }
+   ],
+   "undated": false
+  },
+  {
+   "id": "req-ford-f-150-raptor",
+   "title": "Ford F-150 Raptor",
+   "kind": "truck",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": {
+    "date": "2027-01-08",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@gbuk_tn_md11",
+    "@rai_kkk.5"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T04:24:58.861Z",
+   "log": [
+    {
+     "at": "2026-12-27T04:24:58.861Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T04:24:58.861Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T04:24:58.861Z",
+     "text": "5% done"
+    }
+   ],
+   "undated": false
+  },
+  {
+   "id": "req-ford-crown-victoria",
+   "title": "Ford Crown Victoria",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": {
+    "date": "2027-01-08",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@logan.doodinsmert",
+    "@sorryforthewin"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T04:24:58.819Z",
+   "log": [
+    {
+     "at": "2026-12-27T04:24:58.819Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T04:24:58.819Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T04:24:58.819Z",
+     "text": "5% done"
+    }
+   ],
+   "undated": false
+  },
   {
    "id": "req-m4-calliope",
    "title": "M4 Calliope",
@@ -4812,54 +5106,6 @@
    "log": []
   },
   {
-   "id": "req-puma",
-   "title": "Puma IFV",
-   "kind": "tank",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@hsv_models",
-    "@l_am_tungtung2"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "2 people asked",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-25T22:58:00-05:00",
-   "log": []
-  },
-  {
-   "id": "req-c1-ariete-headbop",
-   "title": "C1 Ariete headbop",
-   "kind": "tank",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@ssanki12",
-    "@nabhani.bhani"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "2 people asked",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T15:50:22.000Z",
-   "log": []
-  },
-  {
    "id": "req-t-62a",
    "title": "T-62A",
    "kind": "tank",
@@ -4932,54 +5178,6 @@
    "log": []
   },
   {
-   "id": "req-bmw-e60",
-   "title": "BMW E60",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@scxvesxs",
-    "@user2569661266590"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "2 people asked",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T15:50:22.000Z",
-   "log": []
-  },
-  {
-   "id": "req-toyota-mark-ii",
-   "title": "Toyota Mark II",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@user9966538635761",
-    "@kyokuhin_rafshan"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "2 people asked",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T15:50:22.000Z",
-   "log": []
-  },
-  {
    "id": "req-2012-toyota-tundra",
    "title": "2012 Toyota Tundra",
    "kind": "truck",
@@ -5025,78 +5223,6 @@
    "file": null,
    "check": null,
    "updated": "2026-12-26T19:51:53.530Z",
-   "log": []
-  },
-  {
-   "id": "req-yellow-c6-corvette",
-   "title": "Yellow 2006 Corvette C6",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@nader_chaser0",
-    "@mina135668"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T19:51:53.558Z",
-   "log": []
-  },
-  {
-   "id": "req-ford-f-150-raptor",
-   "title": "Ford F-150 Raptor",
-   "kind": "truck",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@gbuk_tn_md11",
-    "@rai_kkk.5"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T19:51:53.440Z",
-   "log": []
-  },
-  {
-   "id": "req-ford-crown-victoria",
-   "title": "Ford Crown Victoria",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@logan.doodinsmert",
-    "@sorryforthewin"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T19:51:53.379Z",
    "log": []
   },
   {
