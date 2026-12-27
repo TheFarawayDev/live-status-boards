@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T12:15:54.183Z",
+ "updated": "2026-12-27T12:19:11.053Z",
  "checkedTikTok": "2026-12-27T11:38:19.787Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,90 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-lada-granta-vaz-2190",
+   "title": "Lada Granta",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-10",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@kamilow_105",
+    "@saporo9550",
+    "@almasovski_swift"
+   ],
+   "description": "Lada Granta headbop, 87 hp and still jumping 🌻 Requested by @kamilow_105 @saporo9550 @almasovski_swift. Green screen at the end.",
+   "tags": [
+    "#lada",
+    "#granta",
+    "#ladagranta",
+    "#cartok",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T12:19:11.053Z",
+   "log": [
+    {
+     "at": "2026-12-26T19:51:53.164Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-27T11:38:25.812Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T11:38:25.812Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T11:38:25.812Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-27T11:45:51.931Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-27T11:45:51.931Z",
+     "text": "15% done"
+    },
+    {
+     "at": "2026-12-27T11:48:09.742Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-27T11:48:09.742Z",
+     "text": "40% done"
+    },
+    {
+     "at": "2026-12-27T11:57:22.630Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T11:57:22.630Z",
+     "text": "80% done"
+    },
+    {
+     "at": "2026-12-27T12:15:54.183Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-27T12:19:11.053Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-toyota-hilux",
    "title": "Toyota Hilux",
@@ -126,76 +210,6 @@
     {
      "at": "2026-12-27T12:06:40.465Z",
      "text": "40% done"
-    }
-   ]
-  },
-  {
-   "id": "req-lada-granta-vaz-2190",
-   "title": "Lada Granta VAZ-2190",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@kamilow_105",
-    "@saporo9550",
-    "@almasovski_swift"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T12:15:54.183Z",
-   "log": [
-    {
-     "at": "2026-12-26T19:51:53.164Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-27T11:38:25.812Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-27T11:38:25.812Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-27T11:38:25.812Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-27T11:45:51.931Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-27T11:45:51.931Z",
-     "text": "15% done"
-    },
-    {
-     "at": "2026-12-27T11:48:09.742Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T11:48:09.742Z",
-     "text": "40% done"
-    },
-    {
-     "at": "2026-12-27T11:57:22.630Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T11:57:22.630Z",
-     "text": "80% done"
-    },
-    {
-     "at": "2026-12-27T12:15:54.183Z",
-     "text": "98% done"
     }
    ]
   },
