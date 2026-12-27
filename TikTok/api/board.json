@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T14:54:33.439Z",
+ "updated": "2026-12-27T14:55:21.889Z",
  "checkedTikTok": "2026-12-27T11:38:19.787Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,120 @@
   "done"
  ],
  "items": [
+  {
+   "id": "four-cars-slide-edit",
+   "title": "Supra, RX-7, LFA and 765LT",
+   "kind": "car",
+   "style": "Slide-in edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-12",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@_gost228_,@hollybwrry,@fearsome_.tornado,@a13xc1aimz"
+   ],
+   "description": "Which one are you taking? Supra, RX-7, 765LT or LFA 🔑 Requested by @_gost228_ @hollybwrry @fearsome_.tornado @a13xc1aimz. Photos: egeardaphotos, Hensan Aranha, Raimundo Campbell (Pexels).",
+   "tags": [
+    "#supra",
+    "#rx7",
+    "#mclaren",
+    "#lexuslfa",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T14:55:21.889Z",
+   "log": [
+    {
+     "at": "2026-12-27T11:26:23.922Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-27T11:26:23.922Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T11:26:23.922Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T11:26:23.922Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-27T11:37:50.381Z",
+     "text": "3% done"
+    },
+    {
+     "at": "2026-12-27T13:03:25.193Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-27T14:19:33.475Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-27T14:19:33.475Z",
+     "text": "8% done"
+    },
+    {
+     "at": "2026-12-27T14:21:50.871Z",
+     "text": "12% done"
+    },
+    {
+     "at": "2026-12-27T14:24:08.546Z",
+     "text": "18% done"
+    },
+    {
+     "at": "2026-12-27T14:26:25.906Z",
+     "text": "25% done"
+    },
+    {
+     "at": "2026-12-27T14:34:00.584Z",
+     "text": "45% done"
+    },
+    {
+     "at": "2026-12-27T14:36:18.059Z",
+     "text": "70% done"
+    },
+    {
+     "at": "2026-12-27T14:38:35.459Z",
+     "text": "80% done"
+    },
+    {
+     "at": "2026-12-27T14:40:53.337Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-27T14:40:53.337Z",
+     "text": "85% done"
+    },
+    {
+     "at": "2026-12-27T14:50:00.895Z",
+     "text": "96% done"
+    },
+    {
+     "at": "2026-12-27T14:54:33.439Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T14:54:33.439Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-27T14:55:21.889Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-mbt-70",
    "title": "MBT-70",
@@ -633,106 +747,6 @@
     {
      "at": "2026-12-27T12:19:11.053Z",
      "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "four-cars-slide-edit",
-   "title": "Supra, RX-7, LFA and 765LT",
-   "kind": "car",
-   "style": "Slide-in edit",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@_gost228_,@hollybwrry,@fearsome_.tornado,@a13xc1aimz"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T14:54:33.439Z",
-   "log": [
-    {
-     "at": "2026-12-27T11:26:23.922Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-27T11:26:23.922Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-27T11:26:23.922Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-27T11:26:23.922Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-27T11:37:50.381Z",
-     "text": "3% done"
-    },
-    {
-     "at": "2026-12-27T13:03:25.193Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-27T14:19:33.475Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-27T14:19:33.475Z",
-     "text": "8% done"
-    },
-    {
-     "at": "2026-12-27T14:21:50.871Z",
-     "text": "12% done"
-    },
-    {
-     "at": "2026-12-27T14:24:08.546Z",
-     "text": "18% done"
-    },
-    {
-     "at": "2026-12-27T14:26:25.906Z",
-     "text": "25% done"
-    },
-    {
-     "at": "2026-12-27T14:34:00.584Z",
-     "text": "45% done"
-    },
-    {
-     "at": "2026-12-27T14:36:18.059Z",
-     "text": "70% done"
-    },
-    {
-     "at": "2026-12-27T14:38:35.459Z",
-     "text": "80% done"
-    },
-    {
-     "at": "2026-12-27T14:40:53.337Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T14:40:53.337Z",
-     "text": "85% done"
-    },
-    {
-     "at": "2026-12-27T14:50:00.895Z",
-     "text": "96% done"
-    },
-    {
-     "at": "2026-12-27T14:54:33.439Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T14:54:33.439Z",
-     "text": "98% done"
     }
    ]
   },
