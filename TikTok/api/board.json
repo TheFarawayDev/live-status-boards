@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T06:00:54.026Z",
+ "updated": "2026-12-27T06:00:58.281Z",
  "checkedTikTok": "2026-12-27T05:01:19.117Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,46 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-2026-tesla-model-s-red",
+   "title": "2026 Tesla Model S, red",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@lucassmi7"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-27T06:00:58.281Z",
+   "log": [
+    {
+     "at": "2026-12-27T05:01:13.965Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-27T06:00:58.281Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T06:00:58.281Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T06:00:58.281Z",
+     "text": "5% done"
+    }
+   ]
+  },
   {
    "id": "req-bmw-z3",
    "title": "BMW Z3",
@@ -10195,34 +10235,6 @@
    "log": [
     {
      "at": "2026-12-27T05:01:13.874Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-2026-tesla-model-s-red",
-   "title": "2026 Tesla Model S, red",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@lucassmi7"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T05:01:13.965Z",
-   "log": [
-    {
-     "at": "2026-12-27T05:01:13.965Z",
      "text": "Added to the board"
     }
    ]
