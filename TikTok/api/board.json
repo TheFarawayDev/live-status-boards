@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T05:25:29.619Z",
+ "updated": "2026-12-27T05:28:32.624Z",
  "checkedTikTok": "2026-12-27T05:01:19.117Z",
  "statuses": {
   "working": "Being made",
@@ -949,7 +949,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-27T04:53:40.120Z",
+   "updated": "2026-12-27T05:28:32.489Z",
    "log": [
     {
      "at": "2026-12-27T04:24:58.893Z",
@@ -1160,8 +1160,8 @@
    "kind": "tank",
    "style": "Black and white cut-out edit",
    "status": "working",
-   "stage": "rendering",
-   "progress": 80,
+   "stage": "checking",
+   "progress": 92,
    "release": {
     "date": "2027-01-09",
     "label": null,
@@ -1179,7 +1179,7 @@
    "note": "2 people asked",
    "file": null,
    "check": null,
-   "updated": "2026-12-27T05:25:29.416Z",
+   "updated": "2026-12-27T05:28:32.624Z",
    "log": [
     {
      "at": "2026-12-27T04:24:59.006Z",
@@ -1220,6 +1220,14 @@
     {
      "at": "2026-12-27T05:25:29.416Z",
      "text": "80% done"
+    },
+    {
+     "at": "2026-12-27T05:28:32.624Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T05:28:32.624Z",
+     "text": "92% done"
     }
    ],
    "undated": false
@@ -1230,8 +1238,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "rendering",
-   "progress": 88,
+   "stage": "checking",
+   "progress": 92,
    "release": {
     "date": "2027-01-08",
     "label": null,
@@ -1250,7 +1258,7 @@
    "note": "2 people asked",
    "file": null,
    "check": null,
-   "updated": "2026-12-27T05:25:29.332Z",
+   "updated": "2026-12-27T05:28:32.555Z",
    "log": [
     {
      "at": "2026-12-27T04:24:58.922Z",
@@ -1291,6 +1299,14 @@
     {
      "at": "2026-12-27T05:03:44.334Z",
      "text": "88% done"
+    },
+    {
+     "at": "2026-12-27T05:28:32.555Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T05:28:32.555Z",
+     "text": "92% done"
     }
    ],
    "undated": false
