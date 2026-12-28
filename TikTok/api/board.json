@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-28T11:49:47.487Z",
+ "updated": "2026-12-28T11:52:05.148Z",
  "checkedTikTok": "2026-12-28T11:14:57.117Z",
  "statuses": {
   "working": "Being made",
@@ -178,7 +178,7 @@
    "style": "Headbop",
    "status": "working",
    "stage": "checking",
-   "progress": 85,
+   "progress": 98,
    "release": null,
    "requestedBy": [
     "@rifoxtwagen",
@@ -193,7 +193,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-28T11:49:05.208Z",
+   "updated": "2026-12-28T11:52:05.148Z",
    "log": [
     {
      "at": "2026-12-28T11:23:46.999Z",
@@ -238,6 +238,10 @@
     {
      "at": "2026-12-28T11:49:05.208Z",
      "text": "85% done"
+    },
+    {
+     "at": "2026-12-28T11:52:05.148Z",
+     "text": "98% done"
     }
    ]
   },
@@ -248,7 +252,7 @@
    "style": "Headbop",
    "status": "working",
    "stage": "checking",
-   "progress": 85,
+   "progress": 98,
    "release": null,
    "requestedBy": [
     "@1227_040",
@@ -264,7 +268,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-28T11:42:13.961Z",
+   "updated": "2026-12-28T11:52:05.106Z",
    "log": [
     {
      "at": "2026-12-28T11:23:46.966Z",
@@ -309,6 +313,10 @@
     {
      "at": "2026-12-28T11:42:13.961Z",
      "text": "85% done"
+    },
+    {
+     "at": "2026-12-28T11:52:05.106Z",
+     "text": "98% done"
     }
    ]
   },
