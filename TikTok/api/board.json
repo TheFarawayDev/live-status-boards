@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-28T11:57:03.443Z",
+ "updated": "2026-12-28T11:57:18.977Z",
  "checkedTikTok": "2026-12-28T11:14:57.117Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,98 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-is-2",
+   "title": "IS-2",
+   "kind": "tank",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-13",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@mikhail242015",
+    "@kaisen3.wtm",
+    "@triman_u"
+   ],
+   "description": "IS-2 heavy tank headbop. 46 tons, 122 mm gun, only 28 rounds on board. Requested by @mikhail242015 @kaisen3.wtm @triman_u. Green screen at the end, free to use. Inspired by @mapix30. Flash warning.",
+   "tags": [
+    "#is2",
+    "#tank",
+    "#ww2",
+    "#headbop",
+    "#greenscreen"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "Coming in January",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-28T11:57:18.977Z",
+   "log": [
+    {
+     "at": "2026-12-27T05:01:15.353Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-28T11:23:47.032Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-28T11:23:47.032Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T11:23:47.032Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-28T11:26:09.905Z",
+     "text": "2% done"
+    },
+    {
+     "at": "2026-12-28T11:30:44.633Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-28T11:30:44.633Z",
+     "text": "10% done"
+    },
+    {
+     "at": "2026-12-28T11:35:20.281Z",
+     "text": "35% done"
+    },
+    {
+     "at": "2026-12-28T11:37:38.384Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-28T11:37:38.384Z",
+     "text": "50% done"
+    },
+    {
+     "at": "2026-12-28T11:46:47.171Z",
+     "text": "70% done"
+    },
+    {
+     "at": "2026-12-28T11:57:03.443Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-28T11:57:03.443Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-28T11:57:18.977Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-toyota-yaris",
    "title": "Toyota Yaris",
@@ -275,84 +367,6 @@
     {
      "at": "2026-12-28T11:49:47.487Z",
      "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "req-is-2",
-   "title": "IS-2",
-   "kind": "tank",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@mikhail242015",
-    "@kaisen3.wtm",
-    "@triman_u"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Coming in January",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-28T11:57:03.443Z",
-   "log": [
-    {
-     "at": "2026-12-27T05:01:15.353Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-28T11:23:47.032Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-28T11:23:47.032Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-28T11:23:47.032Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-28T11:26:09.905Z",
-     "text": "2% done"
-    },
-    {
-     "at": "2026-12-28T11:30:44.633Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-28T11:30:44.633Z",
-     "text": "10% done"
-    },
-    {
-     "at": "2026-12-28T11:35:20.281Z",
-     "text": "35% done"
-    },
-    {
-     "at": "2026-12-28T11:37:38.384Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-28T11:37:38.384Z",
-     "text": "50% done"
-    },
-    {
-     "at": "2026-12-28T11:46:47.171Z",
-     "text": "70% done"
-    },
-    {
-     "at": "2026-12-28T11:57:03.443Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-28T11:57:03.443Z",
-     "text": "98% done"
     }
    ]
   },
