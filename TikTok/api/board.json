@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-28T21:02:49.085Z",
+ "updated": "2026-12-28T21:29:13.568Z",
  "checkedTikTok": "2026-12-28T20:03:07.983Z",
  "statuses": {
   "working": "Being made",
@@ -26,9 +26,9 @@
    "title": "Tu-160 White Swan",
    "kind": "aircraft",
    "style": "Dream sky edit",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
+   "status": "working",
+   "stage": "planned",
+   "progress": 10,
    "release": {
     "date": "2027-01-12",
     "label": null,
@@ -51,7 +51,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-28T21:02:47.350Z",
+   "updated": "2026-12-28T21:29:13.568Z",
    "log": [
     {
      "at": "2026-12-28T19:17:29.614Z",
@@ -116,6 +116,18 @@
     {
      "at": "2026-12-28T21:02:47.350Z",
      "text": "Moved to Waiting to post"
+    },
+    {
+     "at": "2026-12-28T21:29:13.568Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-28T21:29:13.568Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T21:29:13.568Z",
+     "text": "10% done"
     }
    ]
   },
