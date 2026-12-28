@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-28T11:28:27.189Z",
+ "updated": "2026-12-28T11:30:44.633Z",
  "checkedTikTok": "2026-12-28T11:14:57.117Z",
  "statuses": {
   "working": "Being made",
@@ -27,8 +27,8 @@
    "kind": "tank",
    "style": "Headbop",
    "status": "working",
-   "stage": "planned",
-   "progress": 2,
+   "stage": "building",
+   "progress": 10,
    "release": null,
    "requestedBy": [
     "@mikhail242015",
@@ -43,7 +43,7 @@
    "note": "Coming in January",
    "file": null,
    "check": null,
-   "updated": "2026-12-28T11:26:09.905Z",
+   "updated": "2026-12-28T11:30:44.633Z",
    "log": [
     {
      "at": "2026-12-27T05:01:15.353Z",
@@ -64,6 +64,14 @@
     {
      "at": "2026-12-28T11:26:09.905Z",
      "text": "2% done"
+    },
+    {
+     "at": "2026-12-28T11:30:44.633Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-28T11:30:44.633Z",
+     "text": "10% done"
     }
    ]
   },
@@ -74,7 +82,7 @@
    "style": "Headbop",
    "status": "working",
    "stage": "building",
-   "progress": 15,
+   "progress": 25,
    "release": null,
    "requestedBy": [
     "@rifoxtwagen",
@@ -89,7 +97,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-28T11:28:27.189Z",
+   "updated": "2026-12-28T11:30:44.599Z",
    "log": [
     {
      "at": "2026-12-28T11:23:46.999Z",
@@ -110,6 +118,10 @@
     {
      "at": "2026-12-28T11:28:27.189Z",
      "text": "15% done"
+    },
+    {
+     "at": "2026-12-28T11:30:44.599Z",
+     "text": "25% done"
     }
    ]
   },
@@ -119,8 +131,8 @@
    "kind": "truck",
    "style": "Headbop",
    "status": "working",
-   "stage": "planned",
-   "progress": 12,
+   "stage": "building",
+   "progress": 15,
    "release": null,
    "requestedBy": [
     "@1227_040",
@@ -136,7 +148,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-28T11:26:09.834Z",
+   "updated": "2026-12-28T11:30:44.564Z",
    "log": [
     {
      "at": "2026-12-28T11:23:46.966Z",
@@ -153,6 +165,14 @@
     {
      "at": "2026-12-28T11:26:09.834Z",
      "text": "12% done"
+    },
+    {
+     "at": "2026-12-28T11:30:44.564Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-28T11:30:44.564Z",
+     "text": "15% done"
     }
    ]
   },
