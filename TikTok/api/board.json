@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-28T11:52:05.148Z",
+ "updated": "2026-12-28T11:52:28.991Z",
  "checkedTikTok": "2026-12-28T11:14:57.117Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,95 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-2019-ford-ranger",
+   "title": "2019 Ford Ranger XLT",
+   "kind": "truck",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-13",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@1227_040",
+    "@yenifervillero8",
+    "@natsuki_dagoat1128",
+    "@frickencolton"
+   ],
+   "description": "2019 Ford Ranger XLT headbop, requested by @1227_040 @yenifervillero8 @natsuki_dagoat1128 @frickencolton. Green screen at the end, free to use. Inspired by @mapix30. Flash warning.",
+   "tags": [
+    "#fordranger",
+    "#ranger",
+    "#ford",
+    "#headbop",
+    "#greenscreen"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-28T11:52:28.991Z",
+   "log": [
+    {
+     "at": "2026-12-28T11:23:46.966Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-28T11:23:46.966Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T11:23:46.966Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-28T11:26:09.834Z",
+     "text": "12% done"
+    },
+    {
+     "at": "2026-12-28T11:30:44.564Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-28T11:30:44.564Z",
+     "text": "15% done"
+    },
+    {
+     "at": "2026-12-28T11:35:20.038Z",
+     "text": "42% done"
+    },
+    {
+     "at": "2026-12-28T11:37:38.130Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-28T11:37:38.130Z",
+     "text": "50% done"
+    },
+    {
+     "at": "2026-12-28T11:42:13.961Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-28T11:42:13.961Z",
+     "text": "85% done"
+    },
+    {
+     "at": "2026-12-28T11:52:05.106Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-28T11:52:28.991Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-mazda-3-sedan-blue",
    "title": "Mazda 3 sedan, blue",
@@ -241,81 +330,6 @@
     },
     {
      "at": "2026-12-28T11:52:05.148Z",
-     "text": "98% done"
-    }
-   ]
-  },
-  {
-   "id": "req-2019-ford-ranger",
-   "title": "2019 Ford Ranger",
-   "kind": "truck",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@1227_040",
-    "@yenifervillero8",
-    "@natsuki_dagoat1128",
-    "@frickencolton"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-28T11:52:05.106Z",
-   "log": [
-    {
-     "at": "2026-12-28T11:23:46.966Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-28T11:23:46.966Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-28T11:23:46.966Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-28T11:26:09.834Z",
-     "text": "12% done"
-    },
-    {
-     "at": "2026-12-28T11:30:44.564Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-28T11:30:44.564Z",
-     "text": "15% done"
-    },
-    {
-     "at": "2026-12-28T11:35:20.038Z",
-     "text": "42% done"
-    },
-    {
-     "at": "2026-12-28T11:37:38.130Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-28T11:37:38.130Z",
-     "text": "50% done"
-    },
-    {
-     "at": "2026-12-28T11:42:13.961Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-28T11:42:13.961Z",
-     "text": "85% done"
-    },
-    {
-     "at": "2026-12-28T11:52:05.106Z",
      "text": "98% done"
     }
    ]
