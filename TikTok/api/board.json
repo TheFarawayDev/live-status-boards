@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-28T17:45:52.778Z",
+ "updated": "2026-12-28T17:48:18.223Z",
  "checkedTikTok": "2026-12-28T11:14:57.117Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,121 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-humvee",
+   "title": "Humvee desert tape edit",
+   "kind": "truck",
+   "style": "VHS edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-13",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@not_f161",
+    "@blazewolf1170"
+   ],
+   "description": "Straight off the desert tape. Humvee. Requested by @not_f161 and @blazewolf1170. Audio from a clip by @shxkil_. Flash warning.",
+   "tags": [
+    "#humvee",
+    "#hmmwv",
+    "#military",
+    "#edit",
+    "#offroad"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-28T17:48:18.223Z",
+   "log": [
+    {
+     "at": "2026-12-28T16:53:04.373Z",
+     "text": "45% done"
+    },
+    {
+     "at": "2026-12-28T16:55:22.256Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-28T16:55:22.256Z",
+     "text": "70% done"
+    },
+    {
+     "at": "2026-12-28T17:04:26.786Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-28T17:04:26.786Z",
+     "text": "78% done"
+    },
+    {
+     "at": "2026-12-28T17:06:44.469Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-28T17:06:44.469Z",
+     "text": "85% done"
+    },
+    {
+     "at": "2026-12-28T17:13:32.827Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-28T17:13:32.827Z",
+     "text": "93% done"
+    },
+    {
+     "at": "2026-12-28T17:18:05.541Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-28T17:20:56.528Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T17:20:56.528Z",
+     "text": "10% done"
+    },
+    {
+     "at": "2026-12-28T17:36:44.423Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-28T17:36:44.423Z",
+     "text": "35% done"
+    },
+    {
+     "at": "2026-12-28T17:39:02.412Z",
+     "text": "65% done"
+    },
+    {
+     "at": "2026-12-28T17:41:19.944Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-28T17:41:19.944Z",
+     "text": "80% done"
+    },
+    {
+     "at": "2026-12-28T17:45:52.778Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-28T17:45:52.778Z",
+     "text": "93% done"
+    },
+    {
+     "at": "2026-12-28T17:48:18.223Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-t28-superheavy-tank",
    "title": "T28 superheavy tank",
@@ -112,111 +227,6 @@
     {
      "at": "2026-12-28T17:00:26.547Z",
      "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "req-humvee",
-   "title": "Humvee",
-   "kind": "truck",
-   "style": "VHS edit",
-   "status": "working",
-   "stage": "checking",
-   "progress": 93,
-   "release": null,
-   "requestedBy": [
-    "@not_f161",
-    "@blazewolf1170"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-28T17:45:52.778Z",
-   "log": [
-    {
-     "at": "2026-12-28T16:46:16.193Z",
-     "text": "30% done"
-    },
-    {
-     "at": "2026-12-28T16:53:04.373Z",
-     "text": "45% done"
-    },
-    {
-     "at": "2026-12-28T16:55:22.256Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-28T16:55:22.256Z",
-     "text": "70% done"
-    },
-    {
-     "at": "2026-12-28T17:04:26.786Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-28T17:04:26.786Z",
-     "text": "78% done"
-    },
-    {
-     "at": "2026-12-28T17:06:44.469Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-28T17:06:44.469Z",
-     "text": "85% done"
-    },
-    {
-     "at": "2026-12-28T17:13:32.827Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-28T17:13:32.827Z",
-     "text": "93% done"
-    },
-    {
-     "at": "2026-12-28T17:18:05.541Z",
-     "text": "98% done"
-    },
-    {
-     "at": "2026-12-28T17:20:56.528Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-28T17:20:56.528Z",
-     "text": "10% done"
-    },
-    {
-     "at": "2026-12-28T17:36:44.423Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-28T17:36:44.423Z",
-     "text": "35% done"
-    },
-    {
-     "at": "2026-12-28T17:39:02.412Z",
-     "text": "65% done"
-    },
-    {
-     "at": "2026-12-28T17:41:19.944Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-28T17:41:19.944Z",
-     "text": "80% done"
-    },
-    {
-     "at": "2026-12-28T17:45:52.778Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-28T17:45:52.778Z",
-     "text": "93% done"
     }
    ]
   },
