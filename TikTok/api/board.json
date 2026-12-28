@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-28T11:21:59.001Z",
+ "updated": "2026-12-28T11:23:47.032Z",
  "checkedTikTok": "2026-12-28T11:14:57.117Z",
  "statuses": {
   "working": "Being made",
@@ -22,13 +22,132 @@
  ],
  "items": [
   {
+   "id": "req-is-2",
+   "title": "IS-2",
+   "kind": "tank",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@mikhail242015",
+    "@kaisen3.wtm",
+    "@triman_u"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "Coming in January",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-28T11:23:47.032Z",
+   "log": [
+    {
+     "at": "2026-12-27T05:01:15.353Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-28T11:23:47.032Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-28T11:23:47.032Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T11:23:47.032Z",
+     "text": "5% done"
+    }
+   ]
+  },
+  {
+   "id": "req-toyota-yaris",
+   "title": "Toyota Yaris",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@rifoxtwagen",
+    "@isahia71",
+    "@godgooder"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-28T11:23:46.999Z",
+   "log": [
+    {
+     "at": "2026-12-28T11:23:46.999Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-28T11:23:46.999Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T11:23:46.999Z",
+     "text": "5% done"
+    }
+   ]
+  },
+  {
+   "id": "req-2019-ford-ranger",
+   "title": "2019 Ford Ranger",
+   "kind": "truck",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@1227_040",
+    "@yenifervillero8",
+    "@natsuki_dagoat1128",
+    "@frickencolton"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-28T11:23:46.966Z",
+   "log": [
+    {
+     "at": "2026-12-28T11:23:46.966Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-28T11:23:46.966Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T11:23:46.966Z",
+     "text": "5% done"
+    }
+   ]
+  },
+  {
    "id": "req-mazda-3-sedan-blue",
    "title": "Mazda 3 sedan (2010-2011), blue",
    "kind": "car",
    "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
    "release": null,
    "requestedBy": [],
    "description": null,
@@ -39,11 +158,23 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-28T11:21:59.001Z",
+   "updated": "2026-12-28T11:23:46.933Z",
    "log": [
     {
      "at": "2026-12-28T11:21:59.001Z",
      "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-28T11:23:46.933Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-28T11:23:46.933Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T11:23:46.933Z",
+     "text": "5% done"
     }
    ]
   },
@@ -7511,57 +7642,6 @@
    "log": []
   },
   {
-   "id": "req-2019-ford-ranger",
-   "title": "2019 Ford Ranger",
-   "kind": "truck",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@1227_040",
-    "@yenifervillero8",
-    "@natsuki_dagoat1128",
-    "@frickencolton"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-28T05:03:14.539Z",
-   "log": []
-  },
-  {
-   "id": "req-toyota-yaris",
-   "title": "Toyota Yaris",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@rifoxtwagen",
-    "@isahia71",
-    "@godgooder"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T11:38:05.568Z",
-   "log": []
-  },
-  {
    "id": "req-2012-toyota-tundra",
    "title": "2012 Toyota Tundra",
    "kind": "truck",
@@ -7637,36 +7717,6 @@
    "log": [
     {
      "at": "2026-12-26T19:51:52.888Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-is-2",
-   "title": "IS-2",
-   "kind": "tank",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@mikhail242015",
-    "@kaisen3.wtm",
-    "@triman_u"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Coming in January",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T18:20:12.436Z",
-   "log": [
-    {
-     "at": "2026-12-27T05:01:15.353Z",
      "text": "Added to the board"
     }
    ]
