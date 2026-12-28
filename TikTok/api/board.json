@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-28T23:33:18.716Z",
+ "updated": "2026-12-28T23:40:51.472Z",
  "checkedTikTok": "2026-12-28T20:03:07.983Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,167 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-t-80",
+   "title": "T-80U",
+   "kind": "tank",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@upolnomocheniy62",
+    "@ltrnesg",
+    "@hijau.warna.seped"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-28T23:40:51.472Z",
+   "log": [
+    {
+     "at": "2026-12-28T23:40:51.472Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-28T23:40:51.472Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T23:40:51.472Z",
+     "text": "5% done"
+    }
+   ]
+  },
+  {
+   "id": "req-mitsubishi-lancer",
+   "title": "Mitsubishi Lancer",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@uaegirl074",
+    "@angie_c0ssplays",
+    "@basim.benhamed"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-28T23:40:51.437Z",
+   "log": [
+    {
+     "at": "2026-12-26T19:51:52.888Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-28T23:40:51.437Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-28T23:40:51.437Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T23:40:51.437Z",
+     "text": "5% done"
+    }
+   ]
+  },
+  {
+   "id": "req-2012-toyota-tundra",
+   "title": "2012 Toyota Tundra",
+   "kind": "truck",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@infinity_rants777",
+    "@seed.103",
+    "@hammam.banan"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-28T23:40:51.404Z",
+   "log": [
+    {
+     "at": "2026-12-28T23:40:51.404Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-28T23:40:51.404Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T23:40:51.404Z",
+     "text": "5% done"
+    }
+   ]
+  },
+  {
+   "id": "req-dodge-charger",
+   "title": "Dodge Charger",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@tosha739",
+    "@nullscapess",
+    "@coolperson6270",
+    "@yago00391"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-28T23:40:51.366Z",
+   "log": [
+    {
+     "at": "2026-12-26T19:51:53.039Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-28T23:40:51.366Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-28T23:40:51.366Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T23:40:51.366Z",
+     "text": "5% done"
+    }
+   ]
+  },
   {
    "id": "req-bugatti-on-a-highway",
    "title": "BMW M340i on a highway",
@@ -8209,62 +8370,6 @@
    "log": []
   },
   {
-   "id": "req-dodge-charger",
-   "title": "Dodge Charger",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@tosha739",
-    "@nullscapess",
-    "@coolperson6270",
-    "@yago00391"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-28T20:03:06.694Z",
-   "log": [
-    {
-     "at": "2026-12-26T19:51:53.039Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-2012-toyota-tundra",
-   "title": "2012 Toyota Tundra",
-   "kind": "truck",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@infinity_rants777",
-    "@seed.103",
-    "@hammam.banan"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T18:19:45.215Z",
-   "log": []
-  },
-  {
    "id": "req-2009-toyota-camry-se",
    "title": "2009 Toyota Camry SE",
    "kind": "car",
@@ -8290,36 +8395,6 @@
    "log": []
   },
   {
-   "id": "req-mitsubishi-lancer",
-   "title": "Mitsubishi Lancer",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@uaegirl074",
-    "@angie_c0ssplays",
-    "@basim.benhamed"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T18:19:45.261Z",
-   "log": [
-    {
-     "at": "2026-12-26T19:51:52.888Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
    "id": "req-ford-expedition",
    "title": "Ford Expedition",
    "kind": "car",
@@ -8342,31 +8417,6 @@
    "file": null,
    "check": null,
    "updated": "2026-12-28T04:00:28.627Z",
-   "log": []
-  },
-  {
-   "id": "req-t-80",
-   "title": "T-80U",
-   "kind": "tank",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@upolnomocheniy62",
-    "@ltrnesg",
-    "@hijau.warna.seped"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-28T04:00:28.556Z",
    "log": []
   },
   {
