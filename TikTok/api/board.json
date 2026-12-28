@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-28T11:49:05.208Z",
+ "updated": "2026-12-28T11:49:47.487Z",
  "checkedTikTok": "2026-12-28T11:14:57.117Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,86 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-mazda-3-sedan-blue",
+   "title": "Mazda 3 sedan, blue",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-12",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [],
+   "description": "Blue Mazda 3 sedan headbop, requested by a follower. Green screen at the end, free to use. Inspired by @mapix30. Flash warning.",
+   "tags": [
+    "#mazda3",
+    "#mazda",
+    "#headbop",
+    "#caredit",
+    "#greenscreen"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-28T11:49:47.487Z",
+   "log": [
+    {
+     "at": "2026-12-28T11:21:59.001Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-28T11:23:46.933Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-28T11:23:46.933Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T11:23:46.933Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-28T11:26:09.796Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-28T11:33:02.037Z",
+     "text": "25% done"
+    },
+    {
+     "at": "2026-12-28T11:35:19.963Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-28T11:35:19.963Z",
+     "text": "40% done"
+    },
+    {
+     "at": "2026-12-28T11:39:55.917Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-28T11:39:55.917Z",
+     "text": "80% done"
+    },
+    {
+     "at": "2026-12-28T11:49:05.118Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-28T11:49:47.487Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-is-2",
    "title": "IS-2",
@@ -229,72 +309,6 @@
     {
      "at": "2026-12-28T11:42:13.961Z",
      "text": "85% done"
-    }
-   ]
-  },
-  {
-   "id": "req-mazda-3-sedan-blue",
-   "title": "Mazda 3 sedan (2010-2011), blue",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-28T11:49:05.118Z",
-   "log": [
-    {
-     "at": "2026-12-28T11:21:59.001Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-28T11:23:46.933Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-28T11:23:46.933Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-28T11:23:46.933Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-28T11:26:09.796Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-28T11:33:02.037Z",
-     "text": "25% done"
-    },
-    {
-     "at": "2026-12-28T11:35:19.963Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-28T11:35:19.963Z",
-     "text": "40% done"
-    },
-    {
-     "at": "2026-12-28T11:39:55.917Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-28T11:39:55.917Z",
-     "text": "80% done"
-    },
-    {
-     "at": "2026-12-28T11:49:05.118Z",
-     "text": "98% done"
     }
    ]
   },
