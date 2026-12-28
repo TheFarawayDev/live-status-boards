@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-28T03:51:05.485Z",
+ "updated": "2026-12-28T03:51:07.933Z",
  "checkedTikTok": "2026-12-27T18:20:12.513Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,46 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-m22-locust",
+   "title": "M22 Locust",
+   "kind": "tank",
+   "style": "Flashing edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@sommothelone"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-28T03:51:07.933Z",
+   "log": [
+    {
+     "at": "2026-12-27T11:38:04.927Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-28T03:51:07.933Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-28T03:51:07.933Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T03:51:07.933Z",
+     "text": "5% done"
+    }
+   ]
+  },
   {
    "id": "req-bugatti-highway-race",
    "title": "Bugatti racing on the highway",
@@ -13023,34 +13063,6 @@
    "log": [
     {
      "at": "2026-12-27T11:38:04.884Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-m22-locust",
-   "title": "M22 Locust",
-   "kind": "tank",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@sommothelone"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T11:38:04.927Z",
-   "log": [
-    {
-     "at": "2026-12-27T11:38:04.927Z",
      "text": "Added to the board"
     }
    ]
