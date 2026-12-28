@@ -4,8 +4,8 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-28T19:56:08.358Z",
- "checkedTikTok": "2026-12-28T11:14:57.117Z",
+ "updated": "2026-12-28T19:57:51.688Z",
+ "checkedTikTok": "2026-12-28T19:57:51.688Z",
  "statuses": {
   "working": "Being made",
   "friends": "Friends preview",
@@ -98,7 +98,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-13",
+    "date": "2027-01-12",
     "label": null,
     "expected": true
    },
@@ -213,7 +213,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-13",
+    "date": "2027-01-12",
     "label": null,
     "expected": true
    },
@@ -307,7 +307,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-13",
+    "date": "2027-01-12",
     "label": null,
     "expected": true
    },
@@ -399,7 +399,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-13",
+    "date": "2027-01-12",
     "label": null,
     "expected": true
    },
@@ -487,7 +487,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-13",
+    "date": "2027-01-12",
     "label": null,
     "expected": true
    },
@@ -576,7 +576,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-12",
+    "date": "2027-01-11",
     "label": null,
     "expected": true
    },
@@ -652,14 +652,10 @@
    "title": "'64 Impala lowrider",
    "kind": "car",
    "style": "Headbop",
-   "status": "friends",
+   "status": "posted",
    "stage": null,
    "progress": null,
-   "release": {
-    "date": "2026-12-29",
-    "label": null,
-    "expected": true
-   },
+   "release": null,
    "requestedBy": [
     "@tyresetyetye"
    ],
@@ -673,32 +669,33 @@
    ],
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7723093924562177310",
-   "views": null,
+   "views": "2",
    "note": "Uploaded and locked, ready to go public",
    "file": "1964_impala_lowrider_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-28T11:14:57.073Z",
+   "updated": "2026-12-28T19:57:51.000Z",
    "log": [
     {
      "at": "2026-12-28T11:14:57.073Z",
      "text": "Moved to Friends preview"
+    },
+    {
+     "at": "2026-12-28T19:57:51.000Z",
+     "text": "Moved to Posted"
     }
    ],
-   "undated": false
+   "undated": false,
+   "posted": "2026-12-28"
   },
   {
    "id": "explorer-headbop",
    "title": "2025 Ford Explorer",
    "kind": "car",
    "style": "Headbop",
-   "status": "friends",
+   "status": "posted",
    "stage": null,
    "progress": null,
-   "release": {
-    "date": "2026-12-29",
-    "label": null,
-    "expected": true
-   },
+   "release": null,
    "requestedBy": [
     "@obe_xz"
    ],
@@ -712,32 +709,33 @@
    ],
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7723094068514934047",
-   "views": null,
+   "views": "2",
    "note": "Uploaded and locked, ready to go public",
    "file": "2025_ford_explorer_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-28T11:14:57.027Z",
+   "updated": "2026-12-28T19:57:51.000Z",
    "log": [
     {
      "at": "2026-12-28T11:14:57.027Z",
      "text": "Moved to Friends preview"
+    },
+    {
+     "at": "2026-12-28T19:57:51.000Z",
+     "text": "Moved to Posted"
     }
    ],
-   "undated": false
+   "undated": false,
+   "posted": "2026-12-28"
   },
   {
    "id": "summit-reserve-headbop",
    "title": "2025 Jeep Grand Cherokee Summit Reserve",
    "kind": "car",
    "style": "Headbop",
-   "status": "friends",
+   "status": "posted",
    "stage": null,
    "progress": null,
-   "release": {
-    "date": "2026-12-29",
-    "label": null,
-    "expected": true
-   },
+   "release": null,
    "requestedBy": [
     "@dom1guyalt"
    ],
@@ -751,18 +749,23 @@
    ],
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7723097326910213407",
-   "views": null,
+   "views": "19",
    "note": "Uploaded and locked, ready to go public",
    "file": "2025_jeep_grand_cherokee_summit_reserve_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-28T11:14:56.989Z",
+   "updated": "2026-12-28T19:57:51.000Z",
    "log": [
     {
      "at": "2026-12-28T11:14:56.989Z",
      "text": "Moved to Friends preview"
+    },
+    {
+     "at": "2026-12-28T19:57:51.000Z",
+     "text": "Moved to Posted"
     }
    ],
-   "undated": false
+   "undated": false,
+   "posted": "2026-12-28"
   },
   {
    "id": "req-bugatti-highway-race",
@@ -773,7 +776,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-12",
+    "date": "2027-01-11",
     "label": null,
     "expected": true
    },
@@ -898,7 +901,7 @@
    ],
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7722989912231775518",
-   "views": "368",
+   "views": "916",
    "note": "Uploaded and locked, ready to go public",
    "file": "honda_crf450r_dirt_bike_headbop_greenscreen.mp4",
    "check": null,
@@ -934,7 +937,7 @@
    ],
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7722990426071797005",
-   "views": "390",
+   "views": "955",
    "note": null,
    "file": "chevy_cruze_headbop_greenscreen.mp4",
    "check": null,
@@ -974,7 +977,7 @@
    ],
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7722992762978585886",
-   "views": "514",
+   "views": "1,222",
    "note": null,
    "file": "2004_ford_f150_black_headbop_greenscreen.mp4",
    "check": null,
@@ -1014,7 +1017,7 @@
    ],
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7722994709806746911",
-   "views": "618",
+   "views": "1,397",
    "note": null,
    "file": "2003_chevy_malibu_headbop_greenscreen.mp4",
    "check": null,
@@ -1054,7 +1057,7 @@
    ],
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7722994941688859934",
-   "views": "768",
+   "views": "1,657",
    "note": "Uploaded and locked, ready to go public",
    "file": "2012_chevy_tahoe_headbop_greenscreen.mp4",
    "check": null,
@@ -1090,7 +1093,7 @@
    ],
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7723000704348048670",
-   "views": "1,023",
+   "views": "2,266",
    "note": "Uploaded and locked, ready to go public",
    "file": "2026_jeep_grand_wagoneer_headbop_greenscreen.mp4",
    "check": null,
@@ -1113,7 +1116,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-12",
+    "date": "2027-01-11",
     "label": null,
     "expected": true
    },
@@ -1199,7 +1202,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-12",
+    "date": "2027-01-11",
     "label": null,
     "expected": true
    },
@@ -1293,7 +1296,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-12",
+    "date": "2027-01-11",
     "label": null,
     "expected": true
    },
@@ -1376,7 +1379,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-11",
+    "date": "2027-01-10",
     "label": null,
     "expected": true
    },
@@ -1490,7 +1493,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-12",
+    "date": "2027-01-11",
     "label": null,
     "expected": true
    },
@@ -1607,7 +1610,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-11",
+    "date": "2027-01-10",
     "label": null,
     "expected": true
    },
@@ -1691,7 +1694,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-11",
+    "date": "2027-01-10",
     "label": null,
     "expected": true
    },
@@ -1775,7 +1778,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-11",
+    "date": "2027-01-10",
     "label": null,
     "expected": true
    },
@@ -1858,7 +1861,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-11",
+    "date": "2027-01-10",
     "label": null,
     "expected": true
    },
@@ -1943,7 +1946,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-11",
+    "date": "2027-01-10",
     "label": null,
     "expected": true
    },
@@ -2024,7 +2027,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-10",
+    "date": "2027-01-09",
     "label": null,
     "expected": true
    },
@@ -2108,7 +2111,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-10",
+    "date": "2027-01-09",
     "label": null,
     "expected": true
    },
@@ -2222,7 +2225,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-10",
+    "date": "2027-01-09",
     "label": null,
     "expected": true
    },
@@ -2304,7 +2307,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-10",
+    "date": "2027-01-09",
     "label": null,
     "expected": true
    },
@@ -2482,7 +2485,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-10",
+    "date": "2027-01-09",
     "label": null,
     "expected": true
    },
@@ -2559,7 +2562,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-10",
+    "date": "2027-01-09",
     "label": null,
     "expected": true
    },
@@ -2646,7 +2649,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-08",
+    "date": "2027-01-06",
     "label": null,
     "expected": true
    },
@@ -2739,7 +2742,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-09",
+    "date": "2027-01-08",
     "label": null,
     "expected": true
    },
@@ -2831,7 +2834,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-09",
+    "date": "2027-01-08",
     "label": null,
     "expected": true
    },
@@ -2918,7 +2921,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-08",
+    "date": "2027-01-07",
     "label": null,
     "expected": true
    },
@@ -2994,7 +2997,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-09",
+    "date": "2027-01-08",
     "label": null,
     "expected": true
    },
@@ -3078,7 +3081,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-09",
+    "date": "2027-01-08",
     "label": null,
     "expected": true
    },
@@ -3327,7 +3330,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-09",
+    "date": "2027-01-08",
     "label": null,
     "expected": true
    },
@@ -3428,7 +3431,7 @@
    ],
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7722985273793072415",
-   "views": "3,234",
+   "views": "5,766",
    "note": null,
    "file": "kv2_headbop.mp4",
    "check": null,
@@ -3464,7 +3467,7 @@
    ],
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7722987182931103006",
-   "views": "1,808",
+   "views": "2,123",
    "note": null,
    "file": "t14_armata_spin_info_edit.mp4",
    "check": null,
@@ -3504,7 +3507,7 @@
    ],
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7722987550855531806",
-   "views": "2,091",
+   "views": "2,452",
    "note": "Uploaded and locked, ready to go public",
    "file": "ford_f150_tremor_v8_spin_info_edit.mp4",
    "check": null,
@@ -3540,7 +3543,7 @@
    ],
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7722989615388445983",
-   "views": "3,132",
+   "views": "3,742",
    "note": "Uploaded and locked, ready to go public",
    "file": "yamaha_yz450f_dirt_bike_headbop_greenscreen.mp4",
    "check": null,
@@ -3574,7 +3577,7 @@
    ],
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7722989707449175327",
-   "views": "2,947",
+   "views": "3,426",
    "note": "Uploaded and locked, ready to go public",
    "file": "honda_cbr1000rr_headbop_greenscreen.mp4",
    "check": null,
@@ -3608,7 +3611,7 @@
    ],
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7722989858444086541",
-   "views": "3,266",
+   "views": "3,779",
    "note": "Uploaded and locked, ready to go public",
    "file": "honda_grom_headbop_greenscreen.mp4",
    "check": null,
@@ -3631,7 +3634,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-08",
+    "date": "2027-01-07",
     "label": null,
     "expected": true
    },
@@ -3715,7 +3718,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-08",
+    "date": "2027-01-07",
     "label": null,
     "expected": true
    },
@@ -3795,7 +3798,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-08",
+    "date": "2027-01-07",
     "label": null,
     "expected": true
    },
@@ -3958,7 +3961,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-07",
+    "date": "2027-01-06",
     "label": null,
     "expected": true
    },
@@ -4039,7 +4042,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-07",
+    "date": "2027-01-06",
     "label": null,
     "expected": true
    },
@@ -4127,7 +4130,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-07",
+    "date": "2027-01-06",
     "label": null,
     "expected": true
    },
@@ -4199,7 +4202,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-07",
+    "date": "2027-01-06",
     "label": null,
     "expected": true
    },
@@ -4240,7 +4243,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-06",
+    "date": "2027-01-05",
     "label": null,
     "expected": true
    },
@@ -4325,7 +4328,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-06",
+    "date": "2027-01-05",
     "label": null,
     "expected": true
    },
@@ -4401,7 +4404,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-06",
+    "date": "2027-01-05",
     "label": null,
     "expected": true
    },
@@ -4485,7 +4488,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-06",
+    "date": "2027-01-05",
     "label": null,
     "expected": true
    },
@@ -4564,7 +4567,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-06",
+    "date": "2027-01-05",
     "label": null,
     "expected": true
    },
@@ -4764,7 +4767,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-05",
+    "date": "2027-01-04",
     "label": null,
     "expected": true
    },
@@ -4868,7 +4871,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-05",
+    "date": "2027-01-04",
     "label": null,
     "expected": true
    },
@@ -4959,7 +4962,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-05",
+    "date": "2027-01-04",
     "label": null,
     "expected": true
    },
@@ -5047,7 +5050,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-05",
+    "date": "2027-01-04",
     "label": null,
     "expected": true
    },
@@ -5131,7 +5134,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-05",
+    "date": "2027-01-04",
     "label": null,
     "expected": true
    },
@@ -5222,7 +5225,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-05",
+    "date": "2027-01-04",
     "label": null,
     "expected": true
    },
@@ -5303,7 +5306,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-04",
+    "date": "2027-01-03",
     "label": null,
     "expected": true
    },
@@ -5376,7 +5379,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-04",
+    "date": "2027-01-03",
     "label": null,
     "expected": true
    },
@@ -5463,7 +5466,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-04",
+    "date": "2027-01-03",
     "label": null,
     "expected": true
    },
@@ -5548,7 +5551,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-04",
+    "date": "2027-01-03",
     "label": null,
     "expected": true
    },
@@ -5629,7 +5632,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-04",
+    "date": "2027-01-03",
     "label": null,
     "expected": true
    },
@@ -5727,7 +5730,7 @@
    ],
    "cover": "covers/tiger1-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722984134536138015",
-   "views": "20K",
+   "views": "25K",
    "note": null,
    "file": "tiger1_headbop.mp4",
    "check": null,
@@ -5760,7 +5763,7 @@
    ],
    "cover": "covers/k2-spin.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722986318640270606",
-   "views": "2,987",
+   "views": "3,265",
    "note": null,
    "file": "k2_black_panther_spin_info_edit.mp4",
    "check": null,
@@ -5831,7 +5834,7 @@
    ],
    "cover": "covers/land-cruiser-2025-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722991804974402847",
-   "views": "39K",
+   "views": "44K",
    "note": null,
    "file": "2025_toyota_land_cruiser_headbop_greenscreen.mp4",
    "check": null,
@@ -5866,7 +5869,7 @@
    ],
    "cover": "covers/civic-type-r-track-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722992750790053150",
-   "views": "41K",
+   "views": "47K",
    "note": null,
    "file": "honda_civic_type_r_track_headbop_greenscreen.mp4",
    "check": null,
@@ -5888,7 +5891,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2026-12-31",
+    "date": "2026-12-30",
     "label": null,
     "expected": true
    },
@@ -5999,7 +6002,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-04",
+    "date": "2027-01-03",
     "label": null,
     "expected": true
    },
@@ -6060,7 +6063,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-03",
+    "date": "2027-01-02",
     "label": null,
     "expected": true
    },
@@ -6105,7 +6108,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-03",
+    "date": "2027-01-02",
     "label": null,
     "expected": true
    },
@@ -6148,7 +6151,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-03",
+    "date": "2027-01-02",
     "label": null,
     "expected": true
    },
@@ -6187,7 +6190,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-03",
+    "date": "2027-01-02",
     "label": null,
     "expected": true
    },
@@ -6224,7 +6227,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-03",
+    "date": "2027-01-02",
     "label": null,
     "expected": true
    },
@@ -6266,7 +6269,7 @@
    "tags": [],
    "cover": "covers/ram-bob-alight-motion.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722924951065365791",
-   "views": "7,476",
+   "views": "7,866",
    "note": null,
    "file": "car_bob_ram_lite.xml",
    "check": null,
@@ -6303,7 +6306,7 @@
    ],
    "cover": "covers/laredo-hologram.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722988296288210206",
-   "views": "8,991",
+   "views": "9,449",
    "note": null,
    "file": "grand_cherokee_laredo_4x4_edit.mp4",
    "check": null,
@@ -6338,7 +6341,7 @@
    ],
    "cover": "covers/peterbilt-389-spin.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722987654169595167",
-   "views": "6,626",
+   "views": "7,011",
    "note": null,
    "file": "peterbilt_389_semi_spin_info_edit.mp4",
    "check": null,
@@ -6371,7 +6374,7 @@
    ],
    "cover": "covers/maus-spin.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722987519804968223",
-   "views": "6,963",
+   "views": "7,314",
    "note": null,
    "file": "panzer_viii_maus_spin_info_edit.mp4",
    "check": null,
@@ -6406,7 +6409,7 @@
    ],
    "cover": "covers/fire-truck-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722991905037929759",
-   "views": "18K",
+   "views": "19K",
    "note": "Pinned",
    "file": "pierce_fire_truck_headbop_greenscreen.mp4",
    "check": null,
@@ -6434,7 +6437,7 @@
    ],
    "cover": "covers/leclerc-night-edit.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7723104791345253662",
-   "views": "7,532",
+   "views": "8,090",
    "note": "Pinned",
    "file": "leclerc_night_edit.mp4",
    "check": null,
@@ -6464,7 +6467,7 @@
    ],
    "cover": "covers/ariete-flashing-edit.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7723087532556078366",
-   "views": "8,191",
+   "views": "8,800",
    "note": "Pinned",
    "file": "ariete_snappy_edit.mp4",
    "check": null,
@@ -6494,7 +6497,7 @@
    ],
    "cover": "covers/c250-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7723431076718218526",
-   "views": "90K",
+   "views": "99K",
    "note": null,
    "file": "mercedes_c250_w204_headbop_greenscreen.mp4",
    "check": null,
@@ -6552,7 +6555,7 @@
    ],
    "cover": "covers/ambulance-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722991990320680222",
-   "views": "36K",
+   "views": "37K",
    "note": null,
    "file": "ambulance_headbop_greenscreen.mp4",
    "check": null,
@@ -6582,7 +6585,7 @@
    ],
    "cover": "covers/btr82a-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722985165210864910",
-   "views": "49K",
+   "views": "53K",
    "note": null,
    "file": "btr82a_headbop.mp4",
    "check": null,
@@ -6612,7 +6615,7 @@
    ],
    "cover": "covers/abrams-sepv3-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722984219764428063",
-   "views": "19K",
+   "views": "20K",
    "note": null,
    "file": "m1a2_sepv3_headbop.mp4",
    "check": null,
@@ -6642,7 +6645,7 @@
    ],
    "cover": "covers/leclerc-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722983480572792078",
-   "views": "29K",
+   "views": "31K",
    "note": null,
    "file": "leclerc_headbop.mp4",
    "check": null,
@@ -6672,7 +6675,7 @@
    ],
    "cover": "covers/t64e-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722983330320272671",
-   "views": "43K",
+   "views": "44K",
    "note": null,
    "file": "t64e_headbop.mp4",
    "check": null,
@@ -6702,7 +6705,7 @@
    ],
    "cover": "covers/t34-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722983127232089375",
-   "views": "27K",
+   "views": "30K",
    "note": null,
    "file": "t34_85_headbop.mp4",
    "check": null,
@@ -6732,7 +6735,7 @@
    ],
    "cover": "covers/t90m2-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722982990145441055",
-   "views": "71K",
+   "views": "75K",
    "note": null,
    "file": "t90m2_headbop.mp4",
    "check": null,
@@ -6762,7 +6765,7 @@
    ],
    "cover": "covers/ratte-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722981710857604383",
-   "views": "48K",
+   "views": "52K",
    "note": null,
    "file": "ratte_headbop.mp4",
    "check": null,
@@ -6793,7 +6796,7 @@
    ],
    "cover": "covers/t90m-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722606567358582047",
-   "views": "92K",
+   "views": "101K",
    "note": null,
    "file": null,
    "check": null,
@@ -6823,7 +6826,7 @@
    ],
    "cover": "covers/challenger2-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722606551323757855",
-   "views": "25K",
+   "views": "27K",
    "note": null,
    "file": "challenger2_headbop.mp4",
    "check": null,
@@ -6853,7 +6856,7 @@
    ],
    "cover": "covers/tiger2-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722602975016881439",
-   "views": "9,970",
+   "views": "11K",
    "note": null,
    "file": "tiger2_headbop.mp4",
    "check": null,
@@ -6911,7 +6914,7 @@
    ],
    "cover": "covers/srt-race.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722525298490674462",
-   "views": "35K",
+   "views": "38K",
    "note": null,
    "file": "srt_vs_cherokee_race_headbop.mp4",
    "check": null,
@@ -6939,7 +6942,7 @@
    ],
    "cover": "covers/civic-fk8-edit.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722516948965199134",
-   "views": "3,953",
+   "views": "4,194",
    "note": null,
    "file": "civic_type_r_fk8_edit.mp4",
    "check": null,
@@ -6967,7 +6970,7 @@
    ],
    "cover": "covers/traverse-hologram.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722260860688698637",
-   "views": "3,893",
+   "views": "4,110",
    "note": null,
    "file": "chevy_traverse_lt_edit.mp4",
    "check": null,
@@ -6995,7 +6998,7 @@
    ],
    "cover": "covers/f150-stx-hologram.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722252644902784286",
-   "views": "3,734",
+   "views": "3,926",
    "note": null,
    "file": "ford_f150_stx_edit_v2.mp4",
    "check": null,
@@ -7023,7 +7026,7 @@
    ],
    "cover": "covers/ac130-edit.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722245550770294047",
-   "views": "3,777",
+   "views": "3,978",
    "note": null,
    "file": "ac130_edit_DEV.mp4",
    "check": null,
@@ -7051,7 +7054,7 @@
    ],
    "cover": "covers/c5-edit.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722245270230027550",
-   "views": "4,265",
+   "views": "4,467",
    "note": null,
    "file": null,
    "check": null,
@@ -7079,7 +7082,7 @@
    ],
    "cover": "covers/f150-stx-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722211206336924958",
-   "views": "32K",
+   "views": "33K",
    "note": null,
    "file": "f150_stx_headbop_v5.mp4",
    "check": null,
@@ -7107,7 +7110,7 @@
    ],
    "cover": "covers/leopard2-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722209395773377822",
-   "views": "67K",
+   "views": "72K",
    "note": null,
    "file": "leopard2_headbop_v3.mp4",
    "check": null,
@@ -7135,7 +7138,7 @@
    ],
    "cover": "covers/yellowstone-edit.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722168483986820382",
-   "views": "3,723",
+   "views": "3,894",
    "note": null,
    "file": "yellowstone_edit.mp4",
    "check": null,
@@ -7163,7 +7166,7 @@
    ],
    "cover": "covers/a10-edit.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722151536683502878",
-   "views": "4,307",
+   "views": "4,487",
    "note": null,
    "file": null,
    "check": null,
@@ -7219,7 +7222,7 @@
    ],
    "cover": "covers/laredo-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7721986047705386253",
-   "views": "132K",
+   "views": "142K",
    "note": null,
    "file": "grand_cherokee_headbop_v7.mp4",
    "check": null,
@@ -7247,7 +7250,7 @@
    ],
    "cover": "covers/abrams-headbop.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7721896289159499038",
-   "views": "117K",
+   "views": "125K",
    "note": "The one that started the series",
    "file": null,
    "check": null,
@@ -7264,7 +7267,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-03",
+    "date": "2027-01-02",
     "label": null,
     "expected": true
    },
@@ -7296,7 +7299,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-02",
+    "date": "2027-01-01",
     "label": null,
     "expected": true
    },
@@ -7328,7 +7331,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-02",
+    "date": "2027-01-01",
     "label": null,
     "expected": true
    },
@@ -7360,7 +7363,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-02",
+    "date": "2027-01-01",
     "label": null,
     "expected": true
    },
@@ -7395,7 +7398,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-02",
+    "date": "2027-01-01",
     "label": null,
     "expected": true
    },
@@ -7427,7 +7430,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-02",
+    "date": "2027-01-01",
     "label": null,
     "expected": true
    },
@@ -7462,7 +7465,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-01",
+    "date": "2026-12-31",
     "label": null,
     "expected": true
    },
@@ -7496,7 +7499,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-01",
+    "date": "2026-12-31",
     "label": null,
     "expected": true
    },
@@ -7528,11 +7531,11 @@
    "title": "2018 Jeep Grand Cherokee Laredo",
    "kind": "car",
    "style": "Close-ups edit",
-   "status": "ready",
+   "status": "friends",
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-01",
+    "date": "2026-12-29",
     "label": null,
     "expected": true
    },
@@ -7546,13 +7549,18 @@
     "#caredit"
    ],
    "cover": null,
-   "url": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7723329803738303775",
    "views": null,
    "note": "Uploaded and locked, ready to go public",
    "file": "jeep_laredo_edit.mp4",
    "check": null,
-   "updated": "2026-12-27T04:53:37.856Z",
-   "log": [],
+   "updated": "2026-12-28T19:57:51.000Z",
+   "log": [
+    {
+     "at": "2026-12-28T19:57:51.000Z",
+     "text": "Moved to Friends preview"
+    }
+   ],
    "undated": false
   },
   {
@@ -7560,11 +7568,11 @@
    "title": "Modern fighter jets",
    "kind": "aircraft",
    "style": "Photo edit",
-   "status": "ready",
+   "status": "friends",
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-01",
+    "date": "2026-12-29",
     "label": null,
     "expected": true
    },
@@ -7578,13 +7586,18 @@
     "#edit"
    ],
    "cover": null,
-   "url": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7723311835868319007",
    "views": null,
    "note": "Uploaded and locked, ready to go public",
    "file": "fighter_jets_edit.mp4",
    "check": null,
-   "updated": "2026-12-27T04:53:37.804Z",
-   "log": [],
+   "updated": "2026-12-28T19:57:51.000Z",
+   "log": [
+    {
+     "at": "2026-12-28T19:57:51.000Z",
+     "text": "Moved to Friends preview"
+    }
+   ],
    "undated": false
   },
   {
@@ -7592,11 +7605,11 @@
    "title": "Schwerer Gustav",
    "kind": "tank",
    "style": "Ink comic edit",
-   "status": "ready",
+   "status": "friends",
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-01",
+    "date": "2026-12-29",
     "label": null,
     "expected": true
    },
@@ -7610,13 +7623,18 @@
     "#edit"
    ],
    "cover": null,
-   "url": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7723274149950541086",
    "views": null,
    "note": "Uploaded and locked, ready to go public",
    "file": "gustav_edit.mp4",
    "check": null,
-   "updated": "2026-12-27T04:53:38.014Z",
-   "log": [],
+   "updated": "2026-12-28T19:57:51.000Z",
+   "log": [
+    {
+     "at": "2026-12-28T19:57:51.000Z",
+     "text": "Moved to Friends preview"
+    }
+   ],
    "undated": false
   },
   {
@@ -7628,7 +7646,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-01",
+    "date": "2026-12-31",
     "label": null,
     "expected": true
    },
@@ -7660,7 +7678,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2026-12-31",
+    "date": "2026-12-30",
     "label": null,
     "expected": true
    },
@@ -7692,7 +7710,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2026-12-31",
+    "date": "2026-12-30",
     "label": null,
     "expected": true
    },
@@ -7756,7 +7774,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2026-12-30",
+    "date": "2026-12-29",
     "label": null,
     "expected": true
    },
@@ -7788,7 +7806,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2026-12-30",
+    "date": "2026-12-29",
     "label": null,
     "expected": true
    },
@@ -7822,7 +7840,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2026-12-30",
+    "date": "2026-12-29",
     "label": null,
     "expected": true
    },
@@ -7952,14 +7970,10 @@
    "title": "VW Passat B5",
    "kind": "car",
    "style": "Headbop",
-   "status": "ready",
+   "status": "posted",
    "stage": null,
    "progress": null,
-   "release": {
-    "date": "2026-12-29",
-    "label": null,
-    "expected": true
-   },
+   "release": null,
    "requestedBy": [
     "@jason_aeo"
    ],
@@ -7972,28 +7986,30 @@
     "#edit"
    ],
    "cover": null,
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7723102887294799134",
+   "views": "5",
    "note": "Uploaded and locked, ready to go public",
    "file": "vw_passat_b5_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-27T04:53:37.129Z",
-   "log": [],
-   "undated": false
+   "updated": "2026-12-28T19:57:51.000Z",
+   "log": [
+    {
+     "at": "2026-12-28T19:57:51.000Z",
+     "text": "Moved to Posted"
+    }
+   ],
+   "undated": false,
+   "posted": "2026-12-28"
   },
   {
    "id": "hummer-ev-headbop",
    "title": "GMC Hummer EV",
    "kind": "truck",
    "style": "Headbop",
-   "status": "ready",
+   "status": "posted",
    "stage": null,
    "progress": null,
-   "release": {
-    "date": "2026-12-29",
-    "label": null,
-    "expected": true
-   },
+   "release": null,
    "requestedBy": [
     "@numberonepolnarefffan"
    ],
@@ -8006,28 +8022,30 @@
     "#edit"
    ],
    "cover": null,
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7723101418126707982",
+   "views": "3",
    "note": "Uploaded and locked, ready to go public",
    "file": "gmc_hummer_ev_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-27T04:53:37.086Z",
-   "log": [],
-   "undated": false
+   "updated": "2026-12-28T19:57:51.000Z",
+   "log": [
+    {
+     "at": "2026-12-28T19:57:51.000Z",
+     "text": "Moved to Posted"
+    }
+   ],
+   "undated": false,
+   "posted": "2026-12-28"
   },
   {
    "id": "ram-2nd-gen-headbop",
    "title": "Second gen Dodge Ram",
    "kind": "truck",
    "style": "Headbop",
-   "status": "ready",
+   "status": "posted",
    "stage": null,
    "progress": null,
-   "release": {
-    "date": "2026-12-29",
-    "label": null,
-    "expected": true
-   },
+   "release": null,
    "requestedBy": [
     "@profalcone"
    ],
@@ -8040,14 +8058,20 @@
     "#edit"
    ],
    "cover": null,
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7723100858656853278",
+   "views": "8",
    "note": "Uploaded and locked, ready to go public",
    "file": "dodge_ram_2nd_gen_headbop_greenscreen.mp4",
    "check": null,
-   "updated": "2026-12-27T04:53:37.042Z",
-   "log": [],
-   "undated": false
+   "updated": "2026-12-28T19:57:51.000Z",
+   "log": [
+    {
+     "at": "2026-12-28T19:57:51.000Z",
+     "text": "Moved to Posted"
+    }
+   ],
+   "undated": false,
+   "posted": "2026-12-28"
   },
   {
    "id": "dominator3-ink-edit",
@@ -8058,7 +8082,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-02",
+    "date": "2027-01-01",
     "label": null,
     "expected": true
    },
