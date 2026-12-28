@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-28T20:20:23.647Z",
+ "updated": "2026-12-28T21:02:47.350Z",
  "checkedTikTok": "2026-12-28T20:03:07.983Z",
  "statuses": {
   "working": "Being made",
@@ -23,25 +23,35 @@
  "items": [
   {
    "id": "req-tu-160",
-   "title": "Tu-160",
+   "title": "Tu-160 White Swan",
    "kind": "aircraft",
    "style": "Dream sky edit",
-   "status": "working",
-   "stage": "rendering",
-   "progress": 70,
-   "release": null,
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-12",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@yebowbcsnrb"
    ],
-   "description": null,
-   "tags": [],
+   "description": "White Swan above the clouds. Tu-160. Requested by @yebowbcsnrb. Song: Velvet by @udie.music. Photos: UK MOD, Crown copyright, OGL.",
+   "tags": [
+    "#tu160",
+    "#whiteswan",
+    "#aviation",
+    "#plane",
+    "#edit"
+   ],
    "cover": null,
    "url": null,
    "views": null,
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-28T20:20:23.647Z",
+   "updated": "2026-12-28T21:02:47.350Z",
    "log": [
     {
      "at": "2026-12-28T19:17:29.614Z",
@@ -102,6 +112,10 @@
     {
      "at": "2026-12-28T20:20:23.647Z",
      "text": "70% done"
+    },
+    {
+     "at": "2026-12-28T21:02:47.350Z",
+     "text": "Moved to Waiting to post"
     }
    ]
   },
