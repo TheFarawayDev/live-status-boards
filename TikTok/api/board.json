@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-27T18:21:08.939Z",
+ "updated": "2026-12-28T03:51:05.485Z",
  "checkedTikTok": "2026-12-27T18:20:12.513Z",
  "statuses": {
   "working": "Being made",
@@ -25,10 +25,10 @@
    "id": "req-bugatti-highway-race",
    "title": "Bugatti racing on the highway",
    "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
+   "style": "Ink drive edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
    "release": null,
    "requestedBy": [
     "@yx5h.h"
@@ -41,11 +41,23 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-27T18:20:12.351Z",
+   "updated": "2026-12-28T03:51:05.485Z",
    "log": [
     {
      "at": "2026-12-27T18:20:12.351Z",
      "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-28T03:51:05.485Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-28T03:51:05.485Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T03:51:05.485Z",
+     "text": "5% done"
     }
    ]
   },
