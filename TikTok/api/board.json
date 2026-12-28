@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-28T17:48:19.933Z",
+ "updated": "2026-12-28T19:17:29.614Z",
  "checkedTikTok": "2026-12-28T11:14:57.117Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,42 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-tu-160",
+   "title": "Tu-160",
+   "kind": "aircraft",
+   "style": "Dream sky edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@yebowbcsnrb"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-28T19:17:29.614Z",
+   "log": [
+    {
+     "at": "2026-12-28T19:17:29.614Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-28T19:17:29.614Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T19:17:29.614Z",
+     "text": "5% done"
+    }
+   ]
+  },
   {
    "id": "req-humvee",
    "title": "Humvee desert tape edit",
@@ -9949,29 +9985,6 @@
    "progress": null,
    "release": null,
    "requestedBy": [],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-26T15:50:22.000Z",
-   "log": []
-  },
-  {
-   "id": "req-tu-160",
-   "title": "Tu-160",
-   "kind": "aircraft",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@yebowbcsnrb"
-   ],
    "description": null,
    "tags": [],
    "cover": null,
