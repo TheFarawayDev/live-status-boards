@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-28T17:00:15.736Z",
+ "updated": "2026-12-28T17:00:26.547Z",
  "checkedTikTok": "2026-12-28T11:14:57.117Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,100 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-t28-superheavy-tank",
+   "title": "T28 superheavy tank",
+   "kind": "tank",
+   "style": "Flashing edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-13",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@airfrance195"
+   ],
+   "description": "T28 superheavy tank. 86 tonnes, four tracks, only two built, and one was lost until it turned up in a field in 1974. Requested by @airfrance195. Song by @wxrmane_. Flash warning.",
+   "tags": [
+    "#t28",
+    "#tank",
+    "#ww2",
+    "#military",
+    "#edit"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-28T17:00:26.547Z",
+   "log": [
+    {
+     "at": "2026-12-27T18:19:44.456Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-28T16:21:02.184Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-28T16:21:02.184Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T16:21:02.184Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-28T16:25:40.078Z",
+     "text": "10% done"
+    },
+    {
+     "at": "2026-12-28T16:30:12.326Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-28T16:30:12.326Z",
+     "text": "20% done"
+    },
+    {
+     "at": "2026-12-28T16:34:47.440Z",
+     "text": "45% done"
+    },
+    {
+     "at": "2026-12-28T16:37:05.042Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-28T16:37:05.042Z",
+     "text": "55% done"
+    },
+    {
+     "at": "2026-12-28T16:43:58.074Z",
+     "text": "70% done"
+    },
+    {
+     "at": "2026-12-28T16:57:40.163Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-28T16:57:40.163Z",
+     "text": "90% done"
+    },
+    {
+     "at": "2026-12-28T17:00:15.736Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-28T17:00:26.547Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-humvee",
    "title": "Humvee",
@@ -87,86 +181,6 @@
     {
      "at": "2026-12-28T16:55:22.256Z",
      "text": "70% done"
-    }
-   ]
-  },
-  {
-   "id": "req-t28-superheavy-tank",
-   "title": "T28 superheavy tank",
-   "kind": "tank",
-   "style": "Flashing edit",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@airfrance195"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-28T17:00:15.736Z",
-   "log": [
-    {
-     "at": "2026-12-27T18:19:44.456Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-28T16:21:02.184Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-28T16:21:02.184Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-28T16:21:02.184Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-28T16:25:40.078Z",
-     "text": "10% done"
-    },
-    {
-     "at": "2026-12-28T16:30:12.326Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-28T16:30:12.326Z",
-     "text": "20% done"
-    },
-    {
-     "at": "2026-12-28T16:34:47.440Z",
-     "text": "45% done"
-    },
-    {
-     "at": "2026-12-28T16:37:05.042Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-28T16:37:05.042Z",
-     "text": "55% done"
-    },
-    {
-     "at": "2026-12-28T16:43:58.074Z",
-     "text": "70% done"
-    },
-    {
-     "at": "2026-12-28T16:57:40.163Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-28T16:57:40.163Z",
-     "text": "90% done"
-    },
-    {
-     "at": "2026-12-28T17:00:15.736Z",
-     "text": "98% done"
     }
    ]
   },
