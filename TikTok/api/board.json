@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-28T05:10:15.337Z",
+ "updated": "2026-12-28T05:12:37.169Z",
  "checkedTikTok": "2026-12-28T05:03:14.770Z",
  "statuses": {
   "working": "Being made",
@@ -340,7 +340,7 @@
    "style": "Ink drive edit",
    "status": "working",
    "stage": "rendering",
-   "progress": 85,
+   "progress": 90,
    "release": null,
    "requestedBy": [
     "@yx5h.h"
@@ -353,12 +353,8 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-28T05:10:15.337Z",
+   "updated": "2026-12-28T05:12:37.169Z",
    "log": [
-    {
-     "at": "2026-12-27T18:20:12.351Z",
-     "text": "Added to the board"
-    },
     {
      "at": "2026-12-28T03:51:05.485Z",
      "text": "Moved to Being made"
@@ -434,6 +430,10 @@
     {
      "at": "2026-12-28T05:10:15.337Z",
      "text": "85% done"
+    },
+    {
+     "at": "2026-12-28T05:12:37.169Z",
+     "text": "90% done"
     }
    ]
   },
