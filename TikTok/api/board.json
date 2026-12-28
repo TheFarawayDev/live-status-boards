@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-28T17:06:44.469Z",
+ "updated": "2026-12-28T17:13:32.827Z",
  "checkedTikTok": "2026-12-28T11:14:57.117Z",
  "statuses": {
   "working": "Being made",
@@ -121,8 +121,8 @@
    "kind": "truck",
    "style": "VHS edit",
    "status": "working",
-   "stage": "rendering",
-   "progress": 85,
+   "stage": "checking",
+   "progress": 93,
    "release": null,
    "requestedBy": [
     "@not_f161",
@@ -136,7 +136,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-28T17:06:44.469Z",
+   "updated": "2026-12-28T17:13:32.827Z",
    "log": [
     {
      "at": "2026-12-28T04:00:28.471Z",
@@ -197,6 +197,14 @@
     {
      "at": "2026-12-28T17:06:44.469Z",
      "text": "85% done"
+    },
+    {
+     "at": "2026-12-28T17:13:32.827Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-28T17:13:32.827Z",
+     "text": "93% done"
     }
    ]
   },
