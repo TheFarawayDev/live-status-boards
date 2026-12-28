@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-28T23:21:50.031Z",
+ "updated": "2026-12-28T23:21:52.164Z",
  "checkedTikTok": "2026-12-28T20:03:07.983Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,99 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-bugatti-on-a-highway",
+   "title": "BMW M340i on a highway",
+   "kind": "car",
+   "style": "Real footage edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": {
+    "date": "2027-01-06",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [],
+   "description": "BMW M340i, empty lane and a full tank. Flash warning.",
+   "tags": [
+    "#bmw",
+    "#m340i",
+    "#bmwm",
+    "#caredit",
+    "#edit"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-28T23:21:52.164Z",
+   "log": [
+    {
+     "at": "2026-12-26T20:23:36.288Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-26T20:23:36.288Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-26T20:23:36.288Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T20:42:45.707Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T20:42:45.707Z",
+     "text": "12% done"
+    },
+    {
+     "at": "2026-12-26T20:48:06.029Z",
+     "text": "35% done"
+    },
+    {
+     "at": "2026-12-26T20:52:44.045Z",
+     "text": "65% done"
+    },
+    {
+     "at": "2026-12-26T21:01:32.934Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T21:01:32.934Z",
+     "text": "72% done"
+    },
+    {
+     "at": "2026-12-26T21:16:09.230Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T21:16:09.230Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-26T21:16:41.361Z",
+     "text": "Moved to Waiting to post"
+    },
+    {
+     "at": "2026-12-28T23:21:52.164Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-28T23:21:52.164Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T23:21:52.164Z",
+     "text": "5% done"
+    }
+   ],
+   "undated": false
+  },
   {
    "id": "req-bugatti-highway-race",
    "title": "Bugatti Chiron highway race",
@@ -3993,87 +4086,6 @@
     },
     {
      "at": "2026-12-26T21:35:11.200Z",
-     "text": "Moved to Waiting to post"
-    }
-   ],
-   "undated": false
-  },
-  {
-   "id": "req-bugatti-on-a-highway",
-   "title": "BMW M340i on a highway",
-   "kind": "car",
-   "style": "Ink comic edit",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": {
-    "date": "2027-01-06",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [],
-   "description": "BMW M340i, empty lane and a full tank. Flash warning.",
-   "tags": [
-    "#bmw",
-    "#m340i",
-    "#bmwm",
-    "#caredit",
-    "#edit"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T18:20:12.314Z",
-   "log": [
-    {
-     "at": "2026-12-26T20:23:36.288Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-26T20:23:36.288Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-26T20:23:36.288Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-26T20:42:45.707Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-26T20:42:45.707Z",
-     "text": "12% done"
-    },
-    {
-     "at": "2026-12-26T20:48:06.029Z",
-     "text": "35% done"
-    },
-    {
-     "at": "2026-12-26T20:52:44.045Z",
-     "text": "65% done"
-    },
-    {
-     "at": "2026-12-26T21:01:32.934Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-26T21:01:32.934Z",
-     "text": "72% done"
-    },
-    {
-     "at": "2026-12-26T21:16:09.230Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-26T21:16:09.230Z",
-     "text": "98% done"
-    },
-    {
-     "at": "2026-12-26T21:16:41.361Z",
      "text": "Moved to Waiting to post"
     }
    ],
