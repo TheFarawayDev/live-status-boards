@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-28T05:19:24.599Z",
+ "updated": "2026-12-28T05:19:45.822Z",
  "checkedTikTok": "2026-12-28T05:03:14.770Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,120 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-bugatti-highway-race",
+   "title": "Bugatti Chiron highway race",
+   "kind": "car",
+   "style": "Ink drive edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-12",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@yx5h.h"
+   ],
+   "description": "Two Bugattis, one empty highway. Requested by @yx5h.h. Song: MONTAGEM EXPLOSIVA by @nitrxm and others. Flash warning.",
+   "tags": [
+    "#bugatti",
+    "#chiron",
+    "#caredit",
+    "#montagem",
+    "#edit"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-28T05:19:45.822Z",
+   "log": [
+    {
+     "at": "2026-12-28T03:57:57.198Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-28T03:57:57.198Z",
+     "text": "10% done"
+    },
+    {
+     "at": "2026-12-28T04:16:26.425Z",
+     "text": "25% done"
+    },
+    {
+     "at": "2026-12-28T04:23:33.156Z",
+     "text": "40% done"
+    },
+    {
+     "at": "2026-12-28T04:30:42.481Z",
+     "text": "55% done"
+    },
+    {
+     "at": "2026-12-28T04:39:55.660Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-28T04:39:55.660Z",
+     "text": "62% done"
+    },
+    {
+     "at": "2026-12-28T04:42:13.217Z",
+     "text": "67% done"
+    },
+    {
+     "at": "2026-12-28T04:44:30.780Z",
+     "text": "65% done"
+    },
+    {
+     "at": "2026-12-28T04:49:03.328Z",
+     "text": "72% done"
+    },
+    {
+     "at": "2026-12-28T04:51:20.813Z",
+     "text": "70% done"
+    },
+    {
+     "at": "2026-12-28T04:56:14.355Z",
+     "text": "77% done"
+    },
+    {
+     "at": "2026-12-28T04:58:31.721Z",
+     "text": "75% done"
+    },
+    {
+     "at": "2026-12-28T05:03:04.257Z",
+     "text": "80% done"
+    },
+    {
+     "at": "2026-12-28T05:07:58.096Z",
+     "text": "87% done"
+    },
+    {
+     "at": "2026-12-28T05:10:15.337Z",
+     "text": "85% done"
+    },
+    {
+     "at": "2026-12-28T05:12:37.169Z",
+     "text": "90% done"
+    },
+    {
+     "at": "2026-12-28T05:19:24.599Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-28T05:19:24.599Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-28T05:19:45.822Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "crf450r-headbop",
    "title": "Honda CRF450R dirt bike",
@@ -330,110 +444,6 @@
     {
      "at": "2026-12-28T04:28:25.751Z",
      "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "req-bugatti-highway-race",
-   "title": "Bugatti racing on the highway",
-   "kind": "car",
-   "style": "Ink drive edit",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@yx5h.h"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-28T05:19:24.599Z",
-   "log": [
-    {
-     "at": "2026-12-28T03:51:05.485Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-28T03:57:57.198Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-28T03:57:57.198Z",
-     "text": "10% done"
-    },
-    {
-     "at": "2026-12-28T04:16:26.425Z",
-     "text": "25% done"
-    },
-    {
-     "at": "2026-12-28T04:23:33.156Z",
-     "text": "40% done"
-    },
-    {
-     "at": "2026-12-28T04:30:42.481Z",
-     "text": "55% done"
-    },
-    {
-     "at": "2026-12-28T04:39:55.660Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-28T04:39:55.660Z",
-     "text": "62% done"
-    },
-    {
-     "at": "2026-12-28T04:42:13.217Z",
-     "text": "67% done"
-    },
-    {
-     "at": "2026-12-28T04:44:30.780Z",
-     "text": "65% done"
-    },
-    {
-     "at": "2026-12-28T04:49:03.328Z",
-     "text": "72% done"
-    },
-    {
-     "at": "2026-12-28T04:51:20.813Z",
-     "text": "70% done"
-    },
-    {
-     "at": "2026-12-28T04:56:14.355Z",
-     "text": "77% done"
-    },
-    {
-     "at": "2026-12-28T04:58:31.721Z",
-     "text": "75% done"
-    },
-    {
-     "at": "2026-12-28T05:03:04.257Z",
-     "text": "80% done"
-    },
-    {
-     "at": "2026-12-28T05:07:58.096Z",
-     "text": "87% done"
-    },
-    {
-     "at": "2026-12-28T05:10:15.337Z",
-     "text": "85% done"
-    },
-    {
-     "at": "2026-12-28T05:12:37.169Z",
-     "text": "90% done"
-    },
-    {
-     "at": "2026-12-28T05:19:24.599Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-28T05:19:24.599Z",
-     "text": "98% done"
     }
    ]
   },
