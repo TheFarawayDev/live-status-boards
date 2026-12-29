@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T00:04:33.993Z",
+ "updated": "2026-12-29T00:04:35.901Z",
  "checkedTikTok": "2026-12-28T20:03:07.983Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,90 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-2012-toyota-tundra",
+   "title": "2012 Toyota Tundra",
+   "kind": "truck",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-13",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@infinity_rants777",
+    "@seed.103",
+    "@hammam.banan"
+   ],
+   "description": "2012 Toyota Tundra headbop, requested by @infinity_rants777 @seed.103 @hammam.banan. Green screen at the end, free to use. Inspired by @mapix30. Flash warning.",
+   "tags": [
+    "#toyota",
+    "#tundra",
+    "#truck",
+    "#headbop",
+    "#greenscreen"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T00:04:35.901Z",
+   "log": [
+    {
+     "at": "2026-12-28T23:40:51.404Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-28T23:40:51.404Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T23:40:51.404Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-28T23:43:09.275Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-28T23:43:09.275Z",
+     "text": "8% done"
+    },
+    {
+     "at": "2026-12-28T23:47:41.749Z",
+     "text": "20% done"
+    },
+    {
+     "at": "2026-12-28T23:52:17.055Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-28T23:52:17.055Z",
+     "text": "50% done"
+    },
+    {
+     "at": "2026-12-28T23:59:09.584Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-28T23:59:09.584Z",
+     "text": "80% done"
+    },
+    {
+     "at": "2026-12-29T00:03:42.315Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-29T00:04:35.901Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-dodge-charger",
    "title": "2015 Dodge Charger Scat Pack",
@@ -231,76 +315,6 @@
     {
      "at": "2026-12-29T00:03:42.347Z",
      "text": "85% done"
-    }
-   ]
-  },
-  {
-   "id": "req-2012-toyota-tundra",
-   "title": "2012 Toyota Tundra",
-   "kind": "truck",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@infinity_rants777",
-    "@seed.103",
-    "@hammam.banan"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T00:03:42.315Z",
-   "log": [
-    {
-     "at": "2026-12-28T23:40:51.404Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-28T23:40:51.404Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-28T23:40:51.404Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-28T23:43:09.275Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-28T23:43:09.275Z",
-     "text": "8% done"
-    },
-    {
-     "at": "2026-12-28T23:47:41.749Z",
-     "text": "20% done"
-    },
-    {
-     "at": "2026-12-28T23:52:17.055Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-28T23:52:17.055Z",
-     "text": "50% done"
-    },
-    {
-     "at": "2026-12-28T23:59:09.584Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-28T23:59:09.584Z",
-     "text": "80% done"
-    },
-    {
-     "at": "2026-12-29T00:03:42.315Z",
-     "text": "98% done"
     }
    ]
   },
