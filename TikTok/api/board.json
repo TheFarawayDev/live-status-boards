@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T23:27:16.656Z",
+ "updated": "2026-12-29T23:27:53.774Z",
  "checkedTikTok": "2026-12-29T18:38:09.895Z",
  "statuses": {
   "working": "Being made",
@@ -23,28 +23,38 @@
  "items": [
   {
    "id": "req-audi-q7",
-   "title": "2019 Audi Q7",
+   "title": "Audi Q7",
    "kind": "car",
    "style": "Flash cut edit",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-15",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@ip15protech",
     "@vlasoerz19q",
     "@trippi_litovsky",
     "@dima451007"
    ],
-   "description": null,
-   "tags": [],
+   "description": "Audi Q7, room for seven. Requested by @ip15protech @vlasoerz19q @trippi_litovsky @dima451007. Style inspired by @bozokitty. Flash warning.",
+   "tags": [
+    "#audi",
+    "#q7",
+    "#audiq7",
+    "#quattro",
+    "#caredit"
+   ],
    "cover": null,
    "url": null,
    "views": null,
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-29T23:27:16.656Z",
+   "updated": "2026-12-29T23:27:53.774Z",
    "log": [
     {
      "at": "2026-12-29T23:16:52.731Z",
@@ -81,6 +91,10 @@
     {
      "at": "2026-12-29T23:27:16.656Z",
      "text": "98% done"
+    },
+    {
+     "at": "2026-12-29T23:27:53.774Z",
+     "text": "Moved to Waiting to post"
     }
    ]
   },
