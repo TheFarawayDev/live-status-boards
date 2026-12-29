@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T19:54:59.522Z",
+ "updated": "2026-12-29T19:55:19.042Z",
  "checkedTikTok": "2026-12-29T18:38:09.895Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,124 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-mitsubishi-lancer-evo-ix",
+   "title": "Mitsubishi Lancer Evo IX",
+   "kind": "car",
+   "style": "Rally edit",
+   "status": "working",
+   "stage": "building",
+   "progress": 68,
+   "release": null,
+   "requestedBy": [
+    "@ms_sevenup",
+    "@oreo39kld"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T19:55:19.042Z",
+   "log": [
+    {
+     "at": "2026-12-27T11:38:03.623Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-29T19:55:19.042Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T19:55:19.042Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-29T19:55:19.042Z",
+     "text": "68% done"
+    }
+   ]
+  },
+  {
+   "id": "req-audi-quattro-s1",
+   "title": "Audi Quattro S1",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@altx0037",
+    "@fandelmotorv8"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T19:55:18.968Z",
+   "log": [
+    {
+     "at": "2026-12-27T18:19:44.258Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-29T19:27:32.800Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T19:27:32.800Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T19:27:32.800Z",
+     "text": "3% done"
+    },
+    {
+     "at": "2026-12-29T19:29:55.084Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-29T19:29:55.084Z",
+     "text": "8% done"
+    },
+    {
+     "at": "2026-12-29T19:36:44.622Z",
+     "text": "14% done"
+    },
+    {
+     "at": "2026-12-29T19:39:02.045Z",
+     "text": "20% done"
+    },
+    {
+     "at": "2026-12-29T19:43:34.758Z",
+     "text": "32% done"
+    },
+    {
+     "at": "2026-12-29T19:45:52.728Z",
+     "text": "42% done"
+    },
+    {
+     "at": "2026-12-29T19:52:41.164Z",
+     "text": "55% done"
+    },
+    {
+     "at": "2026-12-29T19:54:59.522Z",
+     "text": "68% done"
+    },
+    {
+     "at": "2026-12-29T19:55:18.968Z",
+     "text": "Moved to Requested"
+    }
+   ]
+  },
   {
    "id": "req-lexus-lfa",
    "title": "Lexus LFA",
@@ -127,79 +245,6 @@
     {
      "at": "2026-12-29T19:52:41.246Z",
      "text": "50% done"
-    }
-   ]
-  },
-  {
-   "id": "req-audi-quattro-s1",
-   "title": "Audi Quattro S1",
-   "kind": "car",
-   "style": "Rally edit",
-   "status": "working",
-   "stage": "building",
-   "progress": 68,
-   "release": null,
-   "requestedBy": [
-    "@altx0037",
-    "@fandelmotorv8"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T19:54:59.522Z",
-   "log": [
-    {
-     "at": "2026-12-27T18:19:44.258Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-29T19:27:32.800Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-29T19:27:32.800Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-29T19:27:32.800Z",
-     "text": "3% done"
-    },
-    {
-     "at": "2026-12-29T19:29:55.084Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-29T19:29:55.084Z",
-     "text": "8% done"
-    },
-    {
-     "at": "2026-12-29T19:36:44.622Z",
-     "text": "14% done"
-    },
-    {
-     "at": "2026-12-29T19:39:02.045Z",
-     "text": "20% done"
-    },
-    {
-     "at": "2026-12-29T19:43:34.758Z",
-     "text": "32% done"
-    },
-    {
-     "at": "2026-12-29T19:45:52.728Z",
-     "text": "42% done"
-    },
-    {
-     "at": "2026-12-29T19:52:41.164Z",
-     "text": "55% done"
-    },
-    {
-     "at": "2026-12-29T19:54:59.522Z",
-     "text": "68% done"
     }
    ]
   },
@@ -11040,35 +11085,6 @@
    "check": null,
    "updated": "2026-12-29T15:21:12.465Z",
    "log": []
-  },
-  {
-   "id": "req-mitsubishi-lancer-evo-ix",
-   "title": "Mitsubishi Lancer Evo IX",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@ms_sevenup",
-    "@oreo39kld"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T15:21:12.307Z",
-   "log": [
-    {
-     "at": "2026-12-27T11:38:03.623Z",
-     "text": "Added to the board"
-    }
-   ]
   },
   {
    "id": "req-2012-kia-sportage",
