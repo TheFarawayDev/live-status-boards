@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T18:41:11.984Z",
+ "updated": "2026-12-29T18:43:29.928Z",
  "checkedTikTok": "2026-12-29T18:38:09.895Z",
  "statuses": {
   "working": "Being made",
@@ -136,7 +136,7 @@
    "style": "Real footage edit",
    "status": "working",
    "stage": "planned",
-   "progress": 3,
+   "progress": 2,
    "release": null,
    "requestedBy": [
     "@saschibi",
@@ -150,7 +150,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-29T18:21:46.218Z",
+   "updated": "2026-12-29T18:43:29.928Z",
    "log": [
     {
      "at": "2026-12-28T04:00:28.268Z",
@@ -167,6 +167,10 @@
     {
      "at": "2026-12-29T18:18:44.267Z",
      "text": "3% done"
+    },
+    {
+     "at": "2026-12-29T18:43:29.928Z",
+     "text": "2% done"
     }
    ]
   },
@@ -176,8 +180,8 @@
    "kind": "tank",
    "style": "Night edit",
    "status": "working",
-   "stage": "rendering",
-   "progress": 60,
+   "stage": "checking",
+   "progress": 98,
    "release": null,
    "requestedBy": [
     "@bollocks069"
@@ -190,7 +194,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-29T18:40:27.623Z",
+   "updated": "2026-12-29T18:43:29.852Z",
    "log": [
     {
      "at": "2026-12-27T05:01:16.351Z",
@@ -231,6 +235,14 @@
     {
      "at": "2026-12-29T18:40:27.623Z",
      "text": "60% done"
+    },
+    {
+     "at": "2026-12-29T18:43:29.852Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-29T18:43:29.852Z",
+     "text": "98% done"
     }
    ]
   },
