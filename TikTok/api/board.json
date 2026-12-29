@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T18:47:05.427Z",
+ "updated": "2026-12-29T18:47:08.057Z",
  "checkedTikTok": "2026-12-29T18:38:09.895Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,92 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-challenger-2",
+   "title": "Challenger 2",
+   "kind": "tank",
+   "style": "Night edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-14",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@bollocks069"
+   ],
+   "description": "Challenger 2 at night, 120 mm rifled gun. Requested by @bollocks069. Flash warning. Photos: UK MOD, Crown copyright (OGL v3.0), edited.",
+   "tags": [
+    "#challenger2",
+    "#tank",
+    "#britisharmy",
+    "#tankedit",
+    "#military"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T18:47:08.057Z",
+   "log": [
+    {
+     "at": "2026-12-27T05:01:16.351Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-29T18:18:44.237Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T18:18:44.237Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T18:18:44.237Z",
+     "text": "3% done"
+    },
+    {
+     "at": "2026-12-29T18:21:46.182Z",
+     "text": "2% done"
+    },
+    {
+     "at": "2026-12-29T18:28:39.282Z",
+     "text": "8% done"
+    },
+    {
+     "at": "2026-12-29T18:33:14.976Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-29T18:33:14.976Z",
+     "text": "15% done"
+    },
+    {
+     "at": "2026-12-29T18:40:27.623Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-29T18:40:27.623Z",
+     "text": "60% done"
+    },
+    {
+     "at": "2026-12-29T18:43:29.852Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-29T18:43:29.852Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-29T18:47:08.057Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-2021-toyota-land-cruiser-prado",
    "title": "2021 Toyota Land Cruiser Prado",
@@ -256,78 +342,6 @@
     {
      "at": "2026-12-29T18:43:29.928Z",
      "text": "2% done"
-    }
-   ]
-  },
-  {
-   "id": "req-challenger-2",
-   "title": "Challenger 2",
-   "kind": "tank",
-   "style": "Night edit",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@bollocks069"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T18:43:29.852Z",
-   "log": [
-    {
-     "at": "2026-12-27T05:01:16.351Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-29T18:18:44.237Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-29T18:18:44.237Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-29T18:18:44.237Z",
-     "text": "3% done"
-    },
-    {
-     "at": "2026-12-29T18:21:46.182Z",
-     "text": "2% done"
-    },
-    {
-     "at": "2026-12-29T18:28:39.282Z",
-     "text": "8% done"
-    },
-    {
-     "at": "2026-12-29T18:33:14.976Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-29T18:33:14.976Z",
-     "text": "15% done"
-    },
-    {
-     "at": "2026-12-29T18:40:27.623Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-29T18:40:27.623Z",
-     "text": "60% done"
-    },
-    {
-     "at": "2026-12-29T18:43:29.852Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-29T18:43:29.852Z",
-     "text": "98% done"
     }
    ]
   },
