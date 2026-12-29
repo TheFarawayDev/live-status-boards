@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T21:17:28.584Z",
+ "updated": "2026-12-29T21:24:16.632Z",
  "checkedTikTok": "2026-12-29T18:38:09.895Z",
  "statuses": {
   "working": "Being made",
@@ -338,8 +338,8 @@
    "kind": "car",
    "style": "Space edit",
    "status": "working",
-   "stage": "rendering",
-   "progress": 80,
+   "stage": "checking",
+   "progress": 98,
    "release": null,
    "requestedBy": [
     "@storm_edits.5"
@@ -352,7 +352,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-29T20:49:17.637Z",
+   "updated": "2026-12-29T21:24:16.632Z",
    "log": [
     {
      "at": "2026-12-28T11:14:45.116Z",
@@ -405,6 +405,14 @@
     {
      "at": "2026-12-29T20:49:17.637Z",
      "text": "80% done"
+    },
+    {
+     "at": "2026-12-29T21:24:16.632Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-29T21:24:16.632Z",
+     "text": "98% done"
     }
    ]
   },
