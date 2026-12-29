@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T18:58:37.427Z",
+ "updated": "2026-12-29T18:59:31.379Z",
  "checkedTikTok": "2026-12-29T18:38:09.895Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,82 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-mercedes-e63-amg-w211",
+   "title": "Mercedes E63 AMG W211",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-14",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@w211omercedes",
+    "@w211e55hipe",
+    "@prava_095"
+   ],
+   "description": "Mercedes E63 AMG W211 headbop, requested by @w211omercedes @w211e55hipe @prava_095. Green screen at the end, free to use. Inspired by @mapix30. Flash warning.",
+   "tags": [
+    "#mercedes",
+    "#e63amg",
+    "#w211",
+    "#headbop",
+    "#greenscreen"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T18:59:31.379Z",
+   "log": [
+    {
+     "at": "2026-12-27T05:01:15.817Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-29T18:18:44.165Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T18:18:44.165Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T18:18:44.165Z",
+     "text": "3% done"
+    },
+    {
+     "at": "2026-12-29T18:45:48.001Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-29T18:45:48.001Z",
+     "text": "45% done"
+    },
+    {
+     "at": "2026-12-29T18:56:19.412Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-29T18:56:19.412Z",
+     "text": "90% done"
+    },
+    {
+     "at": "2026-12-29T18:58:37.350Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-29T18:59:31.379Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-challenger-2",
    "title": "Challenger 2",
@@ -431,68 +507,6 @@
     },
     {
      "at": "2026-12-29T18:58:37.389Z",
-     "text": "98% done"
-    }
-   ]
-  },
-  {
-   "id": "req-mercedes-e63-amg-w211",
-   "title": "Mercedes E63 AMG W211",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@w211omercedes",
-    "@w211e55hipe",
-    "@prava_095"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T18:58:37.350Z",
-   "log": [
-    {
-     "at": "2026-12-27T05:01:15.817Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-29T18:18:44.165Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-29T18:18:44.165Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-29T18:18:44.165Z",
-     "text": "3% done"
-    },
-    {
-     "at": "2026-12-29T18:45:48.001Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-29T18:45:48.001Z",
-     "text": "45% done"
-    },
-    {
-     "at": "2026-12-29T18:56:19.412Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-29T18:56:19.412Z",
-     "text": "90% done"
-    },
-    {
-     "at": "2026-12-29T18:58:37.350Z",
      "text": "98% done"
     }
    ]
