@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T19:06:21.370Z",
+ "updated": "2026-12-29T19:06:51.923Z",
  "checkedTikTok": "2026-12-29T18:38:09.895Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,93 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-nissan-gt-r-r35",
+   "title": "Nissan GT-R R35",
+   "kind": "car",
+   "style": "Real footage edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-14",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@saschibi",
+    "@arthursamuel782"
+   ],
+   "description": "Nissan GT-R R35, neon night. Requested by @saschibi @arthursamuel782. Flash warning.",
+   "tags": [
+    "#nissan",
+    "#gtr",
+    "#r35",
+    "#jdm",
+    "#caredit"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T19:06:51.923Z",
+   "log": [
+    {
+     "at": "2026-12-28T04:00:28.268Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-29T18:18:44.267Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T18:18:44.267Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T18:18:44.267Z",
+     "text": "3% done"
+    },
+    {
+     "at": "2026-12-29T18:43:29.928Z",
+     "text": "2% done"
+    },
+    {
+     "at": "2026-12-29T18:51:43.794Z",
+     "text": "8% done"
+    },
+    {
+     "at": "2026-12-29T18:54:01.543Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-29T18:54:01.543Z",
+     "text": "20% done"
+    },
+    {
+     "at": "2026-12-29T18:58:37.427Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-29T18:58:37.427Z",
+     "text": "55% done"
+    },
+    {
+     "at": "2026-12-29T19:06:21.370Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-29T19:06:21.370Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-29T19:06:51.923Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-bmw-m3-e36",
    "title": "BMW M3 E36",
@@ -457,79 +544,6 @@
     {
      "at": "2026-12-29T18:41:09.656Z",
      "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "req-nissan-gt-r-r35",
-   "title": "Nissan GT-R R35",
-   "kind": "car",
-   "style": "Real footage edit",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@saschibi",
-    "@arthursamuel782"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T19:06:21.370Z",
-   "log": [
-    {
-     "at": "2026-12-28T04:00:28.268Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-29T18:18:44.267Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-29T18:18:44.267Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-29T18:18:44.267Z",
-     "text": "3% done"
-    },
-    {
-     "at": "2026-12-29T18:43:29.928Z",
-     "text": "2% done"
-    },
-    {
-     "at": "2026-12-29T18:51:43.794Z",
-     "text": "8% done"
-    },
-    {
-     "at": "2026-12-29T18:54:01.543Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-29T18:54:01.543Z",
-     "text": "20% done"
-    },
-    {
-     "at": "2026-12-29T18:58:37.427Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-29T18:58:37.427Z",
-     "text": "55% done"
-    },
-    {
-     "at": "2026-12-29T19:06:21.370Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-29T19:06:21.370Z",
-     "text": "98% done"
     }
    ]
   },
