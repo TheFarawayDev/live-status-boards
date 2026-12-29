@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T01:39:04.754Z",
+ "updated": "2026-12-29T01:39:25.994Z",
  "checkedTikTok": "2026-12-29T00:26:50.932Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,119 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-bugatti-on-a-highway",
+   "title": "BMW M340i on a highway",
+   "kind": "car",
+   "style": "Real footage edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-06",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [],
+   "description": "BMW M340i, empty lane and a full tank. Flash warning.",
+   "tags": [
+    "#bmw",
+    "#m340i",
+    "#bmwm",
+    "#caredit",
+    "#edit"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T01:39:25.994Z",
+   "log": [
+    {
+     "at": "2026-12-26T20:23:36.288Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-26T20:42:45.707Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-26T20:42:45.707Z",
+     "text": "12% done"
+    },
+    {
+     "at": "2026-12-26T20:48:06.029Z",
+     "text": "35% done"
+    },
+    {
+     "at": "2026-12-26T20:52:44.045Z",
+     "text": "65% done"
+    },
+    {
+     "at": "2026-12-26T21:01:32.934Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-26T21:01:32.934Z",
+     "text": "72% done"
+    },
+    {
+     "at": "2026-12-26T21:16:09.230Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-26T21:16:09.230Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-26T21:16:41.361Z",
+     "text": "Moved to Waiting to post"
+    },
+    {
+     "at": "2026-12-28T23:21:52.164Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-28T23:21:52.164Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T23:21:52.164Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-28T23:24:09.637Z",
+     "text": "3% done"
+    },
+    {
+     "at": "2026-12-28T23:28:44.091Z",
+     "text": "8% done"
+    },
+    {
+     "at": "2026-12-28T23:33:18.716Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-28T23:33:18.716Z",
+     "text": "20% done"
+    },
+    {
+     "at": "2026-12-29T01:29:59.594Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T01:29:59.594Z",
+     "text": "22% done"
+    },
+    {
+     "at": "2026-12-29T01:39:25.994Z",
+     "text": "Moved to Waiting to post"
+    }
+   ],
+   "undated": false
+  },
   {
    "id": "req-t-80",
    "title": "T-80U",
@@ -345,119 +458,6 @@
      "text": "Moved to Waiting to post"
     }
    ]
-  },
-  {
-   "id": "req-bugatti-on-a-highway",
-   "title": "BMW M340i on a highway",
-   "kind": "car",
-   "style": "Real footage edit",
-   "status": "working",
-   "stage": "planned",
-   "progress": 22,
-   "release": {
-    "date": "2027-01-06",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [],
-   "description": "BMW M340i, empty lane and a full tank. Flash warning.",
-   "tags": [
-    "#bmw",
-    "#m340i",
-    "#bmwm",
-    "#caredit",
-    "#edit"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T01:32:17.359Z",
-   "log": [
-    {
-     "at": "2026-12-26T20:23:36.288Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-26T20:23:36.288Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-26T20:42:45.707Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-26T20:42:45.707Z",
-     "text": "12% done"
-    },
-    {
-     "at": "2026-12-26T20:48:06.029Z",
-     "text": "35% done"
-    },
-    {
-     "at": "2026-12-26T20:52:44.045Z",
-     "text": "65% done"
-    },
-    {
-     "at": "2026-12-26T21:01:32.934Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-26T21:01:32.934Z",
-     "text": "72% done"
-    },
-    {
-     "at": "2026-12-26T21:16:09.230Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-26T21:16:09.230Z",
-     "text": "98% done"
-    },
-    {
-     "at": "2026-12-26T21:16:41.361Z",
-     "text": "Moved to Waiting to post"
-    },
-    {
-     "at": "2026-12-28T23:21:52.164Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-28T23:21:52.164Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-28T23:21:52.164Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-28T23:24:09.637Z",
-     "text": "3% done"
-    },
-    {
-     "at": "2026-12-28T23:28:44.091Z",
-     "text": "8% done"
-    },
-    {
-     "at": "2026-12-28T23:33:18.716Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-28T23:33:18.716Z",
-     "text": "20% done"
-    },
-    {
-     "at": "2026-12-29T01:29:59.594Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-29T01:29:59.594Z",
-     "text": "22% done"
-    }
-   ],
-   "undated": false
   },
   {
    "id": "req-bugatti-highway-race",
