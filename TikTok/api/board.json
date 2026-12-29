@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T18:24:04.105Z",
+ "updated": "2026-12-29T18:26:21.787Z",
  "checkedTikTok": "2026-12-29T15:21:12.575Z",
  "statuses": {
   "working": "Being made",
@@ -196,8 +196,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "planned",
-   "progress": 5,
+   "stage": "building",
+   "progress": 15,
    "release": null,
    "requestedBy": [
     "@_nxsmn_",
@@ -212,7 +212,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-29T18:21:46.048Z",
+   "updated": "2026-12-29T18:26:21.787Z",
    "log": [
     {
      "at": "2026-12-29T18:18:44.114Z",
@@ -229,6 +229,14 @@
     {
      "at": "2026-12-29T18:21:46.048Z",
      "text": "5% done"
+    },
+    {
+     "at": "2026-12-29T18:26:21.787Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-29T18:26:21.787Z",
+     "text": "15% done"
     }
    ]
   },
