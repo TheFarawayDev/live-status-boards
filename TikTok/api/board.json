@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T00:04:37.825Z",
+ "updated": "2026-12-29T00:04:39.873Z",
  "checkedTikTok": "2026-12-28T20:03:07.983Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,82 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-t-80",
+   "title": "T-80U",
+   "kind": "tank",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-13",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@upolnomocheniy62",
+    "@ltrnesg",
+    "@hijau.warna.seped"
+   ],
+   "description": "T-80U headbop. 46 tonnes, 125 mm gun, gas turbine engine. Requested by @upolnomocheniy62 @ltrnesg @hijau.warna.seped. Green screen at the end, free to use. Inspired by @mapix30. Flash warning.",
+   "tags": [
+    "#t80u",
+    "#t80",
+    "#tank",
+    "#headbop",
+    "#greenscreen"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T00:04:39.873Z",
+   "log": [
+    {
+     "at": "2026-12-28T23:40:51.472Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-28T23:40:51.472Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-28T23:40:51.472Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-28T23:47:41.781Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-28T23:47:41.781Z",
+     "text": "20% done"
+    },
+    {
+     "at": "2026-12-28T23:49:59.297Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-28T23:49:59.297Z",
+     "text": "50% done"
+    },
+    {
+     "at": "2026-12-28T23:56:52.107Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-28T23:56:52.107Z",
+     "text": "85% done"
+    },
+    {
+     "at": "2026-12-29T00:04:39.873Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-mitsubishi-lancer",
    "title": "Mitsubishi Lancer GTS",
@@ -267,68 +343,6 @@
     {
      "at": "2026-12-29T00:04:33.993Z",
      "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "req-t-80",
-   "title": "T-80U",
-   "kind": "tank",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 85,
-   "release": null,
-   "requestedBy": [
-    "@upolnomocheniy62",
-    "@ltrnesg",
-    "@hijau.warna.seped"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-28T23:56:52.107Z",
-   "log": [
-    {
-     "at": "2026-12-28T23:40:51.472Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-28T23:40:51.472Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-28T23:40:51.472Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-28T23:47:41.781Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-28T23:47:41.781Z",
-     "text": "20% done"
-    },
-    {
-     "at": "2026-12-28T23:49:59.297Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-28T23:49:59.297Z",
-     "text": "50% done"
-    },
-    {
-     "at": "2026-12-28T23:56:52.107Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-28T23:56:52.107Z",
-     "text": "85% done"
     }
    ]
   },
