@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T02:57:17.388Z",
+ "updated": "2026-12-29T02:59:34.927Z",
  "checkedTikTok": "2026-12-29T00:26:50.932Z",
  "statuses": {
   "working": "Being made",
@@ -27,8 +27,8 @@
    "kind": "tank",
    "style": "Headbop",
    "status": "working",
-   "stage": "planned",
-   "progress": 2,
+   "stage": "building",
+   "progress": 8,
    "release": null,
    "requestedBy": [
     "@fikri_badminton_atlet",
@@ -43,7 +43,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-29T02:54:44.286Z",
+   "updated": "2026-12-29T02:59:34.927Z",
    "log": [
     {
      "at": "2026-12-27T05:01:14.553Z",
@@ -64,6 +64,14 @@
     {
      "at": "2026-12-29T02:54:44.286Z",
      "text": "2% done"
+    },
+    {
+     "at": "2026-12-29T02:59:34.927Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-29T02:59:34.927Z",
+     "text": "8% done"
     }
    ]
   },
@@ -124,7 +132,7 @@
    "style": "Headbop",
    "status": "working",
    "stage": "building",
-   "progress": 12,
+   "progress": 25,
    "release": null,
    "requestedBy": [
     "@braydennguyen5",
@@ -140,7 +148,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-29T02:57:01.723Z",
+   "updated": "2026-12-29T02:59:34.885Z",
    "log": [
     {
      "at": "2026-12-29T02:51:54.448Z",
@@ -165,6 +173,10 @@
     {
      "at": "2026-12-29T02:57:01.723Z",
      "text": "12% done"
+    },
+    {
+     "at": "2026-12-29T02:59:34.885Z",
+     "text": "25% done"
     }
    ]
   },
