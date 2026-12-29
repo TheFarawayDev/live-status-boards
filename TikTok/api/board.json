@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T03:02:02.355Z",
+ "updated": "2026-12-29T03:04:20.170Z",
  "checkedTikTok": "2026-12-29T03:02:02.355Z",
  "statuses": {
   "working": "Being made",
@@ -27,8 +27,8 @@
    "kind": "tank",
    "style": "Headbop",
    "status": "working",
-   "stage": "building",
-   "progress": 8,
+   "stage": "rendering",
+   "progress": 60,
    "release": null,
    "requestedBy": [
     "@fikri_badminton_atlet",
@@ -43,7 +43,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-29T02:59:34.927Z",
+   "updated": "2026-12-29T03:04:20.170Z",
    "log": [
     {
      "at": "2026-12-27T05:01:14.553Z",
@@ -72,6 +72,14 @@
     {
      "at": "2026-12-29T02:59:34.927Z",
      "text": "8% done"
+    },
+    {
+     "at": "2026-12-29T03:04:20.170Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-29T03:04:20.170Z",
+     "text": "60% done"
     }
    ]
   },
@@ -81,8 +89,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "building",
-   "progress": 12,
+   "stage": "rendering",
+   "progress": 45,
    "release": null,
    "requestedBy": [
     "@arianleedg",
@@ -97,7 +105,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-29T02:57:01.762Z",
+   "updated": "2026-12-29T03:04:20.110Z",
    "log": [
     {
      "at": "2026-12-29T02:51:54.479Z",
@@ -122,6 +130,14 @@
     {
      "at": "2026-12-29T02:57:01.762Z",
      "text": "12% done"
+    },
+    {
+     "at": "2026-12-29T03:04:20.110Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-29T03:04:20.110Z",
+     "text": "45% done"
     }
    ]
   },
@@ -186,8 +202,8 @@
    "kind": "machine",
    "style": "Headbop",
    "status": "working",
-   "stage": "building",
-   "progress": 20,
+   "stage": "rendering",
+   "progress": 55,
    "release": null,
    "requestedBy": [],
    "description": null,
@@ -198,7 +214,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-29T03:01:52.170Z",
+   "updated": "2026-12-29T03:04:20.068Z",
    "log": [
     {
      "at": "2026-12-29T02:51:54.385Z",
@@ -227,6 +243,14 @@
     {
      "at": "2026-12-29T03:01:52.170Z",
      "text": "20% done"
+    },
+    {
+     "at": "2026-12-29T03:04:20.068Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-29T03:04:20.068Z",
+     "text": "55% done"
     }
    ]
   },
