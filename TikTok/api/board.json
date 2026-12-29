@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T18:59:31.379Z",
+ "updated": "2026-12-29T18:59:33.673Z",
  "checkedTikTok": "2026-12-29T18:38:09.895Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,90 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-bmw-m3-e36",
+   "title": "BMW M3 E36",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-14",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@chaz2151",
+    "@fabianpopan2",
+    "@46.davizx"
+   ],
+   "description": "BMW M3 E36 headbop, requested by @chaz2151 @fabianpopan2 @46.davizx. Green screen at the end, free to use. Inspired by @mapix30. Flash warning.",
+   "tags": [
+    "#bmw",
+    "#m3",
+    "#e36",
+    "#headbop",
+    "#greenscreen"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T18:59:33.673Z",
+   "log": [
+    {
+     "at": "2026-12-27T05:01:15.431Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-29T18:18:44.203Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T18:18:44.203Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T18:18:44.203Z",
+     "text": "3% done"
+    },
+    {
+     "at": "2026-12-29T18:33:14.848Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-29T18:33:14.848Z",
+     "text": "10% done"
+    },
+    {
+     "at": "2026-12-29T18:40:27.475Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-29T18:40:27.475Z",
+     "text": "45% done"
+    },
+    {
+     "at": "2026-12-29T18:49:25.667Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-29T18:49:25.667Z",
+     "text": "85% done"
+    },
+    {
+     "at": "2026-12-29T18:58:37.389Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-29T18:59:33.673Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-mercedes-e63-amg-w211",
    "title": "Mercedes E63 AMG W211",
@@ -438,76 +522,6 @@
     {
      "at": "2026-12-29T18:58:37.427Z",
      "text": "55% done"
-    }
-   ]
-  },
-  {
-   "id": "req-bmw-m3-e36",
-   "title": "BMW M3 E36",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@chaz2151",
-    "@fabianpopan2",
-    "@46.davizx"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T18:58:37.389Z",
-   "log": [
-    {
-     "at": "2026-12-27T05:01:15.431Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-29T18:18:44.203Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-29T18:18:44.203Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-29T18:18:44.203Z",
-     "text": "3% done"
-    },
-    {
-     "at": "2026-12-29T18:33:14.848Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-29T18:33:14.848Z",
-     "text": "10% done"
-    },
-    {
-     "at": "2026-12-29T18:40:27.475Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-29T18:40:27.475Z",
-     "text": "45% done"
-    },
-    {
-     "at": "2026-12-29T18:49:25.667Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-29T18:49:25.667Z",
-     "text": "85% done"
-    },
-    {
-     "at": "2026-12-29T18:58:37.389Z",
-     "text": "98% done"
     }
    ]
   },
