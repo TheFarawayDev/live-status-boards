@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T20:40:03.148Z",
+ "updated": "2026-12-29T20:40:05.884Z",
  "checkedTikTok": "2026-12-29T18:38:09.895Z",
  "statuses": {
   "working": "Being made",
@@ -22,67 +22,37 @@
  ],
  "items": [
   {
-   "id": "humans-quotes-edit",
-   "title": "But what is yours?",
-   "kind": "nature",
-   "style": "Quote edit",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": {
-    "date": "2027-01-14",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [],
-   "description": "Every human carries a quote. What is yours? First one by @Cams.secrets. Inspired by @steep.sad. Fast cuts at the end.",
-   "tags": [
-    "#quotes",
-    "#quoteoftheday",
-    "#life",
-    "#human",
-    "#deep"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T20:40:03.148Z",
-   "log": [
-    {
-     "at": "2026-12-29T20:40:03.059Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-29T20:40:03.059Z",
-     "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
    "id": "req-mitsubishi-lancer-evo-ix",
    "title": "Mitsubishi Lancer Evo IX",
    "kind": "car",
    "style": "Rally edit",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-15",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@ms_sevenup",
     "@oreo39kld"
    ],
-   "description": null,
-   "tags": [],
+   "description": "Mitsubishi Lancer Evo IX, night stage to gravel. Requested by @ms_sevenup @oreo39kld. Flash warning.",
+   "tags": [
+    "#lancer",
+    "#evo9",
+    "#rally",
+    "#mitsubishi",
+    "#caredit"
+   ],
    "cover": null,
    "url": null,
    "views": null,
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-29T20:39:20.066Z",
+   "updated": "2026-12-29T20:40:05.884Z",
    "log": [
     {
      "at": "2026-12-27T11:38:03.623Z",
@@ -131,6 +101,50 @@
     {
      "at": "2026-12-29T20:39:20.066Z",
      "text": "98% done"
+    },
+    {
+     "at": "2026-12-29T20:40:05.884Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
+  {
+   "id": "humans-quotes-edit",
+   "title": "But what is yours?",
+   "kind": "nature",
+   "style": "Quote edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-14",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [],
+   "description": "Every human carries a quote. What is yours? First one by @Cams.secrets. Inspired by @steep.sad. Fast cuts at the end.",
+   "tags": [
+    "#quotes",
+    "#quoteoftheday",
+    "#life",
+    "#human",
+    "#deep"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T20:40:03.148Z",
+   "log": [
+    {
+     "at": "2026-12-29T20:40:03.059Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-29T20:40:03.059Z",
+     "text": "Moved to Waiting to post"
     }
    ]
   },
