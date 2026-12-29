@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T02:44:39.739Z",
+ "updated": "2026-12-29T02:51:54.512Z",
  "checkedTikTok": "2026-12-29T00:26:50.932Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,163 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-leopard-2ri",
+   "title": "Leopard 2RI",
+   "kind": "tank",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@fikri_badminton_atlet",
+    "@arsyauwarahanako",
+    "@az_endpanzer.iii"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T02:51:54.512Z",
+   "log": [
+    {
+     "at": "2026-12-27T05:01:14.553Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-29T02:51:54.512Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T02:51:54.512Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T02:51:54.512Z",
+     "text": "5% done"
+    }
+   ]
+  },
+  {
+   "id": "req-2009-toyota-camry-se",
+   "title": "2009 Toyota Camry SE",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@arianleedg",
+    "@era..nurik",
+    "@nitrov.editss"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T02:51:54.479Z",
+   "log": [
+    {
+     "at": "2026-12-29T02:51:54.479Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T02:51:54.479Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T02:51:54.479Z",
+     "text": "5% done"
+    }
+   ]
+  },
+  {
+   "id": "req-acura-mdx",
+   "title": "Acura MDX",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [
+    "@braydennguyen5",
+    "@yx5h.h",
+    "@ashehslife",
+    "@k_nin5"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T02:51:54.448Z",
+   "log": [
+    {
+     "at": "2026-12-29T02:51:54.448Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T02:51:54.448Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T02:51:54.448Z",
+     "text": "5% done"
+    }
+   ]
+  },
+  {
+   "id": "req-nyc-subway-r46-q",
+   "title": "NYC subway R46, Q train",
+   "kind": "machine",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 5,
+   "release": null,
+   "requestedBy": [],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T02:51:54.419Z",
+   "log": [
+    {
+     "at": "2026-12-29T02:51:54.385Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-29T02:51:54.419Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T02:51:54.419Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T02:51:54.419Z",
+     "text": "5% done"
+    }
+   ]
+  },
   {
    "id": "bmw-z3-ink-edit",
    "title": "BMW Z3 on the coast road",
@@ -8538,57 +8695,6 @@
    "log": []
   },
   {
-   "id": "req-acura-mdx",
-   "title": "Acura MDX",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@braydennguyen5",
-    "@yx5h.h",
-    "@ashehslife",
-    "@k_nin5"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T00:26:50.681Z",
-   "log": []
-  },
-  {
-   "id": "req-2009-toyota-camry-se",
-   "title": "2009 Toyota Camry SE",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@arianleedg",
-    "@era..nurik",
-    "@nitrov.editss"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T18:19:45.173Z",
-   "log": []
-  },
-  {
    "id": "req-ford-expedition",
    "title": "Ford Expedition",
    "kind": "car",
@@ -8669,36 +8775,6 @@
    "log": [
     {
      "at": "2026-12-27T05:01:15.817Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-leopard-2ri",
-   "title": "Leopard 2RI",
-   "kind": "tank",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@fikri_badminton_atlet",
-    "@arsyauwarahanako",
-    "@az_endpanzer.iii"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-28T20:03:07.004Z",
-   "log": [
-    {
-     "at": "2026-12-27T05:01:14.553Z",
      "text": "Added to the board"
     }
    ]
