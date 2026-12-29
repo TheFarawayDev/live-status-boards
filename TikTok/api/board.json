@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T18:18:44.337Z",
+ "updated": "2026-12-29T18:21:46.218Z",
  "checkedTikTok": "2026-12-29T15:21:12.575Z",
  "statuses": {
   "working": "Being made",
@@ -42,7 +42,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-29T18:18:44.300Z",
+   "updated": "2026-12-29T18:21:46.218Z",
    "log": [
     {
      "at": "2026-12-28T04:00:28.268Z",
@@ -69,7 +69,7 @@
    "style": "Night edit",
    "status": "working",
    "stage": "planned",
-   "progress": 3,
+   "progress": 2,
    "release": null,
    "requestedBy": [
     "@bollocks069"
@@ -82,7 +82,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-29T18:18:44.337Z",
+   "updated": "2026-12-29T18:21:46.182Z",
    "log": [
     {
      "at": "2026-12-27T05:01:16.351Z",
@@ -99,6 +99,10 @@
     {
      "at": "2026-12-29T18:18:44.237Z",
      "text": "3% done"
+    },
+    {
+     "at": "2026-12-29T18:21:46.182Z",
+     "text": "2% done"
     }
    ]
   },
@@ -124,7 +128,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-29T18:18:44.203Z",
+   "updated": "2026-12-29T18:21:46.135Z",
    "log": [
     {
      "at": "2026-12-27T05:01:15.431Z",
@@ -166,7 +170,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-29T18:18:44.165Z",
+   "updated": "2026-12-29T18:21:46.091Z",
    "log": [
     {
      "at": "2026-12-27T05:01:15.817Z",
@@ -193,7 +197,7 @@
    "style": "Headbop",
    "status": "working",
    "stage": "planned",
-   "progress": 3,
+   "progress": 5,
    "release": null,
    "requestedBy": [
     "@_nxsmn_",
@@ -208,7 +212,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-29T18:18:44.114Z",
+   "updated": "2026-12-29T18:21:46.048Z",
    "log": [
     {
      "at": "2026-12-29T18:18:44.114Z",
@@ -221,6 +225,10 @@
     {
      "at": "2026-12-29T18:18:44.114Z",
      "text": "3% done"
+    },
+    {
+     "at": "2026-12-29T18:21:46.048Z",
+     "text": "5% done"
     }
    ]
   },
@@ -247,7 +255,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-29T18:18:44.073Z",
+   "updated": "2026-12-29T18:21:45.972Z",
    "log": [
     {
      "at": "2026-12-27T05:01:13.721Z",
