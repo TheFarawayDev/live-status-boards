@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T19:06:51.923Z",
+ "updated": "2026-12-29T19:27:33.019Z",
  "checkedTikTok": "2026-12-29T18:38:09.895Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,124 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-lexus-lfa",
+   "title": "Lexus LFA",
+   "kind": "car",
+   "style": "Mirror planet edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 3,
+   "release": null,
+   "requestedBy": [
+    "@fearsome_.tornado",
+    "@kanatetsu14"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T19:27:33.019Z",
+   "log": [
+    {
+     "at": "2026-12-29T19:27:33.019Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T19:27:33.019Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T19:27:33.019Z",
+     "text": "3% done"
+    }
+   ]
+  },
+  {
+   "id": "req-lamborghini-aventador-svj",
+   "title": "Lamborghini Aventador SVJ",
+   "kind": "car",
+   "style": "Space edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 3,
+   "release": null,
+   "requestedBy": [
+    "@storm_edits.5"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T19:27:32.982Z",
+   "log": [
+    {
+     "at": "2026-12-28T11:14:45.116Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-29T19:27:32.982Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T19:27:32.982Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T19:27:32.982Z",
+     "text": "3% done"
+    }
+   ]
+  },
+  {
+   "id": "req-audi-quattro-s1",
+   "title": "Audi Quattro S1",
+   "kind": "car",
+   "style": "Rally edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 3,
+   "release": null,
+   "requestedBy": [
+    "@altx0037",
+    "@fandelmotorv8"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T19:27:32.800Z",
+   "log": [
+    {
+     "at": "2026-12-27T18:19:44.258Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-29T19:27:32.800Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T19:27:32.800Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T19:27:32.800Z",
+     "text": "3% done"
+    }
+   ]
+  },
   {
    "id": "req-nissan-gt-r-r35",
    "title": "Nissan GT-R R35",
@@ -10055,30 +10173,6 @@
    ]
   },
   {
-   "id": "req-lexus-lfa",
-   "title": "Lexus LFA",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@fearsome_.tornado",
-    "@kanatetsu14"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T18:19:45.398Z",
-   "log": []
-  },
-  {
    "id": "req-renault-logan",
    "title": "Renault Logan",
    "kind": "car",
@@ -10908,35 +11002,6 @@
    "log": [
     {
      "at": "2026-12-27T11:38:03.623Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-audi-quattro-s1",
-   "title": "Audi Quattro S1",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@altx0037",
-    "@fandelmotorv8"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T15:21:12.143Z",
-   "log": [
-    {
-     "at": "2026-12-27T18:19:44.258Z",
      "text": "Added to the board"
     }
    ]
@@ -18538,34 +18603,6 @@
    "log": [
     {
      "at": "2026-12-28T11:14:45.080Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-lamborghini-aventador-svj",
-   "title": "Lamborghini Aventador SVJ",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@storm_edits.5"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-28T11:14:45.116Z",
-   "log": [
-    {
-     "at": "2026-12-28T11:14:45.116Z",
      "text": "Added to the board"
     }
    ]
