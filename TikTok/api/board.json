@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T02:36:32.653Z",
+ "updated": "2026-12-29T02:44:39.739Z",
  "checkedTikTok": "2026-12-29T00:26:50.932Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,120 @@
   "done"
  ],
  "items": [
+  {
+   "id": "bmw-z3-ink-edit",
+   "title": "BMW Z3 on the coast road",
+   "kind": "car",
+   "style": "Real footage edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-09",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@redminote15pro5g1"
+   ],
+   "description": "BMW Z3 on the coast road, roof down into the sunset. Made for @redminote15pro5g1 and his dad. Old film by ChrisXL.",
+   "tags": [
+    "#bmw",
+    "#z3",
+    "#bmwz3",
+    "#roadster",
+    "#caredit"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T02:44:39.739Z",
+   "log": [
+    {
+     "at": "2026-12-27T07:16:07.846Z",
+     "text": "Moved to Waiting to post"
+    },
+    {
+     "at": "2026-12-29T01:39:28.611Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T01:39:28.611Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T01:39:28.611Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-29T01:48:41.855Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-29T01:48:41.855Z",
+     "text": "15% done"
+    },
+    {
+     "at": "2026-12-29T01:50:59.289Z",
+     "text": "22% done"
+    },
+    {
+     "at": "2026-12-29T01:57:47.164Z",
+     "text": "32% done"
+    },
+    {
+     "at": "2026-12-29T02:00:28.248Z",
+     "text": "40% done"
+    },
+    {
+     "at": "2026-12-29T02:07:47.566Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-29T02:07:47.566Z",
+     "text": "45% done"
+    },
+    {
+     "at": "2026-12-29T02:12:20.115Z",
+     "text": "50% done"
+    },
+    {
+     "at": "2026-12-29T02:19:07.647Z",
+     "text": "58% done"
+    },
+    {
+     "at": "2026-12-29T02:21:24.931Z",
+     "text": "61% done"
+    },
+    {
+     "at": "2026-12-29T02:23:42.268Z",
+     "text": "70% done"
+    },
+    {
+     "at": "2026-12-29T02:25:59.848Z",
+     "text": "74% done"
+    },
+    {
+     "at": "2026-12-29T02:28:17.362Z",
+     "text": "77% done"
+    },
+    {
+     "at": "2026-12-29T02:30:34.669Z",
+     "text": "83% done"
+    },
+    {
+     "at": "2026-12-29T02:32:52.108Z",
+     "text": "67% done"
+    },
+    {
+     "at": "2026-12-29T02:44:39.739Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-bugatti-highway-race",
    "title": "Bugatti Veyron on the highway",
@@ -132,120 +246,6 @@
     {
      "at": "2026-12-29T02:05:19.574Z",
      "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "bmw-z3-ink-edit",
-   "title": "BMW Z3 on the coast road",
-   "kind": "car",
-   "style": "Real footage edit",
-   "status": "working",
-   "stage": "rendering",
-   "progress": 67,
-   "release": {
-    "date": "2027-01-09",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@redminote15pro5g1"
-   ],
-   "description": "BMW Z3 on the coast road, roof down into the sunset. Made for @redminote15pro5g1 and his dad.",
-   "tags": [
-    "#bmw",
-    "#z3",
-    "#bmwz3",
-    "#cartok",
-    "#alightmotion"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T02:32:52.108Z",
-   "log": [
-    {
-     "at": "2026-12-27T07:15:46.206Z",
-     "text": "98% done"
-    },
-    {
-     "at": "2026-12-27T07:16:07.846Z",
-     "text": "Moved to Waiting to post"
-    },
-    {
-     "at": "2026-12-29T01:39:28.611Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-29T01:39:28.611Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-29T01:39:28.611Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-29T01:48:41.855Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-29T01:48:41.855Z",
-     "text": "15% done"
-    },
-    {
-     "at": "2026-12-29T01:50:59.289Z",
-     "text": "22% done"
-    },
-    {
-     "at": "2026-12-29T01:57:47.164Z",
-     "text": "32% done"
-    },
-    {
-     "at": "2026-12-29T02:00:28.248Z",
-     "text": "40% done"
-    },
-    {
-     "at": "2026-12-29T02:07:47.566Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-29T02:07:47.566Z",
-     "text": "45% done"
-    },
-    {
-     "at": "2026-12-29T02:12:20.115Z",
-     "text": "50% done"
-    },
-    {
-     "at": "2026-12-29T02:19:07.647Z",
-     "text": "58% done"
-    },
-    {
-     "at": "2026-12-29T02:21:24.931Z",
-     "text": "61% done"
-    },
-    {
-     "at": "2026-12-29T02:23:42.268Z",
-     "text": "70% done"
-    },
-    {
-     "at": "2026-12-29T02:25:59.848Z",
-     "text": "74% done"
-    },
-    {
-     "at": "2026-12-29T02:28:17.362Z",
-     "text": "77% done"
-    },
-    {
-     "at": "2026-12-29T02:30:34.669Z",
-     "text": "83% done"
-    },
-    {
-     "at": "2026-12-29T02:32:52.108Z",
-     "text": "67% done"
     }
    ]
   },
