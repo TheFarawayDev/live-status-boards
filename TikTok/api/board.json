@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T20:11:32.845Z",
+ "updated": "2026-12-29T20:13:56.664Z",
  "checkedTikTok": "2026-12-29T18:38:09.895Z",
  "statuses": {
   "working": "Being made",
@@ -27,8 +27,8 @@
    "kind": "car",
    "style": "Rally edit",
    "status": "working",
-   "stage": "rendering",
-   "progress": 78,
+   "stage": "checking",
+   "progress": 88,
    "release": null,
    "requestedBy": [
     "@ms_sevenup",
@@ -42,7 +42,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-29T19:58:13.476Z",
+   "updated": "2026-12-29T20:13:56.664Z",
    "log": [
     {
      "at": "2026-12-27T11:38:03.623Z",
@@ -67,6 +67,14 @@
     {
      "at": "2026-12-29T19:58:13.476Z",
      "text": "78% done"
+    },
+    {
+     "at": "2026-12-29T20:13:56.664Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-29T20:13:56.664Z",
+     "text": "88% done"
     }
    ]
   },
