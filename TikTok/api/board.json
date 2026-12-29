@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T03:23:12.277Z",
+ "updated": "2026-12-29T03:23:14.490Z",
  "checkedTikTok": "2026-12-29T03:02:02.355Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,95 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-acura-mdx",
+   "title": "2022 Acura MDX A-Spec",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-13",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@braydennguyen5",
+    "@yx5h.h",
+    "@ashehslife",
+    "@k_nin5"
+   ],
+   "description": "2022 Acura MDX A-Spec headbop, requested by @braydennguyen5 @yx5h.h @ashehslife @k_nin5. Green screen at the end, free to use. Inspired by @mapix30. Flash warning.",
+   "tags": [
+    "#acura",
+    "#mdx",
+    "#aspec",
+    "#headbop",
+    "#greenscreen"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T03:23:14.490Z",
+   "log": [
+    {
+     "at": "2026-12-29T02:51:54.448Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T02:51:54.448Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T02:51:54.448Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-29T02:54:44.217Z",
+     "text": "3% done"
+    },
+    {
+     "at": "2026-12-29T02:57:01.723Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-29T02:57:01.723Z",
+     "text": "12% done"
+    },
+    {
+     "at": "2026-12-29T02:59:34.885Z",
+     "text": "25% done"
+    },
+    {
+     "at": "2026-12-29T03:06:37.949Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-29T03:06:37.949Z",
+     "text": "55% done"
+    },
+    {
+     "at": "2026-12-29T03:13:26.257Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-29T03:13:26.257Z",
+     "text": "88% done"
+    },
+    {
+     "at": "2026-12-29T03:18:02.383Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-29T03:23:14.490Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-nyc-subway-r46-q",
    "title": "NYC subway R46, Q train",
@@ -262,81 +351,6 @@
     {
      "at": "2026-12-29T03:22:38.394Z",
      "text": "92% done"
-    }
-   ]
-  },
-  {
-   "id": "req-acura-mdx",
-   "title": "Acura MDX",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@braydennguyen5",
-    "@yx5h.h",
-    "@ashehslife",
-    "@k_nin5"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T03:18:02.383Z",
-   "log": [
-    {
-     "at": "2026-12-29T02:51:54.448Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-29T02:51:54.448Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-29T02:51:54.448Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-29T02:54:44.217Z",
-     "text": "3% done"
-    },
-    {
-     "at": "2026-12-29T02:57:01.723Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-29T02:57:01.723Z",
-     "text": "12% done"
-    },
-    {
-     "at": "2026-12-29T02:59:34.885Z",
-     "text": "25% done"
-    },
-    {
-     "at": "2026-12-29T03:06:37.949Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-29T03:06:37.949Z",
-     "text": "55% done"
-    },
-    {
-     "at": "2026-12-29T03:13:26.257Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-29T03:13:26.257Z",
-     "text": "88% done"
-    },
-    {
-     "at": "2026-12-29T03:18:02.383Z",
-     "text": "98% done"
     }
    ]
   },
