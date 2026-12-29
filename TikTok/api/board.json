@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T15:21:12.575Z",
+ "updated": "2026-12-29T18:18:44.337Z",
  "checkedTikTok": "2026-12-29T15:21:12.575Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,252 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-nissan-gt-r-r35",
+   "title": "Nissan GT-R R35",
+   "kind": "car",
+   "style": "Real footage edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 3,
+   "release": null,
+   "requestedBy": [
+    "@saschibi",
+    "@arthursamuel782"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T18:18:44.300Z",
+   "log": [
+    {
+     "at": "2026-12-28T04:00:28.268Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-29T18:18:44.267Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T18:18:44.267Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T18:18:44.267Z",
+     "text": "3% done"
+    }
+   ]
+  },
+  {
+   "id": "req-challenger-2",
+   "title": "Challenger 2",
+   "kind": "tank",
+   "style": "Night edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 3,
+   "release": null,
+   "requestedBy": [
+    "@bollocks069"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T18:18:44.337Z",
+   "log": [
+    {
+     "at": "2026-12-27T05:01:16.351Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-29T18:18:44.237Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T18:18:44.237Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T18:18:44.237Z",
+     "text": "3% done"
+    }
+   ]
+  },
+  {
+   "id": "req-bmw-m3-e36",
+   "title": "BMW M3 E36",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 3,
+   "release": null,
+   "requestedBy": [
+    "@chaz2151",
+    "@fabianpopan2",
+    "@46.davizx"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T18:18:44.203Z",
+   "log": [
+    {
+     "at": "2026-12-27T05:01:15.431Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-29T18:18:44.203Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T18:18:44.203Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T18:18:44.203Z",
+     "text": "3% done"
+    }
+   ]
+  },
+  {
+   "id": "req-mercedes-e63-amg-w211",
+   "title": "Mercedes E63 AMG W211",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 3,
+   "release": null,
+   "requestedBy": [
+    "@w211omercedes",
+    "@w211e55hipe",
+    "@prava_095"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T18:18:44.165Z",
+   "log": [
+    {
+     "at": "2026-12-27T05:01:15.817Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-29T18:18:44.165Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T18:18:44.165Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T18:18:44.165Z",
+     "text": "3% done"
+    }
+   ]
+  },
+  {
+   "id": "req-ford-expedition",
+   "title": "Ford Expedition",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 3,
+   "release": null,
+   "requestedBy": [
+    "@_nxsmn_",
+    "@e60.v10_04",
+    "@xerxescali"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T18:18:44.114Z",
+   "log": [
+    {
+     "at": "2026-12-29T18:18:44.114Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T18:18:44.114Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T18:18:44.114Z",
+     "text": "3% done"
+    }
+   ]
+  },
+  {
+   "id": "req-2021-toyota-land-cruiser-prado",
+   "title": "2021 Toyota Land Cruiser Prado",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 3,
+   "release": null,
+   "requestedBy": [
+    "@nswanda_",
+    "@nature_718",
+    "@giro.villaluz0",
+    "@cifop121"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T18:18:44.073Z",
+   "log": [
+    {
+     "at": "2026-12-27T05:01:13.721Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-29T18:18:44.073Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T18:18:44.073Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T18:18:44.073Z",
+     "text": "3% done"
+    }
+   ]
+  },
   {
    "id": "req-leopard-2ri",
    "title": "Leopard 2RI",
@@ -8914,122 +9160,6 @@
    "log": []
   },
   {
-   "id": "req-2021-toyota-land-cruiser-prado",
-   "title": "2021 Toyota Land Cruiser Prado",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@nswanda_",
-    "@nature_718",
-    "@giro.villaluz0",
-    "@cifop121"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T15:21:12.237Z",
-   "log": [
-    {
-     "at": "2026-12-27T05:01:13.721Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-ford-expedition",
-   "title": "Ford Expedition",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@_nxsmn_",
-    "@e60.v10_04",
-    "@xerxescali"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-28T04:00:28.627Z",
-   "log": []
-  },
-  {
-   "id": "req-mercedes-e63-amg-w211",
-   "title": "Mercedes E63 AMG W211",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@w211omercedes",
-    "@w211e55hipe",
-    "@prava_095"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-28T20:03:07.250Z",
-   "log": [
-    {
-     "at": "2026-12-27T05:01:15.817Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-bmw-m3-e36",
-   "title": "BMW M3 E36",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@chaz2151",
-    "@fabianpopan2",
-    "@46.davizx"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-28T20:03:07.569Z",
-   "log": [
-    {
-     "at": "2026-12-27T05:01:15.431Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
    "id": "req-audi-q7",
    "title": "2019 Audi Q7",
    "kind": "car",
@@ -10049,35 +10179,6 @@
    "log": [
     {
      "at": "2026-12-27T11:38:03.535Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-nissan-gt-r-r35",
-   "title": "Nissan GT-R R35",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@saschibi",
-    "@arthursamuel782"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-28T11:14:45.539Z",
-   "log": [
-    {
-     "at": "2026-12-28T04:00:28.268Z",
      "text": "Added to the board"
     }
    ]
@@ -14776,34 +14877,6 @@
    "log": [
     {
      "at": "2026-12-27T05:01:16.058Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-challenger-2",
-   "title": "Challenger 2",
-   "kind": "tank",
-   "style": "Dark night edit",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@bollocks069"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T05:01:16.351Z",
-   "log": [
-    {
-     "at": "2026-12-27T05:01:16.351Z",
      "text": "Added to the board"
     }
    ]
