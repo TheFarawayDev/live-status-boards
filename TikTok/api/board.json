@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-30T20:01:24.198Z",
+ "updated": "2026-12-30T20:56:47.418Z",
  "checkedTikTok": "2026-12-30T16:41:30.128Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,46 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-nissan-gt-r-r34",
+   "title": "Nissan GT-R R34",
+   "kind": "car",
+   "style": "Dance headbop",
+   "status": "working",
+   "stage": "planned",
+   "progress": 3,
+   "release": null,
+   "requestedBy": [
+    "@zaxxy_95"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T20:56:47.418Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.304Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-30T20:56:47.418Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-30T20:56:47.418Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-30T20:56:47.418Z",
+     "text": "3% done"
+    }
+   ]
+  },
   {
    "id": "req-mazda-rx-7",
    "title": "Mazda RX-7",
@@ -11666,34 +11706,6 @@
    "log": [
     {
      "at": "2026-12-30T16:41:28.352Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-nissan-gt-r-r34",
-   "title": "Nissan GT-R R34",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@zaxxy_95"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-30T16:41:28.304Z",
-   "log": [
-    {
-     "at": "2026-12-30T16:41:28.304Z",
      "text": "Added to the board"
     }
    ]
