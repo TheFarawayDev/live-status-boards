@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-30T21:45:40.573Z",
+ "updated": "2026-12-30T21:46:22.081Z",
  "checkedTikTok": "2026-12-30T16:41:30.128Z",
  "statuses": {
   "working": "Being made",
@@ -26,22 +26,32 @@
    "title": "Nissan GT-R R34",
    "kind": "car",
    "style": "Dance headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-14",
+    "label": null,
+    "expected": true
+   },
    "requestedBy": [
     "@zaxxy_95"
    ],
-   "description": null,
-   "tags": [],
+   "description": "Modified Nissan GT-R R34, new kind of headbop. Song: BOTA. Requested by @zaxxy_95. Green screen at the end, free to use. Flash warning.",
+   "tags": [
+    "#nissan",
+    "#gtr",
+    "#r34",
+    "#headbop",
+    "#greenscreen"
+   ],
    "cover": null,
    "url": null,
    "views": null,
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T21:45:40.573Z",
+   "updated": "2026-12-30T21:46:22.081Z",
    "log": [
     {
      "at": "2026-12-30T16:41:28.304Z",
@@ -86,6 +96,10 @@
     {
      "at": "2026-12-30T21:45:40.573Z",
      "text": "98% done"
+    },
+    {
+     "at": "2026-12-30T21:46:22.081Z",
+     "text": "Moved to Waiting to post"
     }
    ]
   },
