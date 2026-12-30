@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-30T18:20:50.931Z",
+ "updated": "2026-12-30T18:23:18.070Z",
  "checkedTikTok": "2026-12-30T16:41:30.128Z",
  "statuses": {
   "working": "Being made",
@@ -28,7 +28,7 @@
    "style": "Mountain pass edit",
    "status": "working",
    "stage": "planned",
-   "progress": 3,
+   "progress": 5,
    "release": null,
    "requestedBy": [
     "@hollybwrry",
@@ -42,7 +42,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T18:20:50.931Z",
+   "updated": "2026-12-30T18:23:18.070Z",
    "log": [
     {
      "at": "2026-12-30T16:09:24.230Z",
@@ -95,6 +95,10 @@
     {
      "at": "2026-12-30T18:20:50.841Z",
      "text": "3% done"
+    },
+    {
+     "at": "2026-12-30T18:23:18.070Z",
+     "text": "5% done"
     }
    ]
   },
@@ -105,7 +109,7 @@
    "style": "Start lights edit",
    "status": "working",
    "stage": "planned",
-   "progress": 3,
+   "progress": 2,
    "release": null,
    "requestedBy": [
     "@i_love_anime934",
@@ -121,7 +125,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T18:20:50.885Z",
+   "updated": "2026-12-30T18:23:18.024Z",
    "log": [
     {
      "at": "2026-12-27T05:01:16.991Z",
@@ -138,6 +142,10 @@
     {
      "at": "2026-12-30T18:20:50.788Z",
      "text": "3% done"
+    },
+    {
+     "at": "2026-12-30T18:23:18.024Z",
+     "text": "2% done"
     }
    ]
   },
@@ -164,7 +172,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T18:20:50.741Z",
+   "updated": "2026-12-30T18:23:17.971Z",
    "log": [
     {
      "at": "2026-12-26T19:51:52.674Z",
@@ -207,7 +215,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T18:20:50.697Z",
+   "updated": "2026-12-30T18:23:17.934Z",
    "log": [
     {
      "at": "2026-12-30T18:20:50.697Z",
@@ -229,8 +237,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "planned",
-   "progress": 3,
+   "stage": "building",
+   "progress": 5,
    "release": null,
    "requestedBy": [
     "@chicago.spots",
@@ -245,7 +253,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T18:20:50.658Z",
+   "updated": "2026-12-30T18:23:17.887Z",
    "log": [
     {
      "at": "2026-12-27T05:01:16.446Z",
@@ -262,6 +270,14 @@
     {
      "at": "2026-12-30T18:20:50.658Z",
      "text": "3% done"
+    },
+    {
+     "at": "2026-12-30T18:23:17.887Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-30T18:23:17.887Z",
+     "text": "5% done"
     }
    ]
   },
@@ -272,7 +288,7 @@
    "style": "Headbop",
    "status": "working",
    "stage": "planned",
-   "progress": 3,
+   "progress": 5,
    "release": null,
    "requestedBy": [
     "@hafizhalthaf7",
@@ -288,7 +304,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T18:20:50.411Z",
+   "updated": "2026-12-30T18:23:17.846Z",
    "log": [
     {
      "at": "2026-12-27T05:01:16.143Z",
@@ -305,6 +321,10 @@
     {
      "at": "2026-12-30T18:20:50.411Z",
      "text": "3% done"
+    },
+    {
+     "at": "2026-12-30T18:23:17.846Z",
+     "text": "5% done"
     }
    ]
   },
@@ -338,7 +358,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T16:51:09.287Z",
+   "updated": "2026-12-30T18:23:17.804Z",
    "log": [
     {
      "at": "2026-12-27T05:01:15.576Z",
