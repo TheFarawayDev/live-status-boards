@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-30T16:41:30.128Z",
+ "updated": "2026-12-30T16:51:09.287Z",
  "checkedTikTok": "2026-12-30T16:41:30.128Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,60 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-nissan-350z",
+   "title": "Nissan 350Z",
+   "kind": "car",
+   "style": "Phonk edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-13",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@did_kol333"
+   ],
+   "description": "Nissan 350Z, lights off. Requested by @did_kol333. Sound by @dread_x1x. Flash warning.",
+   "tags": [
+    "#nissan",
+    "#350z",
+    "#jdm",
+    "#phonk",
+    "#caredit"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:51:09.287Z",
+   "log": [
+    {
+     "at": "2026-12-27T05:01:15.576Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-30T16:41:30.040Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-30T16:41:30.040Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-30T16:41:30.040Z",
+     "text": "70% done"
+    },
+    {
+     "at": "2026-12-30T16:51:09.287Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "beyond-death-edit",
    "title": "What is beyond death?",
@@ -51,46 +105,6 @@
     }
    ],
    "posted": "2026-12-29"
-  },
-  {
-   "id": "req-nissan-350z",
-   "title": "Nissan 350Z",
-   "kind": "car",
-   "style": "Phonk edit",
-   "status": "working",
-   "stage": "rendering",
-   "progress": 70,
-   "release": null,
-   "requestedBy": [
-    "@did_kol333"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-30T16:41:30.040Z",
-   "log": [
-    {
-     "at": "2026-12-27T05:01:15.576Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-30T16:41:30.040Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-30T16:41:30.040Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-30T16:41:30.040Z",
-     "text": "70% done"
-    }
-   ]
   },
   {
    "id": "req-mazda-rx-7",
