@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-30T19:33:14.326Z",
+ "updated": "2026-12-30T19:39:58.651Z",
  "checkedTikTok": "2026-12-30T16:41:30.128Z",
  "statuses": {
   "working": "Being made",
@@ -194,7 +194,7 @@
    "style": "Mountain pass edit",
    "status": "working",
    "stage": "rendering",
-   "progress": 24,
+   "progress": 37,
    "release": null,
    "requestedBy": [
     "@hollybwrry",
@@ -208,7 +208,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T19:32:26.302Z",
+   "updated": "2026-12-30T19:39:58.651Z",
    "log": [
     {
      "at": "2026-12-30T16:09:24.230Z",
@@ -285,6 +285,10 @@
     {
      "at": "2026-12-30T19:32:26.302Z",
      "text": "24% done"
+    },
+    {
+     "at": "2026-12-30T19:39:58.651Z",
+     "text": "37% done"
     }
    ]
   },
@@ -361,8 +365,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "rendering",
-   "progress": 60,
+   "stage": "checking",
+   "progress": 90,
    "release": null,
    "requestedBy": [
     "@jsupvp",
@@ -378,7 +382,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T19:32:26.202Z",
+   "updated": "2026-12-30T19:39:58.514Z",
    "log": [
     {
      "at": "2026-12-26T19:51:52.674Z",
@@ -411,6 +415,14 @@
     {
      "at": "2026-12-30T19:32:26.202Z",
      "text": "60% done"
+    },
+    {
+     "at": "2026-12-30T19:39:58.514Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-30T19:39:58.514Z",
+     "text": "90% done"
     }
    ]
   },
@@ -421,7 +433,7 @@
    "style": "Headbop",
    "status": "working",
    "stage": "checking",
-   "progress": 95,
+   "progress": 98,
    "release": null,
    "requestedBy": [
     "@chicago.spots",
@@ -436,7 +448,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T19:32:25.996Z",
+   "updated": "2026-12-30T19:39:58.348Z",
    "log": [
     {
      "at": "2026-12-27T05:01:16.446Z",
@@ -497,6 +509,10 @@
     {
      "at": "2026-12-30T19:32:25.996Z",
      "text": "95% done"
+    },
+    {
+     "at": "2026-12-30T19:39:58.348Z",
+     "text": "98% done"
     }
    ]
   },
