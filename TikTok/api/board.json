@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-30T19:23:01.783Z",
+ "updated": "2026-12-30T19:32:26.302Z",
  "checkedTikTok": "2026-12-30T16:41:30.128Z",
  "statuses": {
   "working": "Being made",
@@ -117,7 +117,7 @@
    "style": "Mountain pass edit",
    "status": "working",
    "stage": "rendering",
-   "progress": 12,
+   "progress": 24,
    "release": null,
    "requestedBy": [
     "@hollybwrry",
@@ -131,7 +131,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T19:23:01.783Z",
+   "updated": "2026-12-30T19:32:26.302Z",
    "log": [
     {
      "at": "2026-12-30T16:09:24.230Z",
@@ -204,6 +204,10 @@
     {
      "at": "2026-12-30T19:23:01.783Z",
      "text": "12% done"
+    },
+    {
+     "at": "2026-12-30T19:32:26.302Z",
+     "text": "24% done"
     }
    ]
   },
@@ -280,8 +284,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "building",
-   "progress": 55,
+   "stage": "rendering",
+   "progress": 60,
    "release": null,
    "requestedBy": [
     "@jsupvp",
@@ -297,7 +301,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T19:04:08.116Z",
+   "updated": "2026-12-30T19:32:26.202Z",
    "log": [
     {
      "at": "2026-12-26T19:51:52.674Z",
@@ -322,6 +326,14 @@
     {
      "at": "2026-12-30T19:04:08.116Z",
      "text": "55% done"
+    },
+    {
+     "at": "2026-12-30T19:32:26.202Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-30T19:32:26.202Z",
+     "text": "60% done"
     }
    ]
   },
@@ -332,7 +344,7 @@
    "style": "Headbop",
    "status": "working",
    "stage": "checking",
-   "progress": 85,
+   "progress": 98,
    "release": null,
    "requestedBy": [
     "@nazar_texno",
@@ -348,7 +360,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T19:13:32.766Z",
+   "updated": "2026-12-30T19:32:26.111Z",
    "log": [
     {
      "at": "2026-12-30T18:20:50.697Z",
@@ -381,6 +393,10 @@
     {
      "at": "2026-12-30T19:13:32.766Z",
      "text": "85% done"
+    },
+    {
+     "at": "2026-12-30T19:32:26.111Z",
+     "text": "98% done"
     }
    ]
   },
@@ -390,8 +406,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "rendering",
-   "progress": 88,
+   "stage": "checking",
+   "progress": 95,
    "release": null,
    "requestedBy": [
     "@chicago.spots",
@@ -406,7 +422,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T19:04:08.010Z",
+   "updated": "2026-12-30T19:32:25.996Z",
    "log": [
     {
      "at": "2026-12-27T05:01:16.446Z",
@@ -459,6 +475,14 @@
     {
      "at": "2026-12-30T19:04:08.010Z",
      "text": "88% done"
+    },
+    {
+     "at": "2026-12-30T19:32:25.996Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-30T19:32:25.996Z",
+     "text": "95% done"
     }
    ]
   },
