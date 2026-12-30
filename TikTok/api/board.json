@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-30T19:43:02.536Z",
+ "updated": "2026-12-30T19:44:14.669Z",
  "checkedTikTok": "2026-12-30T16:41:30.128Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,95 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-formula-1-car",
+   "title": "Formula 1 car",
+   "kind": "car",
+   "style": "Start lights edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-14",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@i_love_anime934",
+    "@ton_ton_elliot",
+    "@crvasti",
+    "@cihanmert007"
+   ],
+   "description": "Five lights and away. Formula 1 car, requested by @i_love_anime934 @ton_ton_elliot @crvasti @cihanmert007. Sound from @squeeziifx. Flash warning.",
+   "tags": [
+    "#f1",
+    "#formula1",
+    "#racing",
+    "#f1edit",
+    "#caredit"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T19:44:14.669Z",
+   "log": [
+    {
+     "at": "2026-12-27T05:01:16.991Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-30T18:20:50.788Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-30T18:20:50.788Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-30T18:20:50.788Z",
+     "text": "3% done"
+    },
+    {
+     "at": "2026-12-30T18:23:18.024Z",
+     "text": "2% done"
+    },
+    {
+     "at": "2026-12-30T18:25:35.707Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-30T18:25:35.707Z",
+     "text": "8% done"
+    },
+    {
+     "at": "2026-12-30T18:32:26.247Z",
+     "text": "35% done"
+    },
+    {
+     "at": "2026-12-30T18:50:02.616Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-30T18:50:02.616Z",
+     "text": "60% done"
+    },
+    {
+     "at": "2026-12-30T19:43:02.536Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-30T19:43:02.536Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-30T19:44:14.669Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-mercedes-ml-320",
    "title": "Mercedes ML 320",
@@ -289,81 +378,6 @@
     {
      "at": "2026-12-30T19:39:58.651Z",
      "text": "37% done"
-    }
-   ]
-  },
-  {
-   "id": "req-formula-1-car",
-   "title": "Formula 1 car",
-   "kind": "car",
-   "style": "Start lights edit",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@i_love_anime934",
-    "@ton_ton_elliot",
-    "@crvasti",
-    "@cihanmert007"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-30T19:43:02.536Z",
-   "log": [
-    {
-     "at": "2026-12-27T05:01:16.991Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-30T18:20:50.788Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-30T18:20:50.788Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-30T18:20:50.788Z",
-     "text": "3% done"
-    },
-    {
-     "at": "2026-12-30T18:23:18.024Z",
-     "text": "2% done"
-    },
-    {
-     "at": "2026-12-30T18:25:35.707Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-30T18:25:35.707Z",
-     "text": "8% done"
-    },
-    {
-     "at": "2026-12-30T18:32:26.247Z",
-     "text": "35% done"
-    },
-    {
-     "at": "2026-12-30T18:50:02.616Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-30T18:50:02.616Z",
-     "text": "60% done"
-    },
-    {
-     "at": "2026-12-30T19:43:02.536Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-30T19:43:02.536Z",
-     "text": "98% done"
     }
    ]
   },
