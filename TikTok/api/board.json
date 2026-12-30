@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-30T18:44:38.452Z",
+ "updated": "2026-12-30T18:50:02.616Z",
  "checkedTikTok": "2026-12-30T16:41:30.128Z",
  "statuses": {
   "working": "Being made",
@@ -116,8 +116,8 @@
    "kind": "car",
    "style": "Start lights edit",
    "status": "working",
-   "stage": "building",
-   "progress": 35,
+   "stage": "rendering",
+   "progress": 60,
    "release": null,
    "requestedBy": [
     "@i_love_anime934",
@@ -133,7 +133,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T18:32:26.247Z",
+   "updated": "2026-12-30T18:50:02.616Z",
    "log": [
     {
      "at": "2026-12-27T05:01:16.991Z",
@@ -166,6 +166,14 @@
     {
      "at": "2026-12-30T18:32:26.247Z",
      "text": "35% done"
+    },
+    {
+     "at": "2026-12-30T18:50:02.616Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-30T18:50:02.616Z",
+     "text": "60% done"
     }
    ]
   },
@@ -218,8 +226,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "planned",
-   "progress": 5,
+   "stage": "rendering",
+   "progress": 40,
    "release": null,
    "requestedBy": [
     "@nazar_texno",
@@ -235,7 +243,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T18:44:38.452Z",
+   "updated": "2026-12-30T18:50:02.535Z",
    "log": [
     {
      "at": "2026-12-30T18:20:50.697Z",
@@ -252,6 +260,14 @@
     {
      "at": "2026-12-30T18:44:38.452Z",
      "text": "5% done"
+    },
+    {
+     "at": "2026-12-30T18:50:02.535Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-30T18:50:02.535Z",
+     "text": "40% done"
     }
    ]
   },
@@ -261,8 +277,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "rendering",
-   "progress": 50,
+   "stage": "checking",
+   "progress": 90,
    "release": null,
    "requestedBy": [
     "@chicago.spots",
@@ -277,7 +293,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T18:40:04.212Z",
+   "updated": "2026-12-30T18:50:02.446Z",
    "log": [
     {
      "at": "2026-12-27T05:01:16.446Z",
@@ -314,6 +330,14 @@
     {
      "at": "2026-12-30T18:40:04.212Z",
      "text": "50% done"
+    },
+    {
+     "at": "2026-12-30T18:50:02.446Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-30T18:50:02.446Z",
+     "text": "90% done"
     }
    ]
   },
