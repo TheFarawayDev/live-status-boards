@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-30T19:56:30.598Z",
+ "updated": "2026-12-30T20:00:53.926Z",
  "checkedTikTok": "2026-12-30T16:41:30.128Z",
  "statuses": {
   "working": "Being made",
@@ -471,8 +471,8 @@
    "kind": "car",
    "style": "Mountain pass edit",
    "status": "working",
-   "stage": "rendering",
-   "progress": 75,
+   "stage": "checking",
+   "progress": 98,
    "release": null,
    "requestedBy": [
     "@hollybwrry",
@@ -486,16 +486,8 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T19:55:44.906Z",
+   "updated": "2026-12-30T20:00:53.926Z",
    "log": [
-    {
-     "at": "2026-12-30T16:09:24.230Z",
-     "text": "3% done"
-    },
-    {
-     "at": "2026-12-30T16:12:48.757Z",
-     "text": "5% done"
-    },
     {
      "at": "2026-12-30T16:22:27.630Z",
      "text": "Stage: building"
@@ -567,6 +559,14 @@
     {
      "at": "2026-12-30T19:55:44.906Z",
      "text": "75% done"
+    },
+    {
+     "at": "2026-12-30T20:00:53.926Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-30T20:00:53.926Z",
+     "text": "98% done"
     }
    ]
   },
