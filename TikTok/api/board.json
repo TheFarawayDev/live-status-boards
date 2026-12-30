@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-30T19:44:14.669Z",
+ "updated": "2026-12-30T19:44:17.221Z",
  "checkedTikTok": "2026-12-30T16:41:30.128Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,110 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-chevrolet-suburban",
+   "title": "2007 Chevrolet Suburban",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-14",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@chicago.spots",
+    "@miguel10_xd",
+    "@kingvon9573"
+   ],
+   "description": "2007 Chevrolet Suburban headbop, requested by @chicago.spots @miguel10_xd @kingvon9573. Green screen at the end, free to use. Inspired by @mapix30. Flash warning.",
+   "tags": [
+    "#chevrolet",
+    "#suburban",
+    "#chevy",
+    "#headbop",
+    "#greenscreen"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T19:44:17.221Z",
+   "log": [
+    {
+     "at": "2026-12-27T05:01:16.446Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-30T18:20:50.658Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-30T18:20:50.658Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-30T18:20:50.658Z",
+     "text": "3% done"
+    },
+    {
+     "at": "2026-12-30T18:23:17.887Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-30T18:23:17.887Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-30T18:32:26.155Z",
+     "text": "40% done"
+    },
+    {
+     "at": "2026-12-30T18:40:04.212Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-30T18:40:04.212Z",
+     "text": "50% done"
+    },
+    {
+     "at": "2026-12-30T18:50:02.446Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-30T18:50:02.446Z",
+     "text": "90% done"
+    },
+    {
+     "at": "2026-12-30T19:04:08.010Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-30T19:04:08.010Z",
+     "text": "88% done"
+    },
+    {
+     "at": "2026-12-30T19:32:25.996Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-30T19:32:25.996Z",
+     "text": "95% done"
+    },
+    {
+     "at": "2026-12-30T19:39:58.348Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-30T19:44:17.221Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-formula-1-car",
    "title": "Formula 1 car",
@@ -445,96 +549,6 @@
     {
      "at": "2026-12-30T19:39:58.514Z",
      "text": "90% done"
-    }
-   ]
-  },
-  {
-   "id": "req-chevrolet-suburban",
-   "title": "Chevrolet Suburban",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@chicago.spots",
-    "@miguel10_xd",
-    "@kingvon9573"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-30T19:39:58.348Z",
-   "log": [
-    {
-     "at": "2026-12-27T05:01:16.446Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-30T18:20:50.658Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-30T18:20:50.658Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-30T18:20:50.658Z",
-     "text": "3% done"
-    },
-    {
-     "at": "2026-12-30T18:23:17.887Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-30T18:23:17.887Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-30T18:32:26.155Z",
-     "text": "40% done"
-    },
-    {
-     "at": "2026-12-30T18:40:04.212Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-30T18:40:04.212Z",
-     "text": "50% done"
-    },
-    {
-     "at": "2026-12-30T18:50:02.446Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-30T18:50:02.446Z",
-     "text": "90% done"
-    },
-    {
-     "at": "2026-12-30T19:04:08.010Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-30T19:04:08.010Z",
-     "text": "88% done"
-    },
-    {
-     "at": "2026-12-30T19:32:25.996Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-30T19:32:25.996Z",
-     "text": "95% done"
-    },
-    {
-     "at": "2026-12-30T19:39:58.348Z",
-     "text": "98% done"
     }
    ]
   },
