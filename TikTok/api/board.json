@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-30T22:06:07.495Z",
+ "updated": "2026-12-30T22:07:09.525Z",
  "checkedTikTok": "2026-12-30T16:41:30.128Z",
  "statuses": {
   "working": "Being made",
@@ -26,9 +26,9 @@
    "title": "Nissan GT-R R34",
    "kind": "car",
    "style": "Dance headbop",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
+   "status": "ready",
+   "stage": null,
+   "progress": null,
    "release": {
     "date": "2027-01-14",
     "label": null,
@@ -51,7 +51,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T22:06:07.495Z",
+   "updated": "2026-12-30T22:07:09.525Z",
    "log": [
     {
      "at": "2026-12-30T16:41:28.304Z",
@@ -128,6 +128,10 @@
     {
      "at": "2026-12-30T22:06:07.495Z",
      "text": "98% done"
+    },
+    {
+     "at": "2026-12-30T22:07:09.525Z",
+     "text": "Moved to Waiting to post"
     }
    ]
   },
