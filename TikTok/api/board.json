@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-30T18:27:53.391Z",
+ "updated": "2026-12-30T18:32:26.247Z",
  "checkedTikTok": "2026-12-30T16:41:30.128Z",
  "statuses": {
   "working": "Being made",
@@ -117,7 +117,7 @@
    "style": "Start lights edit",
    "status": "working",
    "stage": "building",
-   "progress": 8,
+   "progress": 35,
    "release": null,
    "requestedBy": [
     "@i_love_anime934",
@@ -133,7 +133,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T18:25:35.707Z",
+   "updated": "2026-12-30T18:32:26.247Z",
    "log": [
     {
      "at": "2026-12-27T05:01:16.991Z",
@@ -162,6 +162,10 @@
     {
      "at": "2026-12-30T18:25:35.707Z",
      "text": "8% done"
+    },
+    {
+     "at": "2026-12-30T18:32:26.247Z",
+     "text": "35% done"
     }
    ]
   },
@@ -254,7 +258,7 @@
    "style": "Headbop",
    "status": "working",
    "stage": "building",
-   "progress": 5,
+   "progress": 40,
    "release": null,
    "requestedBy": [
     "@chicago.spots",
@@ -269,7 +273,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T18:23:17.887Z",
+   "updated": "2026-12-30T18:32:26.155Z",
    "log": [
     {
      "at": "2026-12-27T05:01:16.446Z",
@@ -294,6 +298,10 @@
     {
      "at": "2026-12-30T18:23:17.887Z",
      "text": "5% done"
+    },
+    {
+     "at": "2026-12-30T18:32:26.155Z",
+     "text": "40% done"
     }
    ]
   },
@@ -303,8 +311,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "building",
-   "progress": 15,
+   "stage": "rendering",
+   "progress": 40,
    "release": null,
    "requestedBy": [
     "@hafizhalthaf7",
@@ -320,7 +328,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T18:27:53.352Z",
+   "updated": "2026-12-30T18:32:26.026Z",
    "log": [
     {
      "at": "2026-12-27T05:01:16.143Z",
@@ -349,6 +357,14 @@
     {
      "at": "2026-12-30T18:27:53.352Z",
      "text": "15% done"
+    },
+    {
+     "at": "2026-12-30T18:32:26.026Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-30T18:32:26.026Z",
+     "text": "40% done"
     }
    ]
   },
