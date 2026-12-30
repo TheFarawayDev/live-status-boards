@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-30T18:32:26.247Z",
+ "updated": "2026-12-30T18:40:04.212Z",
  "checkedTikTok": "2026-12-30T16:41:30.128Z",
  "statuses": {
   "working": "Being made",
@@ -257,8 +257,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "building",
-   "progress": 40,
+   "stage": "rendering",
+   "progress": 50,
    "release": null,
    "requestedBy": [
     "@chicago.spots",
@@ -273,7 +273,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T18:32:26.155Z",
+   "updated": "2026-12-30T18:40:04.212Z",
    "log": [
     {
      "at": "2026-12-27T05:01:16.446Z",
@@ -302,6 +302,14 @@
     {
      "at": "2026-12-30T18:32:26.155Z",
      "text": "40% done"
+    },
+    {
+     "at": "2026-12-30T18:40:04.212Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-30T18:40:04.212Z",
+     "text": "50% done"
     }
    ]
   },
@@ -311,8 +319,8 @@
    "kind": "car",
    "style": "Headbop",
    "status": "working",
-   "stage": "rendering",
-   "progress": 40,
+   "stage": "checking",
+   "progress": 85,
    "release": null,
    "requestedBy": [
     "@hafizhalthaf7",
@@ -328,7 +336,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T18:32:26.026Z",
+   "updated": "2026-12-30T18:40:04.139Z",
    "log": [
     {
      "at": "2026-12-27T05:01:16.143Z",
@@ -365,6 +373,14 @@
     {
      "at": "2026-12-30T18:32:26.026Z",
      "text": "40% done"
+    },
+    {
+     "at": "2026-12-30T18:40:04.139Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-30T18:40:04.139Z",
+     "text": "85% done"
     }
    ]
   },
