@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-30T20:00:53.926Z",
+ "updated": "2026-12-30T20:01:24.198Z",
  "checkedTikTok": "2026-12-30T16:41:30.128Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,121 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-mazda-rx-7",
+   "title": "Mazda RX-7",
+   "kind": "car",
+   "style": "Mountain pass edit",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-14",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@hollybwrry",
+    "@minecraftnule"
+   ],
+   "description": "Mazda RX-7 FD, last run down the pass. Requested by @hollybwrry @minecraftnule. Sound from @.kraaw. Flash warning.",
+   "tags": [
+    "#mazda",
+    "#rx7",
+    "#rx7fd",
+    "#jdm",
+    "#caredit"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T20:01:24.198Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:22:27.630Z",
+     "text": "18% done"
+    },
+    {
+     "at": "2026-12-30T16:32:00.913Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-30T16:32:00.913Z",
+     "text": "45% done"
+    },
+    {
+     "at": "2026-12-30T16:40:54.683Z",
+     "text": "70% done"
+    },
+    {
+     "at": "2026-12-30T16:41:30.004Z",
+     "text": "Moved to Requested"
+    },
+    {
+     "at": "2026-12-30T18:20:50.841Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-30T18:20:50.841Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-30T18:20:50.841Z",
+     "text": "3% done"
+    },
+    {
+     "at": "2026-12-30T18:23:18.070Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-30T18:27:53.391Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-30T18:27:53.391Z",
+     "text": "25% done"
+    },
+    {
+     "at": "2026-12-30T19:23:01.783Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-30T19:23:01.783Z",
+     "text": "12% done"
+    },
+    {
+     "at": "2026-12-30T19:32:26.302Z",
+     "text": "24% done"
+    },
+    {
+     "at": "2026-12-30T19:39:58.651Z",
+     "text": "37% done"
+    },
+    {
+     "at": "2026-12-30T19:46:20.694Z",
+     "text": "43% done"
+    },
+    {
+     "at": "2026-12-30T19:55:44.906Z",
+     "text": "75% done"
+    },
+    {
+     "at": "2026-12-30T20:00:53.926Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-30T20:00:53.926Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-30T20:01:24.198Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
   {
    "id": "req-toyota-camry-xv30",
    "title": "Toyota Camry XV30",
@@ -462,111 +577,6 @@
     {
      "at": "2026-12-30T18:54:43.626Z",
      "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "req-mazda-rx-7",
-   "title": "Mazda RX-7",
-   "kind": "car",
-   "style": "Mountain pass edit",
-   "status": "working",
-   "stage": "checking",
-   "progress": 98,
-   "release": null,
-   "requestedBy": [
-    "@hollybwrry",
-    "@minecraftnule"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-30T20:00:53.926Z",
-   "log": [
-    {
-     "at": "2026-12-30T16:22:27.630Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-30T16:22:27.630Z",
-     "text": "18% done"
-    },
-    {
-     "at": "2026-12-30T16:32:00.913Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-30T16:32:00.913Z",
-     "text": "45% done"
-    },
-    {
-     "at": "2026-12-30T16:40:54.683Z",
-     "text": "70% done"
-    },
-    {
-     "at": "2026-12-30T16:41:30.004Z",
-     "text": "Moved to Requested"
-    },
-    {
-     "at": "2026-12-30T18:20:50.841Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-30T18:20:50.841Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-30T18:20:50.841Z",
-     "text": "3% done"
-    },
-    {
-     "at": "2026-12-30T18:23:18.070Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-30T18:27:53.391Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-30T18:27:53.391Z",
-     "text": "25% done"
-    },
-    {
-     "at": "2026-12-30T19:23:01.783Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-30T19:23:01.783Z",
-     "text": "12% done"
-    },
-    {
-     "at": "2026-12-30T19:32:26.302Z",
-     "text": "24% done"
-    },
-    {
-     "at": "2026-12-30T19:39:58.651Z",
-     "text": "37% done"
-    },
-    {
-     "at": "2026-12-30T19:46:20.694Z",
-     "text": "43% done"
-    },
-    {
-     "at": "2026-12-30T19:55:44.906Z",
-     "text": "75% done"
-    },
-    {
-     "at": "2026-12-30T20:00:53.926Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-30T20:00:53.926Z",
-     "text": "98% done"
     }
    ]
   },
