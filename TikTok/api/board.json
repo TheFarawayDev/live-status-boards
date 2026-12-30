@@ -4,7 +4,7 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-29T23:27:53.774Z",
+ "updated": "2026-12-30T16:09:24.230Z",
  "checkedTikTok": "2026-12-29T18:38:09.895Z",
  "statuses": {
   "working": "Being made",
@@ -21,6 +21,43 @@
   "done"
  ],
  "items": [
+  {
+   "id": "req-mazda-rx-7",
+   "title": "Mazda RX-7",
+   "kind": "car",
+   "style": "Phonk edit",
+   "status": "working",
+   "stage": "planned",
+   "progress": 3,
+   "release": null,
+   "requestedBy": [
+    "@hollybwrry",
+    "@minecraftnule"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:09:24.230Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:09:24.230Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-30T16:09:24.230Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-30T16:09:24.230Z",
+     "text": "3% done"
+    }
+   ]
+  },
   {
    "id": "req-audi-q7",
    "title": "Audi Q7",
@@ -10266,30 +10303,6 @@
    "file": null,
    "check": null,
    "updated": "2026-12-27T05:01:17.846Z",
-   "log": []
-  },
-  {
-   "id": "req-mazda-rx-7",
-   "title": "Mazda RX-7",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@hollybwrry",
-    "@minecraftnule"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T05:01:17.139Z",
    "log": []
   },
   {
