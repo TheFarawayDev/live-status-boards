@@ -4,8 +4,8 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2026-12-30T16:40:54.683Z",
- "checkedTikTok": "2026-12-29T18:38:09.895Z",
+ "updated": "2026-12-30T16:41:30.128Z",
+ "checkedTikTok": "2026-12-30T16:41:30.128Z",
  "statuses": {
   "working": "Being made",
   "friends": "Friends preview",
@@ -22,13 +22,84 @@
  ],
  "items": [
   {
-   "id": "req-mazda-rx-7",
-   "title": "Mazda RX-7",
+   "id": "beyond-death-edit",
+   "title": "What is beyond death?",
+   "kind": "nature",
+   "style": "Story edit",
+   "status": "posted",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [],
+   "description": "What is beyond death, and what was before?",
+   "tags": [],
+   "cover": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7724836985705139487",
+   "views": "780",
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:30.077Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:30.077Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-30T16:41:30.077Z",
+     "text": "Moved to Posted"
+    }
+   ],
+   "posted": "2026-12-29"
+  },
+  {
+   "id": "req-nissan-350z",
+   "title": "Nissan 350Z",
    "kind": "car",
    "style": "Phonk edit",
    "status": "working",
    "stage": "rendering",
    "progress": 70,
+   "release": null,
+   "requestedBy": [
+    "@did_kol333"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:30.040Z",
+   "log": [
+    {
+     "at": "2026-12-27T05:01:15.576Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-30T16:41:30.040Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-30T16:41:30.040Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-30T16:41:30.040Z",
+     "text": "70% done"
+    }
+   ]
+  },
+  {
+   "id": "req-mazda-rx-7",
+   "title": "Mazda RX-7",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
    "release": null,
    "requestedBy": [
     "@hollybwrry",
@@ -42,7 +113,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-30T16:40:54.683Z",
+   "updated": "2026-12-30T16:41:30.004Z",
    "log": [
     {
      "at": "2026-12-30T16:09:24.230Z",
@@ -79,6 +150,10 @@
     {
      "at": "2026-12-30T16:40:54.683Z",
      "text": "70% done"
+    },
+    {
+     "at": "2026-12-30T16:41:30.004Z",
+     "text": "Moved to Requested"
     }
    ]
   },
@@ -91,7 +166,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-15",
+    "date": "2027-01-13",
     "label": null,
     "expected": true
    },
@@ -168,7 +243,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-15",
+    "date": "2027-01-13",
     "label": null,
     "expected": true
    },
@@ -266,7 +341,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-15",
+    "date": "2027-01-13",
     "label": null,
     "expected": true
    },
@@ -365,736 +440,6 @@
    ]
   },
   {
-   "id": "req-mitsubishi-lancer-evo-ix",
-   "title": "Mitsubishi Lancer Evo IX",
-   "kind": "car",
-   "style": "Rally edit",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": {
-    "date": "2027-01-15",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@ms_sevenup",
-    "@oreo39kld"
-   ],
-   "description": "Mitsubishi Lancer Evo IX, night stage to gravel. Requested by @ms_sevenup @oreo39kld. Style inspired by @.kraaw. Flash warning.",
-   "tags": [
-    "#lancer",
-    "#evo9",
-    "#rally",
-    "#mitsubishi",
-    "#caredit"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T21:24:52.090Z",
-   "log": [
-    {
-     "at": "2026-12-27T11:38:03.623Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-29T19:55:19.042Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-29T19:55:19.042Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-29T19:55:19.042Z",
-     "text": "68% done"
-    },
-    {
-     "at": "2026-12-29T19:58:13.476Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-29T19:58:13.476Z",
-     "text": "78% done"
-    },
-    {
-     "at": "2026-12-29T20:13:56.664Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-29T20:13:56.664Z",
-     "text": "88% done"
-    },
-    {
-     "at": "2026-12-29T20:16:20.254Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-29T20:16:20.254Z",
-     "text": "90% done"
-    },
-    {
-     "at": "2026-12-29T20:39:20.066Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-29T20:39:20.066Z",
-     "text": "98% done"
-    },
-    {
-     "at": "2026-12-29T20:40:05.884Z",
-     "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "humans-quotes-edit",
-   "title": "But what is yours?",
-   "kind": "nature",
-   "style": "Quote edit",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": {
-    "date": "2027-01-14",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [],
-   "description": "Every human carries a quote. What is yours? First one by @Cams.secrets. Inspired by @steep.sad. Fast cuts at the end.",
-   "tags": [
-    "#quotes",
-    "#quoteoftheday",
-    "#life",
-    "#human",
-    "#deep"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T20:40:03.148Z",
-   "log": [
-    {
-     "at": "2026-12-29T20:40:03.059Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-29T20:40:03.059Z",
-     "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "req-audi-quattro-s1",
-   "title": "Audi Quattro S1",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@altx0037",
-    "@fandelmotorv8"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T19:55:18.968Z",
-   "log": [
-    {
-     "at": "2026-12-27T18:19:44.258Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-29T19:27:32.800Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-29T19:27:32.800Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-29T19:27:32.800Z",
-     "text": "3% done"
-    },
-    {
-     "at": "2026-12-29T19:29:55.084Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-29T19:29:55.084Z",
-     "text": "8% done"
-    },
-    {
-     "at": "2026-12-29T19:36:44.622Z",
-     "text": "14% done"
-    },
-    {
-     "at": "2026-12-29T19:39:02.045Z",
-     "text": "20% done"
-    },
-    {
-     "at": "2026-12-29T19:43:34.758Z",
-     "text": "32% done"
-    },
-    {
-     "at": "2026-12-29T19:45:52.728Z",
-     "text": "42% done"
-    },
-    {
-     "at": "2026-12-29T19:52:41.164Z",
-     "text": "55% done"
-    },
-    {
-     "at": "2026-12-29T19:54:59.522Z",
-     "text": "68% done"
-    },
-    {
-     "at": "2026-12-29T19:55:18.968Z",
-     "text": "Moved to Requested"
-    }
-   ]
-  },
-  {
-   "id": "req-nissan-gt-r-r35",
-   "title": "Nissan GT-R R35",
-   "kind": "car",
-   "style": "Real footage edit",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": {
-    "date": "2027-01-14",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@saschibi",
-    "@arthursamuel782"
-   ],
-   "description": "Nissan GT-R R35, neon night. Requested by @saschibi @arthursamuel782. Flash warning.",
-   "tags": [
-    "#nissan",
-    "#gtr",
-    "#r35",
-    "#jdm",
-    "#caredit"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T19:06:51.923Z",
-   "log": [
-    {
-     "at": "2026-12-28T04:00:28.268Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-29T18:18:44.267Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-29T18:18:44.267Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-29T18:18:44.267Z",
-     "text": "3% done"
-    },
-    {
-     "at": "2026-12-29T18:43:29.928Z",
-     "text": "2% done"
-    },
-    {
-     "at": "2026-12-29T18:51:43.794Z",
-     "text": "8% done"
-    },
-    {
-     "at": "2026-12-29T18:54:01.543Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-29T18:54:01.543Z",
-     "text": "20% done"
-    },
-    {
-     "at": "2026-12-29T18:58:37.427Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-29T18:58:37.427Z",
-     "text": "55% done"
-    },
-    {
-     "at": "2026-12-29T19:06:21.370Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-29T19:06:21.370Z",
-     "text": "98% done"
-    },
-    {
-     "at": "2026-12-29T19:06:51.923Z",
-     "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "req-bmw-m3-e36",
-   "title": "BMW M3 E36",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": {
-    "date": "2027-01-14",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@chaz2151",
-    "@fabianpopan2",
-    "@46.davizx"
-   ],
-   "description": "BMW M3 E36 headbop, requested by @chaz2151 @fabianpopan2 @46.davizx. Green screen at the end, free to use. Inspired by @mapix30. Flash warning.",
-   "tags": [
-    "#bmw",
-    "#m3",
-    "#e36",
-    "#headbop",
-    "#greenscreen"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T18:59:33.673Z",
-   "log": [
-    {
-     "at": "2026-12-27T05:01:15.431Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-29T18:18:44.203Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-29T18:18:44.203Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-29T18:18:44.203Z",
-     "text": "3% done"
-    },
-    {
-     "at": "2026-12-29T18:33:14.848Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-29T18:33:14.848Z",
-     "text": "10% done"
-    },
-    {
-     "at": "2026-12-29T18:40:27.475Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-29T18:40:27.475Z",
-     "text": "45% done"
-    },
-    {
-     "at": "2026-12-29T18:49:25.667Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-29T18:49:25.667Z",
-     "text": "85% done"
-    },
-    {
-     "at": "2026-12-29T18:58:37.389Z",
-     "text": "98% done"
-    },
-    {
-     "at": "2026-12-29T18:59:33.673Z",
-     "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "req-mercedes-e63-amg-w211",
-   "title": "Mercedes E63 AMG W211",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": {
-    "date": "2027-01-14",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@w211omercedes",
-    "@w211e55hipe",
-    "@prava_095"
-   ],
-   "description": "Mercedes E63 AMG W211 headbop, requested by @w211omercedes @w211e55hipe @prava_095. Green screen at the end, free to use. Inspired by @mapix30. Flash warning.",
-   "tags": [
-    "#mercedes",
-    "#e63amg",
-    "#w211",
-    "#headbop",
-    "#greenscreen"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T18:59:31.379Z",
-   "log": [
-    {
-     "at": "2026-12-27T05:01:15.817Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-29T18:18:44.165Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-29T18:18:44.165Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-29T18:18:44.165Z",
-     "text": "3% done"
-    },
-    {
-     "at": "2026-12-29T18:45:48.001Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-29T18:45:48.001Z",
-     "text": "45% done"
-    },
-    {
-     "at": "2026-12-29T18:56:19.412Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-29T18:56:19.412Z",
-     "text": "90% done"
-    },
-    {
-     "at": "2026-12-29T18:58:37.350Z",
-     "text": "98% done"
-    },
-    {
-     "at": "2026-12-29T18:59:31.379Z",
-     "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "req-challenger-2",
-   "title": "Challenger 2",
-   "kind": "tank",
-   "style": "Night edit",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": {
-    "date": "2027-01-14",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@bollocks069"
-   ],
-   "description": "Challenger 2 at night, 120 mm rifled gun. Requested by @bollocks069. Flash warning. Photos: UK MOD, Crown copyright (OGL v3.0), edited.",
-   "tags": [
-    "#challenger2",
-    "#tank",
-    "#britisharmy",
-    "#tankedit",
-    "#military"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T18:47:08.057Z",
-   "log": [
-    {
-     "at": "2026-12-27T05:01:16.351Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-29T18:18:44.237Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-29T18:18:44.237Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-29T18:18:44.237Z",
-     "text": "3% done"
-    },
-    {
-     "at": "2026-12-29T18:21:46.182Z",
-     "text": "2% done"
-    },
-    {
-     "at": "2026-12-29T18:28:39.282Z",
-     "text": "8% done"
-    },
-    {
-     "at": "2026-12-29T18:33:14.976Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-29T18:33:14.976Z",
-     "text": "15% done"
-    },
-    {
-     "at": "2026-12-29T18:40:27.623Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-29T18:40:27.623Z",
-     "text": "60% done"
-    },
-    {
-     "at": "2026-12-29T18:43:29.852Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-29T18:43:29.852Z",
-     "text": "98% done"
-    },
-    {
-     "at": "2026-12-29T18:47:08.057Z",
-     "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "req-2021-toyota-land-cruiser-prado",
-   "title": "2021 Toyota Land Cruiser Prado",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": {
-    "date": "2027-01-14",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@nswanda_",
-    "@nature_718",
-    "@giro.villaluz0",
-    "@cifop121"
-   ],
-   "description": "2021 Toyota Land Cruiser Prado headbop, requested by @nswanda_ @nature_718 @giro.villaluz0 @cifop121. Green screen at the end, free to use. Inspired by @mapix30. Flash warning.",
-   "tags": [
-    "#toyota",
-    "#prado",
-    "#landcruiser",
-    "#headbop",
-    "#greenscreen"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T18:47:05.427Z",
-   "log": [
-    {
-     "at": "2026-12-27T05:01:13.721Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-29T18:18:44.073Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-29T18:18:44.073Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-29T18:18:44.073Z",
-     "text": "3% done"
-    },
-    {
-     "at": "2026-12-29T18:24:04.105Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-29T18:30:56.927Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-29T18:30:56.927Z",
-     "text": "25% done"
-    },
-    {
-     "at": "2026-12-29T18:33:14.756Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-29T18:33:14.756Z",
-     "text": "40% done"
-    },
-    {
-     "at": "2026-12-29T18:45:47.917Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-29T18:45:47.917Z",
-     "text": "98% done"
-    },
-    {
-     "at": "2026-12-29T18:47:05.427Z",
-     "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "req-volkswagen-t5-black",
-   "title": "Volkswagen T5, black",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@playsmart599"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T18:41:11.984Z",
-   "log": [
-    {
-     "at": "2026-12-29T18:41:11.984Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-ford-expedition",
-   "title": "2012 Ford Expedition",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": {
-    "date": "2027-01-13",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@_nxsmn_",
-    "@e60.v10_04",
-    "@xerxescali"
-   ],
-   "description": "2012 Ford Expedition headbop, requested by @e60.v10_04 @xerxescali @_nxsmn_. Green screen at the end, free to use. Inspired by @mapix30. Flash warning.",
-   "tags": [
-    "#ford",
-    "#expedition",
-    "#fordexpedition",
-    "#headbop",
-    "#greenscreen"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T18:41:09.656Z",
-   "log": [
-    {
-     "at": "2026-12-29T18:18:44.114Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-29T18:18:44.114Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-29T18:18:44.114Z",
-     "text": "3% done"
-    },
-    {
-     "at": "2026-12-29T18:21:46.048Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-29T18:26:21.787Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-29T18:26:21.787Z",
-     "text": "15% done"
-    },
-    {
-     "at": "2026-12-29T18:30:57.002Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-29T18:30:57.002Z",
-     "text": "40% done"
-    },
-    {
-     "at": "2026-12-29T18:40:27.396Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-29T18:40:27.396Z",
-     "text": "98% done"
-    },
-    {
-     "at": "2026-12-29T18:41:09.656Z",
-     "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
    "id": "req-leopard-2ri",
    "title": "Leopard 2RI",
    "kind": "tank",
@@ -1103,7 +448,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-13",
+    "date": "2027-01-12",
     "label": null,
     "expected": true
    },
@@ -1187,7 +532,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-13",
+    "date": "2027-01-12",
     "label": null,
     "expected": true
    },
@@ -1279,7 +624,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-12",
+    "date": "2027-01-11",
     "label": null,
     "expected": true
    },
@@ -1464,7 +809,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-08",
+    "date": "2027-01-07",
     "label": null,
     "expected": true
    },
@@ -1578,7 +923,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-10",
+    "date": "2027-01-09",
     "label": null,
     "expected": true
    },
@@ -1692,7 +1037,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-05",
+    "date": "2027-01-04",
     "label": null,
     "expected": true
    },
@@ -1805,7 +1150,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-12",
+    "date": "2027-01-11",
     "label": null,
     "expected": true
    },
@@ -1881,7 +1226,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-13",
+    "date": "2027-01-12",
     "label": null,
     "expected": true
    },
@@ -1961,7 +1306,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-13",
+    "date": "2027-01-12",
     "label": null,
     "expected": true
    },
@@ -2045,7 +1390,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-13",
+    "date": "2027-01-12",
     "label": null,
     "expected": true
    },
@@ -2130,7 +1475,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-11",
+    "date": "2027-01-10",
     "label": null,
     "expected": true
    },
@@ -2244,7 +1589,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-11",
+    "date": "2027-01-10",
     "label": null,
     "expected": true
    },
@@ -2359,7 +1704,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-12",
+    "date": "2027-01-11",
     "label": null,
     "expected": true
    },
@@ -2453,7 +1798,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-12",
+    "date": "2027-01-11",
     "label": null,
     "expected": true
    },
@@ -2545,7 +1890,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-12",
+    "date": "2027-01-11",
     "label": null,
     "expected": true
    },
@@ -2722,7 +2067,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-10",
+    "date": "2027-01-09",
     "label": null,
     "expected": true
    },
@@ -2816,7 +2161,7 @@
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7723093924562177310",
    "views": 1170,
-   "note": "Uploaded and locked, ready to go public",
+   "note": null,
    "file": "1964_impala_lowrider_headbop_greenscreen.mp4",
    "check": null,
    "updated": "2026-12-28T19:57:51.000Z",
@@ -2856,7 +2201,7 @@
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7723094068514934047",
    "views": 1317,
-   "note": "Uploaded and locked, ready to go public",
+   "note": null,
    "file": "2025_ford_explorer_headbop_greenscreen.mp4",
    "check": null,
    "updated": "2026-12-28T19:57:51.000Z",
@@ -2896,7 +2241,7 @@
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7723097326910213407",
    "views": 1483,
-   "note": "Uploaded and locked, ready to go public",
+   "note": null,
    "file": "2025_jeep_grand_cherokee_summit_reserve_headbop_greenscreen.mp4",
    "check": null,
    "updated": "2026-12-28T19:57:51.000Z",
@@ -2934,7 +2279,7 @@
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7722989912231775518",
    "views": 1581,
-   "note": "Uploaded and locked, ready to go public",
+   "note": null,
    "file": "honda_crf450r_dirt_bike_headbop_greenscreen.mp4",
    "check": null,
    "updated": "2026-12-28T05:03:20.662Z",
@@ -3090,7 +2435,7 @@
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7722994941688859934",
    "views": 2607,
-   "note": "Uploaded and locked, ready to go public",
+   "note": null,
    "file": "2012_chevy_tahoe_headbop_greenscreen.mp4",
    "check": null,
    "updated": "2026-12-28T05:03:20.544Z",
@@ -3126,7 +2471,7 @@
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7723000704348048670",
    "views": 8879,
-   "note": "Uploaded and locked, ready to go public",
+   "note": null,
    "file": "2026_jeep_grand_wagoneer_headbop_greenscreen.mp4",
    "check": null,
    "updated": "2026-12-28T05:03:20.476Z",
@@ -3148,7 +2493,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-11",
+    "date": "2027-01-10",
     "label": null,
     "expected": true
    },
@@ -3234,7 +2579,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-11",
+    "date": "2027-01-10",
     "label": null,
     "expected": true
    },
@@ -3328,7 +2673,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-11",
+    "date": "2027-01-10",
     "label": null,
     "expected": true
    },
@@ -3411,7 +2756,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-09",
+    "date": "2027-01-08",
     "label": null,
     "expected": true
    },
@@ -3642,7 +2987,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-09",
+    "date": "2027-01-08",
     "label": null,
     "expected": true
    },
@@ -3726,7 +3071,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-10",
+    "date": "2027-01-09",
     "label": null,
     "expected": true
    },
@@ -3885,256 +3230,6 @@
    ]
   },
   {
-   "id": "req-subaru-wrx",
-   "title": "Subaru WRX STI",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": {
-    "date": "2027-01-10",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@lucu_bangetrek0w1",
-    "@carlangas9516",
-    "@user4539865506791",
-    "@mapixyahha"
-   ],
-   "description": "Subaru WRX STI headbop, 300 hp and sideways. Requested by @lucu_bangetrek0w1 @carlangas9516 @user4539865506791 @mapixyahha. Green screen at the end.",
-   "tags": [
-    "#subaru",
-    "#wrx",
-    "#wrxsti",
-    "#cartok",
-    "#alightmotion"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T12:32:54.868Z",
-   "log": [
-    {
-     "at": "2026-12-27T11:38:03.756Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-27T11:38:23.966Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-27T11:38:23.966Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-27T11:38:23.966Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-27T11:48:09.659Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-27T11:48:09.659Z",
-     "text": "15% done"
-    },
-    {
-     "at": "2026-12-27T11:50:28.961Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T11:50:28.961Z",
-     "text": "45% done"
-    },
-    {
-     "at": "2026-12-27T12:08:58.318Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T12:08:58.318Z",
-     "text": "85% done"
-    },
-    {
-     "at": "2026-12-27T12:30:33.022Z",
-     "text": "98% done"
-    },
-    {
-     "at": "2026-12-27T12:32:54.868Z",
-     "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "req-toyota-supra",
-   "title": "Toyota Supra Mk4",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": {
-    "date": "2027-01-10",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@_gost228_",
-    "@user3738921063",
-    "@yazin14aa988",
-    "@strah084"
-   ],
-   "description": "Toyota Supra Mk4 headbop, 2JZ and 320 hp. Requested by @_gost228_ @user3738921063 @yazin14aa988 @strah084. Green screen at the end.",
-   "tags": [
-    "#toyota",
-    "#supra",
-    "#mk4supra",
-    "#cartok",
-    "#alightmotion"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T12:32:52.093Z",
-   "log": [
-    {
-     "at": "2026-12-27T11:38:22.001Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-27T11:38:22.001Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-27T11:38:22.001Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-27T11:43:34.272Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-27T11:43:34.272Z",
-     "text": "15% done"
-    },
-    {
-     "at": "2026-12-27T11:50:28.845Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T11:50:28.845Z",
-     "text": "40% done"
-    },
-    {
-     "at": "2026-12-27T12:02:01.390Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T12:02:01.390Z",
-     "text": "85% done"
-    },
-    {
-     "at": "2026-12-27T12:23:44.205Z",
-     "text": "98% done"
-    },
-    {
-     "at": "2026-12-27T12:32:52.093Z",
-     "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
-   "id": "req-lada-granta-vaz-2190",
-   "title": "Lada Granta",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": {
-    "date": "2027-01-08",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@kamilow_105",
-    "@saporo9550",
-    "@almasovski_swift"
-   ],
-   "description": "Lada Granta headbop, 87 hp and still jumping. Requested by @kamilow_105 @saporo9550 @almasovski_swift. Green screen at the end.",
-   "tags": [
-    "#lada",
-    "#granta",
-    "#ladagranta",
-    "#cartok",
-    "#alightmotion"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T12:48:55.685Z",
-   "log": [
-    {
-     "at": "2026-12-26T19:51:53.164Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-27T11:38:25.812Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-27T11:38:25.812Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-27T11:38:25.812Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-27T11:45:51.931Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-27T11:45:51.931Z",
-     "text": "15% done"
-    },
-    {
-     "at": "2026-12-27T11:48:09.742Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T11:48:09.742Z",
-     "text": "40% done"
-    },
-    {
-     "at": "2026-12-27T11:57:22.630Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T11:57:22.630Z",
-     "text": "80% done"
-    },
-    {
-     "at": "2026-12-27T12:15:54.183Z",
-     "text": "98% done"
-    },
-    {
-     "at": "2026-12-27T12:19:11.053Z",
-     "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
    "id": "req-2026-tesla-model-s-red",
    "title": "2026 Tesla Model S, red",
    "kind": "car",
@@ -4143,7 +3238,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-09",
+    "date": "2027-01-08",
     "label": null,
     "expected": true
    },
@@ -4660,7 +3755,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-07",
+    "date": "2027-01-06",
     "label": null,
     "expected": true
    },
@@ -4839,7 +3934,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-06",
+    "date": "2027-01-05",
     "label": null,
     "expected": true
    },
@@ -4915,7 +4010,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-08",
+    "date": "2027-01-07",
     "label": null,
     "expected": true
    },
@@ -5426,7 +4521,7 @@
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7722987550855531806",
    "views": 2881,
-   "note": "Uploaded and locked, ready to go public",
+   "note": null,
    "file": "ford_f150_tremor_v8_spin_info_edit.mp4",
    "check": null,
    "updated": "2026-12-27T04:53:36.399Z",
@@ -5462,7 +4557,7 @@
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7722989615388445983",
    "views": 12000,
-   "note": "Uploaded and locked, ready to go public",
+   "note": null,
    "file": "yamaha_yz450f_dirt_bike_headbop_greenscreen.mp4",
    "check": null,
    "updated": "2026-12-27T04:53:36.343Z",
@@ -5496,7 +4591,7 @@
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7722989707449175327",
    "views": 4102,
-   "note": "Uploaded and locked, ready to go public",
+   "note": null,
    "file": "honda_cbr1000rr_headbop_greenscreen.mp4",
    "check": null,
    "updated": "2026-12-27T04:53:36.289Z",
@@ -5530,7 +4625,7 @@
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7722989858444086541",
    "views": 4394,
-   "note": "Uploaded and locked, ready to go public",
+   "note": null,
    "file": "honda_grom_headbop_greenscreen.mp4",
    "check": null,
    "updated": "2026-12-27T04:53:36.229Z",
@@ -5702,78 +4797,6 @@
     },
     {
      "at": "2026-12-27T04:48:16.890Z",
-     "text": "Moved to Waiting to post"
-    }
-   ],
-   "undated": false
-  },
-  {
-   "id": "req-c1-ariete-headbop",
-   "title": "C1 Ariete",
-   "kind": "tank",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": {
-    "date": "2027-01-07",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@ssanki12",
-    "@nabhani.bhani"
-   ],
-   "description": "C1 Ariete headbop, straight from Italy. Requested by @ssanki12 @nabhani.bhani. Green screen at the end.",
-   "tags": [
-    "#ariete",
-    "#tank",
-    "#italy",
-    "#tanktok",
-    "#alightmotion"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": "2 people asked",
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T04:53:40.027Z",
-   "log": [
-    {
-     "at": "2026-12-27T04:24:58.951Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-27T04:24:58.951Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-27T04:24:58.951Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-27T04:31:53.434Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T04:31:53.434Z",
-     "text": "40% done"
-    },
-    {
-     "at": "2026-12-27T04:36:31.143Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T04:36:31.143Z",
-     "text": "85% done"
-    },
-    {
-     "at": "2026-12-27T04:43:24.640Z",
-     "text": "98% done"
-    },
-    {
-     "at": "2026-12-27T04:44:19.730Z",
      "text": "Moved to Waiting to post"
     }
    ],
@@ -6080,7 +5103,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-04",
+    "date": "2027-01-03",
     "label": null,
     "expected": true
    },
@@ -6604,7 +5627,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-03",
+    "date": "2027-01-02",
     "label": null,
     "expected": true
    },
@@ -7143,7 +6166,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-02",
+    "date": "2027-01-01",
     "label": null,
     "expected": true
    },
@@ -7724,14 +6747,10 @@
    "title": "M1A2 Abrams",
    "kind": "tank",
    "style": "Flashing edit",
-   "status": "friends",
+   "status": "posted",
    "stage": null,
    "progress": null,
-   "release": {
-    "date": "2026-12-30",
-    "label": null,
-    "expected": true
-   },
+   "release": null,
    "requestedBy": [],
    "description": "M1A2 Abrams. 120 mm of bad news. Flash warning. Footage: U.S. Army / DVIDS",
    "tags": [
@@ -7742,26 +6761,31 @@
     "#edit"
    ],
    "cover": null,
-   "url": null,
-   "views": null,
+   "url": "https://www.tiktok.com/@_realdev/video/7723214643354701086",
+   "views": 300,
    "note": null,
    "file": "m1a2_abrams_flashing_edit.mp4",
    "check": null,
-   "updated": "2026-12-27T04:53:37.641Z",
+   "updated": "2026-12-30T16:41:28.000Z",
    "log": [
     {
      "at": "2026-12-26T15:50:22.000Z",
      "text": "Moved to Friends preview"
+    },
+    {
+     "at": "2026-12-30T16:41:28.000Z",
+     "text": "Moved to Posted"
     }
    ],
-   "undated": false
+   "undated": false,
+   "posted": "2026-12-30"
   },
   {
    "id": "tacoma-headbop",
    "title": "Black Toyota Tacoma",
    "kind": "truck",
    "style": "Headbop",
-   "status": "ready",
+   "status": "friends",
    "stage": null,
    "progress": null,
    "release": {
@@ -7785,11 +6809,15 @@
    "note": "Uploaded and locked, ready to go public",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:17:07.522Z",
+   "updated": "2026-12-30T16:41:28.000Z",
    "log": [
     {
      "at": "2026-12-26T16:17:07.522Z",
      "text": "Out Dec 31"
+    },
+    {
+     "at": "2026-12-30T16:41:28.000Z",
+     "text": "Moved to Friends preview"
     }
    ]
   },
@@ -7798,7 +6826,7 @@
    "title": "Mercedes-Maybach GLS 600",
    "kind": "car",
    "style": "Headbop",
-   "status": "ready",
+   "status": "friends",
    "stage": null,
    "progress": null,
    "release": {
@@ -7822,11 +6850,15 @@
    "note": "Uploaded and locked, ready to go public",
    "file": null,
    "check": null,
-   "updated": "2026-12-26T16:17:07.553Z",
+   "updated": "2026-12-30T16:41:28.000Z",
    "log": [
     {
      "at": "2026-12-26T16:17:07.553Z",
      "text": "Out Dec 31"
+    },
+    {
+     "at": "2026-12-30T16:41:28.000Z",
+     "text": "Moved to Friends preview"
     }
    ]
   },
@@ -8835,7 +7867,7 @@
    ],
    "cover": "covers/f150-stx-hologram.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722252644902784286",
-   "views": 4148,
+   "views": 4267,
    "note": null,
    "file": "ford_f150_stx_edit_v2.mp4",
    "check": null,
@@ -8863,7 +7895,7 @@
    ],
    "cover": "covers/ac130-edit.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722245550770294047",
-   "views": 4207,
+   "views": 4316,
    "note": null,
    "file": "ac130_edit_DEV.mp4",
    "check": null,
@@ -8891,7 +7923,7 @@
    ],
    "cover": "covers/c5-edit.webp",
    "url": "https://www.tiktok.com/@_realdev/video/7722245270230027550",
-   "views": 4707,
+   "views": 4826,
    "note": null,
    "file": null,
    "check": null,
@@ -9132,7 +8164,7 @@
    "title": "UH-60 Black Hawk",
    "kind": "helicopter",
    "style": "VHS edit",
-   "status": "ready",
+   "status": "friends",
    "stage": null,
    "progress": null,
    "release": {
@@ -9155,8 +8187,13 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "black_hawk_vhs_edit.mp4",
    "check": null,
-   "updated": "2026-12-27T04:53:38.263Z",
-   "log": [],
+   "updated": "2026-12-30T16:41:28.000Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.000Z",
+     "text": "Moved to Friends preview"
+    }
+   ],
    "undated": false
   },
   {
@@ -9164,7 +8201,7 @@
    "title": "Panzer VIII Maus",
    "kind": "tank",
    "style": "Headbop",
-   "status": "ready",
+   "status": "friends",
    "stage": null,
    "progress": null,
    "release": {
@@ -9187,8 +8224,13 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "panzer_viii_maus_headbop.mp4",
    "check": null,
-   "updated": "2026-12-27T04:53:38.207Z",
-   "log": [],
+   "updated": "2026-12-30T16:41:28.000Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.000Z",
+     "text": "Moved to Friends preview"
+    }
+   ],
    "undated": false
   },
   {
@@ -9196,7 +8238,7 @@
    "title": "Police Dodge Charger",
    "kind": "car",
    "style": "Headbop",
-   "status": "ready",
+   "status": "friends",
    "stage": null,
    "progress": null,
    "release": {
@@ -9222,8 +8264,13 @@
    "note": "Uploaded and locked, ready to go public",
    "file": null,
    "check": null,
-   "updated": "2026-12-27T04:53:38.154Z",
-   "log": [],
+   "updated": "2026-12-30T16:41:28.000Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.000Z",
+     "text": "Moved to Friends preview"
+    }
+   ],
    "undated": false
   },
   {
@@ -9263,7 +8310,7 @@
    "title": "FV4005 Stage 2",
    "kind": "tank",
    "style": "Spin and info edit",
-   "status": "ready",
+   "status": "friends",
    "stage": null,
    "progress": null,
    "release": {
@@ -9289,8 +8336,13 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "fv4005_stage_2_spin_info_edit.mp4",
    "check": null,
-   "updated": "2026-12-27T04:53:38.062Z",
-   "log": [],
+   "updated": "2026-12-30T16:41:28.000Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.000Z",
+     "text": "Moved to Friends preview"
+    }
+   ],
    "undated": false
   },
   {
@@ -9298,14 +8350,10 @@
    "title": "T-72M4CZ",
    "kind": "tank",
    "style": "Flashing edit",
-   "status": "ready",
+   "status": "posted",
    "stage": null,
    "progress": null,
-   "release": {
-    "date": "2026-12-30",
-    "label": null,
-    "expected": true
-   },
+   "release": null,
    "requestedBy": [
     "@aviation_guy75"
    ],
@@ -9318,28 +8366,30 @@
     "#edit"
    ],
    "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Uploaded and locked, ready to go public",
+   "url": "https://www.tiktok.com/@_realdev/video/7723352921823333663",
+   "views": 452,
+   "note": null,
    "file": "t72m4cz_flashing_edit.mp4",
    "check": null,
-   "updated": "2026-12-27T04:53:37.972Z",
-   "log": [],
-   "undated": false
+   "updated": "2026-12-30T16:41:28.000Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.000Z",
+     "text": "Moved to Posted"
+    }
+   ],
+   "undated": false,
+   "posted": "2026-12-30"
   },
   {
    "id": "oplot-headbop",
    "title": "BM Oplot",
    "kind": "tank",
    "style": "Headbop",
-   "status": "ready",
+   "status": "posted",
    "stage": null,
    "progress": null,
-   "release": {
-    "date": "2026-12-30",
-    "label": null,
-    "expected": true
-   },
+   "release": null,
    "requestedBy": [
     "@stalker1530951559748",
     "@_ebarb_man_",
@@ -9354,14 +8404,20 @@
     "#greenscreen"
    ],
    "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Uploaded and locked, ready to go public",
+   "url": "https://www.tiktok.com/@_realdev/video/7723351872811076878",
+   "views": 613,
+   "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-27T04:53:37.914Z",
-   "log": [],
-   "undated": false
+   "updated": "2026-12-30T16:41:28.000Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.000Z",
+     "text": "Moved to Posted"
+    }
+   ],
+   "undated": false,
+   "posted": "2026-12-30"
   },
   {
    "id": "laredo-closeups-edit",
@@ -9383,8 +8439,8 @@
    ],
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7723329803738303775",
-   "views": 574,
-   "note": "Uploaded and locked, ready to go public",
+   "views": 1305,
+   "note": null,
    "file": "jeep_laredo_edit.mp4",
    "check": null,
    "updated": "2026-12-29T15:21:10.000Z",
@@ -9421,8 +8477,8 @@
    ],
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7723311835868319007",
-   "views": 212,
-   "note": "Uploaded and locked, ready to go public",
+   "views": 689,
+   "note": null,
    "file": "fighter_jets_edit.mp4",
    "check": null,
    "updated": "2026-12-29T15:21:10.000Z",
@@ -9459,8 +8515,8 @@
    ],
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7723274149950541086",
-   "views": 151,
-   "note": "Uploaded and locked, ready to go public",
+   "views": 578,
+   "note": null,
    "file": "gustav_edit.mp4",
    "check": null,
    "updated": "2026-12-29T15:21:10.000Z",
@@ -9482,14 +8538,10 @@
    "title": "Panzer VIII Maus",
    "kind": "tank",
    "style": "Ink comic edit",
-   "status": "ready",
+   "status": "posted",
    "stage": null,
    "progress": null,
-   "release": {
-    "date": "2026-12-30",
-    "label": null,
-    "expected": true
-   },
+   "release": null,
    "requestedBy": [],
    "description": "Panzer VI Panzer VIII. 188 tons and only 2 built. Flash warning",
    "tags": [
@@ -9500,28 +8552,30 @@
     "#edit"
    ],
    "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Uploaded and locked, ready to go public",
+   "url": "https://www.tiktok.com/@_realdev/video/7723250353025666335",
+   "views": 385,
+   "note": null,
    "file": "maus_edit.mp4",
    "check": null,
-   "updated": "2026-12-27T04:53:37.745Z",
-   "log": [],
-   "undated": false
+   "updated": "2026-12-30T16:41:28.000Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.000Z",
+     "text": "Moved to Posted"
+    }
+   ],
+   "undated": false,
+   "posted": "2026-12-30"
   },
   {
    "id": "leopard2-edit",
    "title": "Leopard 2",
    "kind": "tank",
    "style": "Flashing edit",
-   "status": "ready",
+   "status": "posted",
    "stage": null,
    "progress": null,
-   "release": {
-    "date": "2026-12-30",
-    "label": null,
-    "expected": true
-   },
+   "release": null,
    "requestedBy": [],
    "description": "Leopard 2. Germany's main battle tank. Flash warning. Footage: U.S. Army / DVIDS",
    "tags": [
@@ -9532,28 +8586,30 @@
     "#edit"
    ],
    "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Uploaded and locked, ready to go public",
+   "url": "https://www.tiktok.com/@_realdev/video/7723224916635471134",
+   "views": 371,
+   "note": null,
    "file": "leopard_2_edit.mp4",
    "check": null,
-   "updated": "2026-12-27T04:53:37.689Z",
-   "log": [],
-   "undated": false
+   "updated": "2026-12-30T16:41:28.000Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.000Z",
+     "text": "Moved to Posted"
+    }
+   ],
+   "undated": false,
+   "posted": "2026-12-30"
   },
   {
    "id": "sr71-flashing-edit",
    "title": "SR-71 Blackbird",
    "kind": "aircraft",
    "style": "Flashing edit",
-   "status": "ready",
+   "status": "posted",
    "stage": null,
    "progress": null,
-   "release": {
-    "date": "2026-12-30",
-    "label": null,
-    "expected": true
-   },
+   "release": null,
    "requestedBy": [],
    "description": "SR-71 Blackbird. Flash warning. Footage: U.S. Air Force and NASA",
    "tags": [
@@ -9564,21 +8620,27 @@
     "#edit"
    ],
    "cover": null,
-   "url": null,
-   "views": null,
-   "note": "Uploaded and locked, ready to go public",
+   "url": "https://www.tiktok.com/@_realdev/video/7723208419846540574",
+   "views": 285,
+   "note": null,
    "file": "sr71_flashing_edit.mp4",
    "check": null,
-   "updated": "2026-12-27T04:53:37.586Z",
-   "log": [],
-   "undated": false
+   "updated": "2026-12-30T16:41:28.000Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.000Z",
+     "text": "Moved to Posted"
+    }
+   ],
+   "undated": false,
+   "posted": "2026-12-30"
   },
   {
    "id": "world-tanks-edit",
    "title": "15 countries, 15 tanks",
    "kind": "tank",
    "style": "Line-up edit",
-   "status": "ready",
+   "status": "friends",
    "stage": null,
    "progress": null,
    "release": {
@@ -9601,8 +8663,13 @@
    "note": "Uploaded and locked, ready to go public",
    "file": "world_tanks_edit.mp4",
    "check": null,
-   "updated": "2026-12-27T04:53:37.528Z",
-   "log": [],
+   "updated": "2026-12-30T16:41:28.000Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.000Z",
+     "text": "Moved to Friends preview"
+    }
+   ],
    "undated": false
   },
   {
@@ -9626,7 +8693,7 @@
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7723107718684298527",
    "views": 386,
-   "note": "Uploaded and locked, ready to go public",
+   "note": null,
    "file": "sr71_blackbird_headbop.mp4",
    "check": null,
    "updated": "2026-12-29T15:21:10.000Z",
@@ -9662,7 +8729,7 @@
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7723107681636011278",
    "views": 343,
-   "note": "Uploaded and locked, ready to go public",
+   "note": null,
    "file": "2026_toyota_camry_se_headbop_greenscreen.mp4",
    "check": null,
    "updated": "2026-12-29T15:21:10.000Z",
@@ -9698,7 +8765,7 @@
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7723106553972280607",
    "views": 319,
-   "note": "Uploaded and locked, ready to go public",
+   "note": null,
    "file": "m4_sherman_headbop.mp4",
    "check": null,
    "updated": "2026-12-29T15:21:10.000Z",
@@ -9732,7 +8799,7 @@
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7723105757901704461",
    "views": 289,
-   "note": "Uploaded and locked, ready to go public",
+   "note": null,
    "file": "boeing_747_headbop.mp4",
    "check": null,
    "updated": "2026-12-29T15:21:10.000Z",
@@ -9768,7 +8835,7 @@
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7723105323338288414",
    "views": 260,
-   "note": "Uploaded and locked, ready to go public",
+   "note": null,
    "file": "b2_spirit_headbop.mp4",
    "check": null,
    "updated": "2026-12-29T15:21:10.000Z",
@@ -9804,7 +8871,7 @@
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7723102938134007071",
    "views": 217,
-   "note": "Uploaded and locked, ready to go public",
+   "note": null,
    "file": "2006_dodge_dakota_headbop_greenscreen.mp4",
    "check": null,
    "updated": "2026-12-29T15:21:10.000Z",
@@ -9840,7 +8907,7 @@
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7723102887294799134",
    "views": 14000,
-   "note": "Uploaded and locked, ready to go public",
+   "note": null,
    "file": "vw_passat_b5_headbop_greenscreen.mp4",
    "check": null,
    "updated": "2026-12-28T19:57:51.000Z",
@@ -9876,7 +8943,7 @@
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7723101418126707982",
    "views": 3203,
-   "note": "Uploaded and locked, ready to go public",
+   "note": null,
    "file": "gmc_hummer_ev_headbop_greenscreen.mp4",
    "check": null,
    "updated": "2026-12-28T19:57:51.000Z",
@@ -9912,7 +8979,7 @@
    "cover": null,
    "url": "https://www.tiktok.com/@_realdev/video/7723100858656853278",
    "views": 1886,
-   "note": "Uploaded and locked, ready to go public",
+   "note": null,
    "file": "dodge_ram_2nd_gen_headbop_greenscreen.mp4",
    "check": null,
    "updated": "2026-12-28T19:57:51.000Z",
@@ -9924,40 +8991,6 @@
    ],
    "undated": false,
    "posted": "2026-12-28"
-  },
-  {
-   "id": "dominator3-ink-edit",
-   "title": "Dominator 3 storm chaser",
-   "kind": "truck",
-   "style": "Ink comic edit",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": {
-    "date": "2027-01-01",
-    "label": null,
-    "expected": true
-   },
-   "requestedBy": [
-    "@the_dominatorlover"
-   ],
-   "description": "Dominator 3 vs an EF5. 11,000 lbs of storm chaser built to drive into tornadoes. Requested by @the_dominatorlover",
-   "tags": [
-    "#dominator3",
-    "#stormchaser",
-    "#tornado",
-    "#severeweather",
-    "#edit"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": "dominator_3_ink_edit.mp4",
-   "check": null,
-   "updated": "2026-12-27T18:20:12.477Z",
-   "log": [],
-   "undated": false
   },
   {
    "id": "req-kv-44",
@@ -9998,7 +9031,8 @@
    "requestedBy": [
     "@i_love_anime934",
     "@ton_ton_elliot",
-    "@crvasti"
+    "@crvasti",
+    "@cihanmert007"
    ],
    "description": null,
    "tags": [],
@@ -10008,10 +9042,98 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-29T00:26:50.783Z",
+   "updated": "2026-12-30T16:41:29.410Z",
    "log": [
     {
      "at": "2026-12-27T05:01:16.991Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-toyota-innova",
+   "title": "Toyota Innova",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@hafizhalthaf7",
+    "@panji.railfans",
+    "@2007toyotakijanginnovag",
+    "@theaea48"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:29.658Z",
+   "log": [
+    {
+     "at": "2026-12-27T05:01:16.143Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-mercedes-ml-320",
+   "title": "Mercedes ML 320",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@nazar_texno",
+    "@d0379601ras",
+    "@netulodl",
+    "@normaldude334"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:29.795Z",
+   "log": []
+  },
+  {
+   "id": "req-toyota-camry-xv30",
+   "title": "Toyota Camry XV30",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@jsupvp",
+    "@arsen_28283",
+    "@npocto_n1k",
+    "@ronaldopuzhka"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:29.597Z",
+   "log": [
+    {
+     "at": "2026-12-26T19:51:52.674Z",
      "text": "Added to the board"
     }
    ]
@@ -10047,36 +9169,6 @@
    ]
   },
   {
-   "id": "req-toyota-innova",
-   "title": "Toyota Innova",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@hafizhalthaf7",
-    "@panji.railfans",
-    "@2007toyotakijanginnovag"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T15:21:11.525Z",
-   "log": [
-    {
-     "at": "2026-12-27T05:01:16.143Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
    "id": "req-leopard-2a8",
    "title": "Leopard 2A8",
    "kind": "tank",
@@ -10102,8 +9194,8 @@
    "log": []
   },
   {
-   "id": "req-mercedes-ml-320",
-   "title": "Mercedes ML 320",
+   "id": "req-1995-toyota-tercel",
+   "title": "1995 Toyota Tercel",
    "kind": "car",
    "style": "Headbop",
    "status": "queued",
@@ -10111,9 +9203,8 @@
    "progress": null,
    "release": null,
    "requestedBy": [
-    "@nazar_texno",
-    "@d0379601ras",
-    "@netulodl"
+    "@eljona_130",
+    "@athpanama0"
    ],
    "description": null,
    "tags": [],
@@ -10123,36 +9214,88 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-29T15:21:11.780Z",
-   "log": []
-  },
-  {
-   "id": "req-toyota-camry-xv30",
-   "title": "Toyota Camry XV30",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@jsupvp",
-    "@arsen_28283",
-    "@npocto_n1k"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T15:21:12.010Z",
+   "updated": "2026-12-30T16:41:28.745Z",
    "log": [
     {
-     "at": "2026-12-26T19:51:52.674Z",
+     "at": "2026-12-30T16:41:28.745Z",
      "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-audi-quattro-s1",
+   "title": "Audi Quattro S1",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@altx0037",
+    "@fandelmotorv8"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T19:55:18.968Z",
+   "log": [
+    {
+     "at": "2026-12-27T18:19:44.258Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-29T19:27:32.800Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T19:27:32.800Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T19:27:32.800Z",
+     "text": "3% done"
+    },
+    {
+     "at": "2026-12-29T19:29:55.084Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-29T19:29:55.084Z",
+     "text": "8% done"
+    },
+    {
+     "at": "2026-12-29T19:36:44.622Z",
+     "text": "14% done"
+    },
+    {
+     "at": "2026-12-29T19:39:02.045Z",
+     "text": "20% done"
+    },
+    {
+     "at": "2026-12-29T19:43:34.758Z",
+     "text": "32% done"
+    },
+    {
+     "at": "2026-12-29T19:45:52.728Z",
+     "text": "42% done"
+    },
+    {
+     "at": "2026-12-29T19:52:41.164Z",
+     "text": "55% done"
+    },
+    {
+     "at": "2026-12-29T19:54:59.522Z",
+     "text": "68% done"
+    },
+    {
+     "at": "2026-12-29T19:55:18.968Z",
+     "text": "Moved to Requested"
     }
    ]
   },
@@ -11497,6 +10640,841 @@
    "log": [
     {
      "at": "2026-12-28T20:03:06.173Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-lada-2107",
+   "title": "Lada 2107",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@gogaqwe_",
+    "@rodeoncopypaste"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:29.755Z",
+   "log": []
+  },
+  {
+   "id": "req-toyota-land-cruiser-prado-120",
+   "title": "Toyota Land Cruiser Prado 120",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@xxzz9716",
+    "@kostalom_27"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:29.540Z",
+   "log": [
+    {
+     "at": "2026-12-27T18:19:43.556Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-toyota-fortuner",
+   "title": "Toyota Fortuner",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@mill5392",
+    "@huynhthanhdanhtab.vn"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:29.490Z",
+   "log": [
+    {
+     "at": "2026-12-28T05:03:14.478Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-2016-ford-super-duty",
+   "title": "2016 Ford Super Duty",
+   "kind": "truck",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@wisconsinvr21_",
+    "@apex_chaser1"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:29.851Z",
+   "log": [
+    {
+     "at": "2026-12-29T00:26:50.215Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-mclaren-p1",
+   "title": "McLaren P1",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@ant_zzz0",
+    "@mr_.meow27"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:29.714Z",
+   "log": [
+    {
+     "at": "2026-12-29T00:26:50.450Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-2014-ford-mustang",
+   "title": "2014 Ford Mustang",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@wtphoony",
+    "@titancameraman8840"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:29.895Z",
+   "log": [
+    {
+     "at": "2026-12-29T02:57:17.188Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-2000-volkswagen-phaeton",
+   "title": "2000 Volkswagen Phaeton",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "Requested by a follower",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:29.283Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:29.283Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-lancia-delta-hf-turbo-red",
+   "title": "Lancia Delta HF Turbo, red",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "Requested by a follower",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:29.228Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:29.228Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-2015-chevrolet-sonic-white",
+   "title": "2015 Chevrolet Sonic, white",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": "Requested by a follower",
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:29.170Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:29.170Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-chevrolet-astra",
+   "title": "Chevrolet Astra",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@crl_098"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:29.112Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:29.112Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-bmw-m3-e30",
+   "title": "BMW M3 E30",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@bobtheog202515"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:29.053Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:29.053Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-lada-2115",
+   "title": "Lada 2115",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@cawa22993"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:28.999Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.999Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-vaz-2121-niva",
+   "title": "VAZ 2121 Niva",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@user4166502693362"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:28.936Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.936Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-bugatti-chiron-super-sport-300",
+   "title": "Bugatti Chiron Super Sport 300+",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@lilfudjy"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:28.895Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.895Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-2024-fiat-pulse",
+   "title": "2024 Fiat Pulse",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@joao_nyx1"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:28.848Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.848Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-2003-toyota-highlander",
+   "title": "2003 Toyota Highlander",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@teapotiks"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:28.798Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.798Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-2022-peugeot-208",
+   "title": "2022 Peugeot 208",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@nightmaresans528"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:28.689Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.689Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-peugeot-rifter",
+   "title": "Peugeot Rifter",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@melikkk2121"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:28.640Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.640Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-2018-2022-honda-accord",
+   "title": "2018-2022 Honda Accord",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@oreo_the_silly_seal"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:28.600Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.600Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-2018-renault-scenic",
+   "title": "2018 Renault Scenic",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@simonsi359"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:28.555Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.555Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-1997-chrysler-voyager",
+   "title": "1997 Chrysler Voyager",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@samsung.kn0x"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:28.503Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.503Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-2004-kia-sorento",
+   "title": "2004 Kia Sorento",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@samsung.kn0x"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:28.456Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.456Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-mercedes-g-class",
+   "title": "Mercedes G-Class",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@mercedess_w221"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:28.396Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.396Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-zeekr-9x-black",
+   "title": "Zeekr 9X, black",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@star_polernd"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:28.352Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.352Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-nissan-gt-r-r34",
+   "title": "Nissan GT-R R34",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@zaxxy_95"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:28.304Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.304Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-kia-carens-first-gen",
+   "title": "Kia Carens, first gen",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@adriell.sulistiyo"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:28.237Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.237Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-togg",
+   "title": "TOGG",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@veys.can82"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:28.185Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.185Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-volkswagen-t4",
+   "title": "Volkswagen T4",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@aizen88540"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:28.145Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.145Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-kia-sportage-2020",
+   "title": "Kia Sportage 2020",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@_tiv2.5"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-30T16:41:28.098Z",
+   "log": [
+    {
+     "at": "2026-12-30T16:41:28.098Z",
+     "text": "Added to the board"
+    }
+   ]
+  },
+  {
+   "id": "req-volkswagen-t5-black",
+   "title": "Volkswagen T5, black",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "queued",
+   "stage": null,
+   "progress": null,
+   "release": null,
+   "requestedBy": [
+    "@playsmart599"
+   ],
+   "description": null,
+   "tags": [],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T18:41:11.984Z",
+   "log": [
+    {
+     "at": "2026-12-29T18:41:11.984Z",
      "text": "Added to the board"
     }
    ]
@@ -13086,29 +13064,6 @@
    "file": null,
    "check": null,
    "updated": "2026-12-28T20:03:07.349Z",
-   "log": []
-  },
-  {
-   "id": "req-lada-2107",
-   "title": "Lada 2107",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@gogaqwe_"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-28T04:00:28.925Z",
    "log": []
   },
   {
@@ -15802,34 +15757,6 @@
    ]
   },
   {
-   "id": "req-nissan-350z",
-   "title": "Nissan 350Z",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@did_kol333"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T05:01:15.576Z",
-   "log": [
-    {
-     "at": "2026-12-27T05:01:15.576Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
    "id": "req-volkswagen-tiguan",
    "title": "Volkswagen Tiguan",
    "kind": "car",
@@ -16846,7 +16773,9 @@
    "stage": null,
    "progress": null,
    "release": null,
-   "requestedBy": [],
+   "requestedBy": [
+    "@devvup3029"
+   ],
    "description": null,
    "tags": [],
    "cover": null,
@@ -16855,7 +16784,7 @@
    "note": null,
    "file": null,
    "check": null,
-   "updated": "2026-12-27T18:21:08.939Z",
+   "updated": "2026-12-30T16:41:29.348Z",
    "log": [
     {
      "at": "2026-12-27T18:19:43.189Z",
@@ -17055,34 +16984,6 @@
    "log": [
     {
      "at": "2026-12-27T18:19:43.514Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-toyota-land-cruiser-prado-120",
-   "title": "Toyota Land Cruiser Prado 120",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@xxzz9716"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-27T18:19:43.556Z",
-   "log": [
-    {
-     "at": "2026-12-27T18:19:43.556Z",
      "text": "Added to the board"
     }
    ]
@@ -18682,34 +18583,6 @@
    ]
   },
   {
-   "id": "req-toyota-fortuner",
-   "title": "Toyota Fortuner",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@mill5392"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-28T05:03:14.478Z",
-   "log": [
-    {
-     "at": "2026-12-28T05:03:14.478Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
    "id": "req-su-34",
    "title": "Su-34",
    "kind": "aircraft",
@@ -19826,34 +19699,6 @@
    ]
   },
   {
-   "id": "req-2016-ford-super-duty",
-   "title": "2016 Ford Super Duty",
-   "kind": "truck",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@wisconsinvr21_"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T00:26:50.215Z",
-   "log": [
-    {
-     "at": "2026-12-29T00:26:50.215Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
    "id": "req-kubota-l1-225-tractor",
    "title": "Kubota L1-225 tractor",
    "kind": "machine",
@@ -20050,34 +19895,6 @@
    ]
   },
   {
-   "id": "req-mclaren-p1",
-   "title": "McLaren P1",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@ant_zzz0"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T00:26:50.450Z",
-   "log": [
-    {
-     "at": "2026-12-29T00:26:50.450Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
    "id": "req-mitsubishi-katana-2026",
    "title": "Mitsubishi Katana 2026",
    "kind": "car",
@@ -20185,34 +20002,6 @@
    "log": [
     {
      "at": "2026-12-29T02:57:17.157Z",
-     "text": "Added to the board"
-    }
-   ]
-  },
-  {
-   "id": "req-2014-ford-mustang",
-   "title": "2014 Ford Mustang",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "queued",
-   "stage": null,
-   "progress": null,
-   "release": null,
-   "requestedBy": [
-    "@wtphoony"
-   ],
-   "description": null,
-   "tags": [],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T02:57:17.188Z",
-   "log": [
-    {
-     "at": "2026-12-29T02:57:17.188Z",
      "text": "Added to the board"
     }
    ]
