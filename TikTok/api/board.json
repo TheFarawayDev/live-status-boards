@@ -4,8 +4,8 @@
  "owner": "TheFarawayDev",
  "handle": "@_realdev",
  "profile": "https://www.tiktok.com/@_realdev",
- "updated": "2027-01-01T14:56:57.659Z",
- "checkedTikTok": "2027-01-01T14:56:57.659Z",
+ "updated": "2027-01-01T14:58:05.859Z",
+ "checkedTikTok": "2027-01-01T14:58:05.859Z",
  "statuses": {
   "working": "Being made",
   "friends": "Friends preview",
@@ -200,101 +200,6 @@
    "undated": false
   },
   {
-   "id": "req-nyc-subway-r46-q",
-   "title": "NYC subway R46, Q train",
-   "kind": "machine",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": {
-    "date": "2027-01-01",
-    "label": null
-   },
-   "requestedBy": [],
-   "description": "NYC subway R46 headbop, running on the Q. Requested by a follower. Green screen at the end, free to use. Inspired by @mapix30. Flash warning.",
-   "tags": [
-    "#nycsubway",
-    "#r46",
-    "#qtrain",
-    "#headbop",
-    "#greenscreen"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-29T03:23:12.277Z",
-   "log": [
-    {
-     "at": "2026-12-29T02:51:54.385Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-29T02:51:54.419Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-29T02:51:54.419Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-29T02:51:54.419Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-29T02:54:44.179Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-29T02:54:44.179Z",
-     "text": "10% done"
-    },
-    {
-     "at": "2026-12-29T03:01:52.170Z",
-     "text": "20% done"
-    },
-    {
-     "at": "2026-12-29T03:04:20.068Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-29T03:04:20.068Z",
-     "text": "55% done"
-    },
-    {
-     "at": "2026-12-29T03:06:37.862Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-29T03:06:37.862Z",
-     "text": "85% done"
-    },
-    {
-     "at": "2026-12-29T03:15:44.238Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-29T03:15:44.238Z",
-     "text": "90% done"
-    },
-    {
-     "at": "2026-12-29T03:22:38.343Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-29T03:22:38.343Z",
-     "text": "98% done"
-    },
-    {
-     "at": "2026-12-29T03:23:12.277Z",
-     "text": "Moved to Waiting to post"
-    }
-   ]
-  },
-  {
    "id": "police-interceptor-headbop",
    "title": "Ford Police Interceptor",
    "kind": "car",
@@ -303,7 +208,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-02",
+    "date": "2027-01-01",
     "label": null,
     "expected": true
    },
@@ -658,7 +563,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-03",
+    "date": "2027-01-02",
     "label": null,
     "expected": true
    },
@@ -1162,7 +1067,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-04",
+    "date": "2027-01-03",
     "label": null,
     "expected": true
    },
@@ -1724,7 +1629,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-05",
+    "date": "2027-01-04",
     "label": null,
     "expected": true
    },
@@ -2075,92 +1980,6 @@
    "undated": false
   },
   {
-   "id": "req-opel-zafira",
-   "title": "Opel Zafira",
-   "kind": "car",
-   "style": "Headbop",
-   "status": "ready",
-   "stage": null,
-   "progress": null,
-   "release": {
-    "date": "2027-01-05",
-    "label": null
-   },
-   "requestedBy": [
-    "@connor_con_carni"
-   ],
-   "description": "Opel Zafira headbop, the family car of champions. Requested by @miguelpeloso93. Green screen at the end.",
-   "tags": [
-    "#opel",
-    "#zafira",
-    "#opelzafira",
-    "#cartok",
-    "#alightmotion"
-   ],
-   "cover": null,
-   "url": null,
-   "views": null,
-   "note": null,
-   "file": null,
-   "check": null,
-   "updated": "2026-12-31T04:38:39.016Z",
-   "log": [
-    {
-     "at": "2026-12-26T19:51:52.426Z",
-     "text": "Added to the board"
-    },
-    {
-     "at": "2026-12-27T04:50:09.476Z",
-     "text": "Moved to Being made"
-    },
-    {
-     "at": "2026-12-27T04:50:09.476Z",
-     "text": "Stage: planned"
-    },
-    {
-     "at": "2026-12-27T04:50:09.476Z",
-     "text": "5% done"
-    },
-    {
-     "at": "2026-12-27T04:52:27.480Z",
-     "text": "0% done"
-    },
-    {
-     "at": "2026-12-27T05:08:20.231Z",
-     "text": "Stage: building"
-    },
-    {
-     "at": "2026-12-27T05:08:20.231Z",
-     "text": "20% done"
-    },
-    {
-     "at": "2026-12-27T05:22:09.135Z",
-     "text": "Stage: rendering"
-    },
-    {
-     "at": "2026-12-27T05:22:09.135Z",
-     "text": "55% done"
-    },
-    {
-     "at": "2026-12-27T05:38:18.147Z",
-     "text": "80% done"
-    },
-    {
-     "at": "2026-12-27T05:40:35.857Z",
-     "text": "Stage: checking"
-    },
-    {
-     "at": "2026-12-27T05:40:35.857Z",
-     "text": "98% done"
-    },
-    {
-     "at": "2026-12-27T05:41:48.883Z",
-     "text": "Moved to Waiting to post"
-    }
-   ],
-   "undated": false
-  },
-  {
    "id": "req-m4-calliope",
    "title": "M4 Calliope",
    "kind": "tank",
@@ -2169,7 +1988,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-06",
+    "date": "2027-01-05",
     "label": null,
     "expected": true
    },
@@ -2260,7 +2079,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-06",
+    "date": "2027-01-05",
     "label": null,
     "expected": true
    },
@@ -2717,8 +2536,9 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-07",
-    "label": null
+    "date": "2027-01-06",
+    "label": null,
+    "expected": true
    },
    "requestedBy": [],
    "description": "Mercedes V-Class V 250 headbop, first class through Istanbul. Made for a follower. Green screen at the end.",
@@ -2789,8 +2609,9 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-07",
-    "label": null
+    "date": "2027-01-06",
+    "label": null,
+    "expected": true
    },
    "requestedBy": [
     "@gkaykl3"
@@ -3231,7 +3052,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-08",
+    "date": "2027-01-07",
     "label": null,
     "expected": true
    },
@@ -3304,6 +3125,93 @@
     },
     {
      "at": "2026-12-27T05:35:58.337Z",
+     "text": "Moved to Waiting to post"
+    }
+   ],
+   "undated": false
+  },
+  {
+   "id": "req-opel-zafira",
+   "title": "Opel Zafira",
+   "kind": "car",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-07",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [
+    "@connor_con_carni"
+   ],
+   "description": "Opel Zafira headbop, the family car of champions. Requested by @miguelpeloso93. Green screen at the end.",
+   "tags": [
+    "#opel",
+    "#zafira",
+    "#opelzafira",
+    "#cartok",
+    "#alightmotion"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-31T04:38:39.016Z",
+   "log": [
+    {
+     "at": "2026-12-26T19:51:52.426Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-27T04:50:09.476Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-27T04:50:09.476Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-27T04:50:09.476Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-27T04:52:27.480Z",
+     "text": "0% done"
+    },
+    {
+     "at": "2026-12-27T05:08:20.231Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-27T05:08:20.231Z",
+     "text": "20% done"
+    },
+    {
+     "at": "2026-12-27T05:22:09.135Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-27T05:22:09.135Z",
+     "text": "55% done"
+    },
+    {
+     "at": "2026-12-27T05:38:18.147Z",
+     "text": "80% done"
+    },
+    {
+     "at": "2026-12-27T05:40:35.857Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-27T05:40:35.857Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-27T05:41:48.883Z",
      "text": "Moved to Waiting to post"
     }
    ],
@@ -3730,7 +3638,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-09",
+    "date": "2027-01-08",
     "label": null,
     "expected": true
    },
@@ -4304,7 +4212,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-10",
+    "date": "2027-01-09",
     "label": null,
     "expected": true
    },
@@ -4834,7 +4742,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-11",
+    "date": "2027-01-10",
     "label": null,
     "expected": true
    },
@@ -5406,7 +5314,7 @@
    "stage": null,
    "progress": null,
    "release": {
-    "date": "2027-01-12",
+    "date": "2027-01-11",
     "label": null,
     "expected": true
    },
@@ -5786,6 +5694,102 @@
     },
     {
      "at": "2026-12-29T03:23:14.490Z",
+     "text": "Moved to Waiting to post"
+    }
+   ]
+  },
+  {
+   "id": "req-nyc-subway-r46-q",
+   "title": "NYC subway R46, Q train",
+   "kind": "machine",
+   "style": "Headbop",
+   "status": "ready",
+   "stage": null,
+   "progress": null,
+   "release": {
+    "date": "2027-01-12",
+    "label": null,
+    "expected": true
+   },
+   "requestedBy": [],
+   "description": "NYC subway R46 headbop, running on the Q. Requested by a follower. Green screen at the end, free to use. Inspired by @mapix30. Flash warning.",
+   "tags": [
+    "#nycsubway",
+    "#r46",
+    "#qtrain",
+    "#headbop",
+    "#greenscreen"
+   ],
+   "cover": null,
+   "url": null,
+   "views": null,
+   "note": null,
+   "file": null,
+   "check": null,
+   "updated": "2026-12-29T03:23:12.277Z",
+   "log": [
+    {
+     "at": "2026-12-29T02:51:54.385Z",
+     "text": "Added to the board"
+    },
+    {
+     "at": "2026-12-29T02:51:54.419Z",
+     "text": "Moved to Being made"
+    },
+    {
+     "at": "2026-12-29T02:51:54.419Z",
+     "text": "Stage: planned"
+    },
+    {
+     "at": "2026-12-29T02:51:54.419Z",
+     "text": "5% done"
+    },
+    {
+     "at": "2026-12-29T02:54:44.179Z",
+     "text": "Stage: building"
+    },
+    {
+     "at": "2026-12-29T02:54:44.179Z",
+     "text": "10% done"
+    },
+    {
+     "at": "2026-12-29T03:01:52.170Z",
+     "text": "20% done"
+    },
+    {
+     "at": "2026-12-29T03:04:20.068Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-29T03:04:20.068Z",
+     "text": "55% done"
+    },
+    {
+     "at": "2026-12-29T03:06:37.862Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-29T03:06:37.862Z",
+     "text": "85% done"
+    },
+    {
+     "at": "2026-12-29T03:15:44.238Z",
+     "text": "Stage: rendering"
+    },
+    {
+     "at": "2026-12-29T03:15:44.238Z",
+     "text": "90% done"
+    },
+    {
+     "at": "2026-12-29T03:22:38.343Z",
+     "text": "Stage: checking"
+    },
+    {
+     "at": "2026-12-29T03:22:38.343Z",
+     "text": "98% done"
+    },
+    {
+     "at": "2026-12-29T03:23:12.277Z",
      "text": "Moved to Waiting to post"
     }
    ]
